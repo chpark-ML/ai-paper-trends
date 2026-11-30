@@ -1,6 +1,7 @@
 """Shared definitions for the ICLR 2027 high-score submission pages.
 Source: Paper Copilot (github.com/papercopilot/paperlists), pinned snapshots below. Spec:
 docs/superpowers/specs/2026-11-30-iclr2027-high-score-design.md."""
+import hashlib
 import json
 import pathlib
 
@@ -72,11 +73,27 @@ def text(row):
     return row['title'] + ' . ' + row['abstract']
 
 
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def load_raw(year):
+    """The pinned snapshot only: a missing file or a different SHA-256 stops the build."""
     p = SNAPSHOTS[year]['path']
     if not p.exists():
         raise SystemExit(f'{p} is missing: run python3 -I scripts/iclr2027/fetch.py first')
+    if sha256(p) != SNAPSHOTS[year]['sha256']:
+        raise SystemExit(f'{p} is not the pinned {year} snapshot (SHA-256 differs): run python3 -I scripts/iclr2027/fetch.py')
     return json.load(open(p))
+
+
+def script_json(obj):
+    """JSON safe to embed inside <script>: no '<', so no </script> or <!-- can end or alter the element."""
+    return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 
 
 def openreview_url(pid):

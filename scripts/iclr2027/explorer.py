@@ -9,7 +9,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from iclr2027.common import AREA_KO, CAVEAT_KO, OUT, SOURCE_KO, is_top, load_raw, ratings, text  # noqa: E402
+from iclr2027.common import AREA_KO, CAVEAT_KO, OUT, SOURCE_KO, is_top, load_raw, ratings, script_json, text  # noqa: E402
 from iclr2027.targets import check_targets  # noqa: E402
 from topic_trends import T  # noqa: E402
 
@@ -40,6 +40,10 @@ def explorer_rows(ids, raw, sub):
                 source=SOURCE_KO, caveat=CAVEAT_KO)
 
 
+def render_page(data):
+    return TEMPLATE.read_text().replace('/*DATA*/null', script_json(data))
+
+
 if __name__ == '__main__':
     raw_rows = load_raw(2027)
     ids = check_targets(raw_rows)
@@ -47,5 +51,5 @@ if __name__ == '__main__':
     data = explorer_rows(ids, raw, json.load(open(OUT / 'subtopic_labels.json')))
     out = pathlib.Path('iclr2027') / 'explorer.html'
     out.parent.mkdir(exist_ok=True)
-    out.write_text(TEMPLATE.read_text().replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':'))))
+    out.write_text(render_page(data))
     print(f'{out} {len(data["rows"])} papers, {len(data["subs"])} sub-topics, {len(data["topics"])} keyword topics, {os.path.getsize(out) // 1024} KB')

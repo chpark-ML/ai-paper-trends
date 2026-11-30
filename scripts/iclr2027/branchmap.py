@@ -41,15 +41,15 @@ def topic_tags(key, lab):
 
 SCOPE_TAIL = ' 리뷰어 전원이 3점 이상(1–4점 척도)을 준 ICLR 2027 심사 중 제출 논문 5,215편에서 골랐다.'
 PAGES = {
-    'medical_llm': dict(title='ICLR 2027 의료 LLM 연구 지도', kicker='ICLR 2027 · 고득점 제출 · MEDICAL LLM',
+    'medical_llm': dict(title='ICLR 2027 고득점 제출 · 의료 LLM 연구 지도', kicker='ICLR 2027 · 고득점 제출 · MEDICAL LLM',
                         h1='의료 LLM 연구는 어디로 가고 있나',
                         scope='의료 질의응답(Medical QA·VQA), 의료 RAG, 의료 에이전트, 의료용 언어·비전-언어 모델의 학습·정렬·안전·평가를 핵심 기여로 다룬 논문이다. LLM이 없는 의료 영상·EHR 예측 모델은 뺐다.' + SCOPE_TAIL,
                         legend=[('score', '리뷰 점수'), ('cat', '의료 범주')]),
-    'rag': dict(title='ICLR 2027 RAG·검색 에이전트 연구 지도', kicker='ICLR 2027 · 고득점 제출 · RAG / AGENTIC SEARCH',
+    'rag': dict(title='ICLR 2027 고득점 제출 · RAG·검색 에이전트 연구 지도', kicker='ICLR 2027 · 고득점 제출 · RAG / AGENTIC SEARCH',
                 h1='RAG·검색 에이전트 연구는 어디로 가고 있나',
                 scope='검색증강 생성(RAG)과 agentic search·deep research를 핵심 기여로 다룬 논문이다. RAG를 baseline으로만 쓴 논문과 생성이 없는 순수 검색·임베딩 논문은 뺐다.' + SCOPE_TAIL,
                 legend=[('score', '리뷰 점수'), ('sub', 'RAG 세부 분야')]),
-    'opsd': dict(title='ICLR 2027 On-policy·Self-distillation 연구 지도', kicker='ICLR 2027 · 고득점 제출 · ON-POLICY / SELF-DISTILLATION',
+    'opsd': dict(title='ICLR 2027 고득점 제출 · On-policy·Self-distillation 연구 지도', kicker='ICLR 2027 · 고득점 제출 · ON-POLICY / SELF-DISTILLATION',
                  h1='On-policy·Self-distillation 연구는 어디로 가고 있나',
                  scope='학생 모델이 직접 만든 출력에 교사가 신호를 주는 on-policy distillation과, 모델이 자기 자신(정답·피드백·힌트를 본 자신, 이전의 자신)을 교사로 쓰는 self-distillation을 핵심 기여로 다룬 논문이다. 고전적인 오프라인 지식 증류와 비전 자기지도학습의 self-distillation은 뺐다.' + SCOPE_TAIL,
                  legend=[('score', '리뷰 점수'), ('type', '증류 유형'), ('set', '적용 분야')]),

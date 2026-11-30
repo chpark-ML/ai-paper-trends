@@ -45,3 +45,21 @@ def test_check_targets_mismatch_exits(tmp_path, monkeypatch):
     with pytest.raises(SystemExit):
         targets.check_targets(rows)
     assert targets.check_targets(rows[:1]) == ['a']
+
+
+def test_script_json_escapes_markup():
+    from iclr2027.common import script_json
+    obj = {'t': 'Evil </script><script>alert(1)</script> <!-- x'}
+    s = script_json(obj)
+    assert '<' not in s and json.loads(s) == obj
+
+
+def test_load_raw_rejects_unpinned_file(tmp_path, monkeypatch):
+    import hashlib
+    from iclr2027 import common
+    p = tmp_path / 'raw.json'; p.write_text('[]')
+    monkeypatch.setitem(common.SNAPSHOTS, 2027, dict(url='', sha256='0' * 64, path=p))
+    with pytest.raises(SystemExit):
+        common.load_raw(2027)
+    monkeypatch.setitem(common.SNAPSHOTS, 2027, dict(url='', sha256=hashlib.sha256(b'[]').hexdigest(), path=p))
+    assert common.load_raw(2027) == []

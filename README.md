@@ -17,10 +17,10 @@ ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 �
 | [On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |
 | [데이터셋 트랙 의료 논문](https://chpark-ml.github.io/ai-paper-trends/med_datasets.html) | Evaluations & Datasets 트랙의 의료 논문 60편을 데이터·평가 종류별 갈래로 정리 |
 | [ICLR 2027 고득점 제출 리포트](https://chpark-ml.github.io/ai-paper-trends/iclr2027/report.html) | 분야·키워드 트렌드·관심 분야·최고 점수 논문 |
-| [ICLR 2027 논문 탐색기](https://chpark-ml.github.io/ai-paper-trends/iclr2027/explorer.html) | 고득점 제출 논문을 분야·세부 주제·키워드·점수로 걸러 보기 |
-| [ICLR 2027 의료 LLM 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/medical_llm.html) | 의료 LLM 논문을 갈래로 나눈 연구 흐름 |
-| [ICLR 2027 RAG·검색 에이전트 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/rag.html) | RAG·검색 에이전트 논문을 갈래로 나눈 연구 흐름 |
-| [ICLR 2027 On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |
+| [ICLR 2027 고득점 제출 탐색기](https://chpark-ml.github.io/ai-paper-trends/iclr2027/explorer.html) | 고득점 제출 논문을 분야·세부 주제·키워드·점수로 걸러 보기 |
+| [ICLR 2027 고득점 제출 · 의료 LLM 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/medical_llm.html) | 의료 LLM 논문을 갈래로 나눈 연구 흐름 |
+| [ICLR 2027 고득점 제출 · RAG·검색 에이전트 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/rag.html) | RAG·검색 에이전트 논문을 갈래로 나눈 연구 흐름 |
+| [ICLR 2027 고득점 제출 · On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |
 
 ## 숫자로 보기
 

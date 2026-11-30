@@ -11,7 +11,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from iclr2027.common import AREA_KO, CAVEAT_KO, OUT, SNAPSHOTS, SOURCE_KO, is_top, load_raw, openreview_url, ratings  # noqa: E402
+from iclr2027.common import AREA_KO, CAVEAT_KO, OUT, SNAPSHOTS, SOURCE_KO, is_top, load_raw, openreview_url, ratings, script_json  # noqa: E402
 from iclr2027.targets import check_targets  # noqa: E402
 from iclr2027.validate import CAT_NAME, KEYS, OPD_NAME, RAG_SUB_NAME, members  # noqa: E402
 
@@ -162,7 +162,7 @@ def build(trends, interest, top, trees, rows, notes, ideas, extra=None):
                    tags=[CAT_NAME[c] for c in r['cats']] + ([RAG_SUB_NAME[r['rag_sub']]] if r.get('rag_sub') else [])
                    + ([OPD_NAME[r['opd_type']], r['opd_setting']] if r.get('opd_type') else [])) for r in sorted(pos, key=lambda r: clean(rows[r['id']]['title']).lower())]
     page = TEMPLATE.read_text().replace('{{TITLE}}', 'ICLR 2027 고득점 제출 리포트').replace('{{BODY}}', body)
-    return page.replace('/*DATA*/null', json.dumps(dict(papers=papers, keys=keys), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+    return page.replace('/*DATA*/null', script_json(dict(papers=papers, keys=keys)))
 
 
 if __name__ == '__main__':

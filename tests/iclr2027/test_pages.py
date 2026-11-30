@@ -24,3 +24,10 @@ def test_links_and_score():
     assert 'https://openreview.net/forum?id=p1' in html and '평균 3.67' in html and '최고 점수' in html
     assert '{{' not in html and 'neurips.cc' not in html
 
+
+
+def test_titles_say_submissions():
+    from iclr2027.branchmap import PAGES
+    html = render('rag', *fixture())
+    assert '제출' in html.split('<title>')[1].split('</title>')[0]
+    assert all('제출' in cfg['title'] for cfg in PAGES.values())

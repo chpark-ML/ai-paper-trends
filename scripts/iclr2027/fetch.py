@@ -1,21 +1,12 @@
 """Download the two pinned Paper Copilot snapshots (ICLR 2027 and 2026) into data/raw/.
 Skips a file that is already present with the pinned SHA-256; stops if a download does not match it.
 Usage: python3 -I scripts/iclr2027/fetch.py"""
-import hashlib
 import pathlib
 import sys
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from iclr2027.common import SNAPSHOTS  # noqa: E402
-
-
-def sha256(path):
-    h = hashlib.sha256()
-    with open(path, 'rb') as f:
-        for chunk in iter(lambda: f.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
+from iclr2027.common import SNAPSHOTS, sha256  # noqa: E402
 
 
 for year, s in SNAPSHOTS.items():
