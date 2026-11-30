@@ -1,0 +1,326 @@
+{
+ "summary_ko": "OPD·자기증류는 '학생 롤아웃 전체에 교사 KL을 균일하게 거는' 레시피에서, 어디서·무엇을·어떤 (자기)교사에게 배울지 고르는 선택적 감독으로 정교해지는 동시에 에이전트·멀티모달·확산 생성·모델 병합으로 빠르게 번지고 있다.",
+ "insight_ko": "가장 붐비는 곳은 LLM 수학 추론용 OPD 목적함수 튜닝(토큰 선택·발산 재설계)과, 정답 힌트를 본 자기교사의 드리프트·스타일 편향 교정이다. 떠오르는 흐름은 다중 턴 에이전트의 턴 단위 크레딧, 확산·비디오 생성과 확산 LM으로의 이식, 그리고 'OPD가 정말 증류하는가'를 묻는 반례 연구(교사 없는 OPSA, 특권 우도≠가치, 다양성 감소)와 포이즈닝·멤버십 추론 같은 보안 문제다. 반면 교사 신호가 학생에게 유익한지 미리 판별하는 공통 지표나 방법 간 표준 비교 프로토콜은 거의 없어, 개선폭 대부분이 소수 수학 벤치마크에서의 자체 비교에 머문다.",
+ "branches": [
+  {
+   "name_ko": "OPD 감독 신호 해부·정밀화",
+   "shift_ko": "학생 롤아웃 전 토큰 균일 KL 모방 → 어디서·어떻게·어떤 교사를 따를지 고르는 선택적 감독과 그 원리 규명",
+   "problem_ko": "학생 접두부는 교사에게 off-policy라 교사 신호에 잡음·오류가 섞이고, 균일 KL은 길이 폭증·붕괴·잘못된 방향의 모방을 일으킨다.",
+   "subs": [
+    {
+     "name_ko": "토큰·구간 선택과 가중",
+     "desc_ko": "Fisher 효용·미래 불일치·국소 판별력·접두사 생존 가능성·메타학습 가중으로 감독할 토큰과 잘라낼 접미부를 고른다.",
+     "papers": [
+      "KHG8HbEhFU",
+      "UqU6DTKKdH",
+      "n2TOvbmiTD",
+      "jS6mckx9oK",
+      "kJA2gTmfDZ",
+      "LaMTigvqom"
+     ]
+    },
+    {
+     "name_ko": "발산·목표 분포 재설계",
+     "desc_ko": "정·역 KL 분할, 순위·이웃 토큰 대조, 잠재 정렬, 구간 재작성·최소 수정 목표, 크로스 토크나이저·로짓-프리 신호로 '어떻게 맞출지'를 다시 설계한다.",
+     "papers": [
+      "eoGzZttUQr",
+      "IVUfsgjVmc",
+      "W8ySWD8L6y",
+      "LbGqNEnzW9",
+      "Oqm561GvVP",
+      "rZc9uOU2OO",
+      "I8dR1Vqxf9",
+      "7QZdomYFXD"
+     ]
+    },
+    {
+     "name_ko": "교사 신호 보정과 교사 재구성",
+     "desc_ko": "학생 기준 반사실 가치·교사-학생 공동 정답 여부·회고 진단으로 교사 신호를 보정하거나, 교사를 학생 접두부에 적응시키고 약한 모델 대비·부정 조향·RL 정책 이동으로 교사를 새로 만든다.",
+     "papers": [
+      "Bd47PXo8f6",
+      "ea9pUx9xjy",
+      "NAT0XykE2Z",
+      "ck9F16zS9F",
+      "omATtr3hqv",
+      "BBazok7QP3",
+      "CS0Sx3gpKP",
+      "NVwYWdQv9b",
+      "ndjcK7Ozn2"
+     ]
+    },
+    {
+     "name_ko": "메커니즘 해석·이론·반례",
+     "desc_ko": "OPD가 기존 특징을 재가중할 뿐인지, KL이 꼭 필요한지, 교사의 실패까지 물려받는지, 자기증류가 다양성을 줄이고 특권 우도가 토큰 가치가 아닌지를 크로스코더·분산 경계·통제 실험으로 따진다.",
+     "papers": [
+      "jbqd9set4Q",
+      "kEggqPr5Wc",
+      "yjW1FRFDrN",
+      "kK5dgC2n6K",
+      "7bsXysvipt",
+      "YrFQfNdCBC",
+      "XND4c4fKFW",
+      "vhGIb7G58i"
+     ]
+    }
+   ]
+  },
+  {
+   "name_ko": "특권 문맥 자기교사(OPSD) 설계",
+   "shift_ko": "정답 힌트를 본 자신을 그대로 교사로 → 특권 편향을 통제하고 반성·동료·과거 경험·과업별 맥락으로 자기교사를 구성",
+   "problem_ko": "정답을 본 자기교사는 학생이 추론할 수 없는 지름길·스타일을 전이해 드리프트·탐색 위축·후반 성능 저하를 낳고, 정답이 없는 과업에서는 쓸 수 없다.",
+   "subs": [
+    {
+     "name_ko": "특권 편향·드리프트 교정",
+     "desc_ko": "핵심 구간만 짧게 증류하거나 기하 거리·층간 탐색 유지 신호·정/오답 힌트 대비·다중 마스크 참조·어텐션 증류·이웃 전문가 풀로 정답 조건 자기교사의 스타일 드리프트와 불안정을 줄인다.",
+     "papers": [
+      "1GB4DBIf4p",
+      "8gRfzWnWMZ",
+      "EKnbudzM6C",
+      "HIll7SzkSu",
+      "liW6AQ3OqV",
+      "qxev4MLvZW",
+      "3GvThWswFd",
+      "heXhxXigeE"
+     ]
+    },
+    {
+     "name_ko": "참조 해답 너머의 자기교사 구성",
+     "desc_ko": "다회 반성·재시도, 미검증 동료 풀이, 전부 틀린 롤아웃 간 대비, 배치 간 성공 축적, 거듭제곱 분포, 반사실 문맥, 과거 롤아웃 재학습, 교사-학생 공동학습으로 고정 정답 없이 자기교사 신호를 만든다.",
+     "papers": [
+      "UYnfig3045",
+      "x3b3MRHXX3",
+      "Q0YlZmclpr",
+      "jRJJKlciJo",
+      "zYUHbTHUw6",
+      "b6sqtFuUwe",
+      "eDtO9di9ih",
+      "V32KUCuNhr",
+      "trtvXobU44"
+     ]
+    },
+    {
+     "name_ko": "지식·사용자 맥락 특권정보",
+     "desc_ko": "검색 근거·수학 프리미티브·다국어 문맥·페르소나·사용자 루브릭·잠재 의도·공진화 루브릭을 특권정보로 설계해 지식·개인화·개방형 생성 능력을 내재화한다.",
+     "papers": [
+      "JBGQZyLEWh",
+      "PFjdmSCPA4",
+      "WDxzxRDx8G",
+      "eRW0CRmSe6",
+      "LUrQEH43d5",
+      "cgQptc28N7",
+      "hVIN8o7qlY"
+     ]
+    },
+    {
+     "name_ko": "LLM 밖 순차 예측 영역",
+     "desc_ko": "의료 언어 월드모델의 정답 이력, 오프라인 목표조건 RL의 근미래 상태, BCI 디코딩의 음성 사전을 특권 교사 정보로 써 롤아웃 오류 누적·약한 감독을 보완한다.",
+     "papers": [
+      "dnKYGyg70V",
+      "XjBn7gm35b",
+      "8OuDiCC4lw"
+     ]
+    }
+   ]
+  },
+  {
+   "name_ko": "다중 턴 에이전트로 확장",
+   "shift_ko": "단일 응답 추론 OPD → 턴·상태 단위 감독 배분, 환경 피드백 자기증류, 경험·기억 내재화",
+   "problem_ko": "다중 턴에서는 학생의 초기 오류가 이후 관측을 바꿔 교사 감독이 빠르게 무의미해지고, 결과 보상만으로는 어느 행동이 기여했는지 알 수 없다.",
+   "subs": [
+    {
+     "name_ko": "턴 단위 감독 배분과 교사 개입",
+     "desc_ko": "자연경사 보정·발산 기반 턴 중요도·최종 결과 보정·확률적 교사 개입·비동기 배치 선택·세계지식 증류·계획/실행 분리·온폴리시성 수준 분리로 외부 교사의 에이전트 OPD 감독을 어디에 줄지 정한다.",
+     "papers": [
+      "Pd6IfvSUrd",
+      "WWD5NfEeO2",
+      "o8vtAxsted",
+      "jP1CaRJ03z",
+      "UVPZsieErl",
+      "qECwbBiULR",
+      "Y8wsZl1c4s",
+      "ezmbV0t3L4",
+      "gJbDXyh1pV"
+     ]
+    },
+    {
+     "name_ko": "환경·이력 특권정보로 자기 크레딧",
+     "desc_ko": "거절된 도구 피드백·상태 전이·유사 이력의 행동 대비·성공 형제 궤적·상태별 특권 뷰를 본 자기교사로 토큰·턴 크레딧을 만들어 GRPO의 희소 보상을 보완한다.",
+     "papers": [
+      "2NjyZZ4VLT",
+      "A9LT4rmptP",
+      "MjIHuUCIDr",
+      "GUe8parm8V",
+      "PTO4ZmYpYT",
+      "hO1PWcnMT0"
+     ]
+    },
+    {
+     "name_ko": "경험·스킬·기억의 내재화",
+     "desc_ko": "자기 경험에서 스킬·메모리·반성 기술을 만들고 전이 가능한 것을 자기증류로 파라미터에 흡수하거나, 전체 문맥 교사로 압축 메모리·도구 그래프를 학습한다.",
+     "papers": [
+      "2uO2du40PO",
+      "AiTVmLVnt1",
+      "pIJ0FMoWhq",
+      "0T6Adl0o4z",
+      "VTsuAUDmeN",
+      "X4WbRy6BGr"
+     ]
+    }
+   ]
+  },
+  {
+   "name_ko": "멀티모달 이해·그라운딩",
+   "shift_ko": "텍스트 정답 힌트 → 축소 뷰·전사·캡션·깊이·전체 이벤트 등 특권 모달리티 교사와 시공간 기하를 반영한 증류",
+   "problem_ko": "MLLM은 입력에 있는 시각·음성 정보를 읽어내지 못하는 경우가 많고, 토큰 KL은 좌표·타임스탬프의 기하적 동치성을 무시해 그라운딩 신호가 편향된다.",
+   "subs": [
+    {
+     "name_ko": "특권 모달리티 단서로 지각 끌어내기",
+     "desc_ko": "축소 이미지·정답 전사·합성 장면 공간 안내·캡션(어시스턴트 턴)·깊이·영상·전체 이벤트·관계 증거를 본 교사로, 원 입력만 보는 학생의 OCR·지각·음성 대화·임베딩 능력을 끌어올린다.",
+     "papers": [
+      "FYCUwYTT6g",
+      "GB66TtL6SU",
+      "NYbFznej32",
+      "x7iX6FU1dV",
+      "vfQKqcFKbe",
+      "FnECAZmjmq",
+      "7EtSASfnVn",
+      "YtvWJGtGzI",
+      "Hrow05Quas"
+     ]
+    },
+    {
+     "name_ko": "시공간 기하 인지 OPD",
+     "desc_ko": "tIoU·IoU 기반 교정 분포·리스트 감독, 근거성·학습가능성 가중, 공간 발산 보정으로 좌표·구간 출력에 맞게 토큰 KL을 고친다.",
+     "papers": [
+      "EIoFLnJ7AE",
+      "WeKDI37cN1",
+      "sr7MI7H9gA",
+      "zvV9P60rcU"
+     ]
+    },
+    {
+     "name_ko": "반성·검증·판정 과업",
+     "desc_ko": "정답 조건·대조 교사로 반성적 수정, 환각 교정 회로, 방사선 리포트 오류 교정, 이미지 편집 보상모델·음성 판정 모델, 도구 기반 과학 주장 검증을 학습한다.",
+     "papers": [
+      "323rMmFiY8",
+      "1hA3HMyD74",
+      "NrJ9XaVHDD",
+      "qLzMjP0cNf",
+      "5nmkbdcMvZ",
+      "UsY1AKR8JG",
+      "vH2vmp8ezT"
+     ]
+    }
+   ]
+  },
+  {
+   "name_ko": "확산·플로우 생성과 확산 LM",
+   "shift_ko": "AR 텍스트 LLM의 토큰 KL → 확산·플로우의 학생 상태 속도 매칭과 블록·마스크 확산 LM으로 OPD 이식",
+   "problem_ko": "퓨스텝·AR 영상 생성기와 확산 LM은 자기 생성 상태에서 오류가 누적되는데, 교사-학생의 생성 과정·조건 정보가 달라 기존 증류 신호가 어긋난다.",
+   "subs": [
+    {
+     "name_ko": "퓨스텝·장기 롤아웃 생성기 증류",
+     "desc_ko": "학생 롤아웃에서 교사 속도 회귀, AR 점수 모델·실제 장영상 문맥 자기교사, 장기 분포 매칭, VLA 플로우 맵, 투기적 롤아웃·앵커 캐시로 소수 스텝·실시간 생성을 만든다.",
+     "papers": [
+      "Gw5ySwdrU1",
+      "AlPtNEYCnw",
+      "FlnhnuM3qO",
+      "lLjcKCHNI3",
+      "ccYdNI4WnD",
+      "pkmWaSlBJq",
+      "EhutNBs58R"
+     ]
+    },
+    {
+     "name_ko": "전문가 교사 통합과 확산 OPD 목적",
+     "desc_ko": "모달리티·능력별 RL 전문가, 이미지→비디오·비디오+다중뷰 이중 교사, 열화 참조 외삽, CFG 분기 인지 매칭으로 한 생성기에 여러 능력을 합친다.",
+     "papers": [
+      "2hkHTTSexE",
+      "SkOgWzmxMC",
+      "TGFT9c6e8W",
+      "Zr8MSV01KG",
+      "lf5k0V2l9r",
+      "KNK5aUOnD9"
+     ]
+    },
+    {
+     "name_ko": "자기 피드백 조건 자기증류",
+     "desc_ko": "자기 반성 텍스트·깨끗한 조건 이미지·캡션·해부 마스크·물리 시뮬레이션 교정을 조건으로 받은 자기교사로 T2I·다회 편집·영상-오디오·초음파 월드모델·물리 비디오를 후학습한다.",
+     "papers": [
+      "bYWDkFjA4k",
+      "Y0CBN3otSQ",
+      "f8mnyG0oJI",
+      "TDT8wlJowQ",
+      "noC2O6ZFgM"
+     ]
+    },
+    {
+     "name_ko": "확산 언어모델·확산 정책",
+     "desc_ko": "AR 교사를 블록·마스크 확산 LM과 확산 VLM에 맞게 보정(블록 경계·블록 내 미래 정보·궤적 마스크·양방향 점수)하거나, 정답 조건 궤적·ELBO 자기증류로 확산 LM을 가속·안정화한다.",
+     "papers": [
+      "ZnAAI3cg7p",
+      "sCvpzJ4vzb",
+      "k9hRsLVqDf",
+      "KeVhglxNFI",
+      "WyqZuE0Rdb",
+      "UNz3iuVVbo",
+      "Soo1kJI9oA"
+     ]
+    }
+   ]
+  },
+  {
+   "name_ko": "능력 통합·경량화·신뢰성",
+   "shift_ko": "강→약 단일 교사 전이 → 다중 전문가 병합·압축 복원·지속학습의 범용 부품, 그리고 공격·유출 표면 점검",
+   "problem_ko": "OPD가 후학습 파이프라인의 표준 부품이 되면서 전문가 간 그래디언트 충돌, 가지치기·토큰 축소 손상 복구, 망각, 교사 경유 포이즈닝·멤버십 유출이 새 병목으로 떠올랐다.",
+   "subs": [
+    {
+     "name_ko": "다중 교사 OPD 병합",
+     "desc_ko": "옵티마이저 업데이트 투영·교차 교사 가드·베이지안 교사 결합·교사 라우팅·세그먼트별 교사 배정으로 도메인 전문가를 한 학생에 합치고, RL 교사가 더 나은 이유와 그래디언트 동역학을 분석한다.",
+     "papers": [
+      "LZxfSX1Oqu",
+      "q5NpkqNLNY",
+      "kqCLUujaMh",
+      "RGI3iyJOsE",
+      "46ccnONDJU",
+      "LDgyEtkayX",
+      "6EtRxxQjwx",
+      "bL0K0Fcsdb"
+     ]
+    },
+    {
+     "name_ko": "압축·구조 변환 후 복원",
+     "desc_ko": "가지치기·선형 어텐션 변환·극단적 시각 토큰 축소·압축 문맥 학생을 원본(전체 문맥) 교사로 on-policy 복원하고, 복원을 고려해 가지치기·보정 단계를 설계한다.",
+     "papers": [
+      "FgjKyrV9Us",
+      "zoxktKfA83",
+      "YMhs6LEDZH",
+      "PtmbFJLpnv",
+      "KcSYdf3gss",
+      "dxLO4bR7B9"
+     ]
+    },
+    {
+     "name_ko": "지속학습과 망각",
+     "desc_ko": "취약 능력을 겨냥한 전문가 교사 선택, 토큰별 교사 정보 예산 제한, 그래프 탐색 이론으로 OPSD가 SFT보다 덜 잊는 이유와 방법을 다룬다.",
+     "papers": [
+      "NOH2A7lGJk",
+      "XrEbjPHYoe",
+      "zQnQL2xLJ9"
+     ]
+    },
+    {
+     "name_ko": "안전·보안",
+     "desc_ko": "교사 확률 조작 포이즈닝과 방어, 교사 특권 데이터의 멤버십 유출, 안전 핵심 토큰 중심 OPSD 정렬, 에이전트 단계별 개입 가드레일을 다룬다.",
+     "papers": [
+      "DzqjXJUOtD",
+      "nJrDPmSlNA",
+      "1MI7X0ZL2J",
+      "dUohJcw31i"
+     ]
+    }
+   ]
+  }
+ ],
+ "unplaced": []
+}
