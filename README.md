@@ -2,10 +2,11 @@
 
 NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문에서 키워드를 고르면 학회·연도별 편수와 그 연구를 낸 기관을 보여 주는 동향 페이지가 있다.
 그리고 NeurIPS 2026 채택 논문 9,094편을 분야·주제로 나누고, 의료 QA·의료 RAG·의료 에이전트·의료 LLM·RAG·on-policy/self-distillation 논문을 골라 정리했다.
+ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 중 제출 논문을 같은 방식으로 정리했다.
 
 ## 웹 페이지
 
-휴대폰에서도 열린다. 여섯 페이지는 서로 독립적이다.
+휴대폰에서도 열린다. 열한 페이지는 서로 독립적이다.
 
 | 페이지 | 내용 |
 |---|---|
@@ -15,6 +16,11 @@ NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문에서 키워드를 고�
 | [Medical QA 연구 지도](https://chpark-ml.github.io/ai-paper-trends/medical_qa.html) | Medical QA 논문을 갈래로 나눈 연구 흐름 |
 | [On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |
 | [데이터셋 트랙 의료 논문](https://chpark-ml.github.io/ai-paper-trends/med_datasets.html) | Evaluations & Datasets 트랙의 의료 논문 60편을 데이터·평가 종류별 갈래로 정리 |
+| [ICLR 2027 고득점 제출 리포트](https://chpark-ml.github.io/ai-paper-trends/iclr2027/report.html) | 분야·키워드 트렌드·관심 분야·최고 점수 논문 |
+| [ICLR 2027 논문 탐색기](https://chpark-ml.github.io/ai-paper-trends/iclr2027/explorer.html) | 고득점 제출 논문을 분야·세부 주제·키워드·점수로 걸러 보기 |
+| [ICLR 2027 의료 LLM 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/medical_llm.html) | 의료 LLM 논문을 갈래로 나눈 연구 흐름 |
+| [ICLR 2027 RAG·검색 에이전트 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/rag.html) | RAG·검색 에이전트 논문을 갈래로 나눈 연구 흐름 |
+| [ICLR 2027 On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/iclr2027/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |
 
 ## 숫자로 보기
 
@@ -44,6 +50,7 @@ NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문에서 키워드를 고�
 | `interests.html`, `explorer.html`, `medical_qa.html`, `opsd.html`, `med_datasets.html` | 위 웹 페이지의 원본 |
 | `trends.html`, `trends/` | 학회 연구 동향 페이지와 그 데이터 (학회·연도별 JSON) |
 | `data/venues/` | 학회·연도별 정규화 논문 표 (저자별 소속, 정규화된 기관; gzip JSON) |
+| `iclr2027/`, `data/iclr2027/`, `scripts/iclr2027/` | ICLR 2027 페이지, 판독·집계 결과, 생성 코드 |
 | `data/` | 모든 집계와 분류 결과 (JSON·CSV). 파일별 설명은 REPORT.md 끝에 있다 |
 | `scripts/` | 데이터 수집·분류·집계·페이지 생성 코드 |
 
@@ -61,6 +68,8 @@ bash scripts/fetch.sh && python3 scripts/decisions.py && python3 scripts/topic_t
 python3 scripts/build.py && python3 scripts/explorer.py && python3 scripts/branchmap.py
 for v in neurips icml iclr acl emnlp; do for y in 2025 2026; do python3 scripts/venues/fetch.py $v $y; done; done
 python3 scripts/venues/build.py
+python3 -I scripts/iclr2027/fetch.py && python3 -I scripts/iclr2027/targets.py && python3 -I scripts/iclr2027/trends.py
+python3 -I scripts/iclr2027/branchmap.py && python3 -I scripts/iclr2027/explorer.py && python3 -I scripts/iclr2027/report.py
 ```
 
 LLM 판독 단계의 결과는 `data/`에 저장돼 있어, 위 명령만으로 페이지와 문서를 다시 만들 수 있다. 의료 QA 벤치마크 본문 검색은 `scripts/medqa_bench/`에 따로 있다.
