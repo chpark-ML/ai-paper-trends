@@ -1,0 +1,1204 @@
+{
+ "N": {
+  "raw": 42789,
+  "active": 33451,
+  "reviewed27": 33296,
+  "target": 5215,
+  "top": 292,
+  "reviewed26": 13696
+ },
+ "score_hist": {
+  "1.00": 485,
+  "1.25": 1786,
+  "1.50": 198,
+  "1.75": 4008,
+  "2.00": 6631,
+  "2.25": 7228,
+  "2.50": 618,
+  "2.75": 6057,
+  "3.00": 4709,
+  "3.25": 1279,
+  "3.50": 23,
+  "3.75": 236,
+  "4.00": 38
+ },
+ "topics": [
+  {
+   "topic": "LLM agents / agentic",
+   "n_t": 467,
+   "n_r27": 3771,
+   "n_r26": 1078,
+   "s_t": 8.95,
+   "s_r27": 11.33,
+   "s_r26": 7.87,
+   "ci_t": [
+    8.21,
+    9.76
+   ],
+   "lift": 0.79,
+   "growth": 1.44,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Multi-agent systems",
+   "n_t": 84,
+   "n_r27": 975,
+   "n_r26": 385,
+   "s_t": 1.61,
+   "s_r27": 2.93,
+   "s_r26": 2.81,
+   "ci_t": [
+    1.3,
+    1.99
+   ],
+   "lift": 0.55,
+   "growth": 1.04,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Reinforcement learning w/ verifiable rewards (RLVR)",
+   "n_t": 75,
+   "n_r27": 500,
+   "n_r26": 225,
+   "s_t": 1.44,
+   "s_r27": 1.5,
+   "s_r26": 1.64,
+   "ci_t": [
+    1.15,
+    1.8
+   ],
+   "lift": 0.96,
+   "growth": 0.91,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "GRPO",
+   "n_t": 148,
+   "n_r27": 916,
+   "n_r26": 320,
+   "s_t": 2.84,
+   "s_r27": 2.75,
+   "s_r26": 2.34,
+   "ci_t": [
+    2.42,
+    3.32
+   ],
+   "lift": 1.03,
+   "growth": 1.18,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Reasoning models / long CoT",
+   "n_t": 115,
+   "n_r27": 833,
+   "n_r26": 701,
+   "s_t": 2.21,
+   "s_r27": 2.5,
+   "s_r26": 5.12,
+   "ci_t": [
+    1.84,
+    2.64
+   ],
+   "lift": 0.88,
+   "growth": 0.49,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Test-time scaling / compute",
+   "n_t": 65,
+   "n_r27": 313,
+   "n_r26": 246,
+   "s_t": 1.25,
+   "s_r27": 0.94,
+   "s_r26": 1.8,
+   "ci_t": [
+    0.98,
+    1.59
+   ],
+   "lift": 1.33,
+   "growth": 0.52,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Overthinking / efficient reasoning",
+   "n_t": 56,
+   "n_r27": 361,
+   "n_r26": 155,
+   "s_t": 1.07,
+   "s_r27": 1.08,
+   "s_r26": 1.13,
+   "ci_t": [
+    0.83,
+    1.39
+   ],
+   "lift": 0.99,
+   "growth": 0.96,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Diffusion language models",
+   "n_t": 62,
+   "n_r27": 356,
+   "n_r26": 123,
+   "s_t": 1.19,
+   "s_r27": 1.07,
+   "s_r26": 0.9,
+   "ci_t": [
+    0.93,
+    1.52
+   ],
+   "lift": 1.11,
+   "growth": 1.19,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Tool use / function calling",
+   "n_t": 71,
+   "n_r27": 588,
+   "n_r26": 154,
+   "s_t": 1.36,
+   "s_r27": 1.77,
+   "s_r26": 1.12,
+   "ci_t": [
+    1.08,
+    1.71
+   ],
+   "lift": 0.77,
+   "growth": 1.57,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "MCP (Model Context Protocol)",
+   "n_t": 5,
+   "n_r27": 58,
+   "n_r26": 27,
+   "s_t": 0.1,
+   "s_r27": 0.17,
+   "s_r26": 0.2,
+   "ci_t": [
+    0.04,
+    0.22
+   ],
+   "lift": 0.55,
+   "growth": 0.88,
+   "small_lift": true,
+   "small_growth": false
+  },
+  {
+   "topic": "Computer-use / GUI / web agents",
+   "n_t": 45,
+   "n_r27": 297,
+   "n_r26": 112,
+   "s_t": 0.86,
+   "s_r27": 0.89,
+   "s_r26": 0.82,
+   "ci_t": [
+    0.65,
+    1.15
+   ],
+   "lift": 0.97,
+   "growth": 1.09,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Software engineering agents",
+   "n_t": 83,
+   "n_r27": 543,
+   "n_r26": 55,
+   "s_t": 1.59,
+   "s_r27": 1.63,
+   "s_r26": 0.4,
+   "ci_t": [
+    1.29,
+    1.97
+   ],
+   "lift": 0.98,
+   "growth": 4.06,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Deep research / search agents",
+   "n_t": 40,
+   "n_r27": 272,
+   "n_r26": 91,
+   "s_t": 0.77,
+   "s_r27": 0.82,
+   "s_r26": 0.66,
+   "ci_t": [
+    0.56,
+    1.04
+   ],
+   "lift": 0.94,
+   "growth": 1.23,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "RAG",
+   "n_t": 44,
+   "n_r27": 453,
+   "n_r26": 277,
+   "s_t": 0.84,
+   "s_r27": 1.36,
+   "s_r26": 2.02,
+   "ci_t": [
+    0.63,
+    1.13
+   ],
+   "lift": 0.62,
+   "growth": 0.67,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Agent memory",
+   "n_t": 41,
+   "n_r27": 309,
+   "n_r26": 44,
+   "s_t": 0.79,
+   "s_r27": 0.93,
+   "s_r26": 0.32,
+   "ci_t": [
+    0.58,
+    1.06
+   ],
+   "lift": 0.85,
+   "growth": 2.89,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Self-evolving / self-improving",
+   "n_t": 80,
+   "n_r27": 632,
+   "n_r26": 123,
+   "s_t": 1.53,
+   "s_r27": 1.9,
+   "s_r26": 0.9,
+   "ci_t": [
+    1.23,
+    1.91
+   ],
+   "lift": 0.81,
+   "growth": 2.11,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Reward models / LLM-as-a-judge",
+   "n_t": 96,
+   "n_r27": 549,
+   "n_r26": 363,
+   "s_t": 1.84,
+   "s_r27": 1.65,
+   "s_r26": 2.65,
+   "ci_t": [
+    1.51,
+    2.24
+   ],
+   "lift": 1.12,
+   "growth": 0.62,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Process reward models (PRM)",
+   "n_t": 23,
+   "n_r27": 148,
+   "n_r26": 60,
+   "s_t": 0.44,
+   "s_r27": 0.44,
+   "s_r26": 0.44,
+   "ci_t": [
+    0.29,
+    0.66
+   ],
+   "lift": 0.99,
+   "growth": 1.01,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Hallucination",
+   "n_t": 61,
+   "n_r27": 419,
+   "n_r26": 347,
+   "s_t": 1.17,
+   "s_r27": 1.26,
+   "s_r26": 2.53,
+   "ci_t": [
+    0.91,
+    1.5
+   ],
+   "lift": 0.93,
+   "growth": 0.5,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Uncertainty / calibration (LLM)",
+   "n_t": 181,
+   "n_r27": 1457,
+   "n_r26": 400,
+   "s_t": 3.47,
+   "s_r27": 4.38,
+   "s_r26": 2.92,
+   "ci_t": [
+    3.01,
+    4.0
+   ],
+   "lift": 0.79,
+   "growth": 1.5,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Jailbreak / red teaming",
+   "n_t": 44,
+   "n_r27": 302,
+   "n_r26": 164,
+   "s_t": 0.84,
+   "s_r27": 0.91,
+   "s_r26": 1.2,
+   "ci_t": [
+    0.63,
+    1.13
+   ],
+   "lift": 0.93,
+   "growth": 0.76,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Interpretability / SAE",
+   "n_t": 98,
+   "n_r27": 631,
+   "n_r26": 265,
+   "s_t": 1.88,
+   "s_r27": 1.9,
+   "s_r26": 1.93,
+   "ci_t": [
+    1.54,
+    2.28
+   ],
+   "lift": 0.99,
+   "growth": 0.98,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Steering / activation editing",
+   "n_t": 22,
+   "n_r27": 181,
+   "n_r26": 53,
+   "s_t": 0.42,
+   "s_r27": 0.54,
+   "s_r26": 0.39,
+   "ci_t": [
+    0.28,
+    0.64
+   ],
+   "lift": 0.78,
+   "growth": 1.4,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Reward hacking / deception",
+   "n_t": 39,
+   "n_r27": 250,
+   "n_r26": 132,
+   "s_t": 0.75,
+   "s_r27": 0.75,
+   "s_r26": 0.96,
+   "ci_t": [
+    0.55,
+    1.02
+   ],
+   "lift": 1.0,
+   "growth": 0.78,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Unlearning",
+   "n_t": 42,
+   "n_r27": 295,
+   "n_r26": 167,
+   "s_t": 0.81,
+   "s_r27": 0.89,
+   "s_r26": 1.22,
+   "ci_t": [
+    0.6,
+    1.09
+   ],
+   "lift": 0.91,
+   "growth": 0.73,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Watermarking",
+   "n_t": 21,
+   "n_r27": 168,
+   "n_r26": 77,
+   "s_t": 0.4,
+   "s_r27": 0.5,
+   "s_r26": 0.56,
+   "ci_t": [
+    0.26,
+    0.61
+   ],
+   "lift": 0.8,
+   "growth": 0.9,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "KV cache / long-context efficiency",
+   "n_t": 169,
+   "n_r27": 945,
+   "n_r26": 307,
+   "s_t": 3.24,
+   "s_r27": 2.84,
+   "s_r26": 2.24,
+   "ci_t": [
+    2.79,
+    3.76
+   ],
+   "lift": 1.14,
+   "growth": 1.27,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Speculative decoding",
+   "n_t": 36,
+   "n_r27": 201,
+   "n_r26": 55,
+   "s_t": 0.69,
+   "s_r27": 0.6,
+   "s_r26": 0.4,
+   "ci_t": [
+    0.5,
+    0.95
+   ],
+   "lift": 1.14,
+   "growth": 1.5,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Quantization",
+   "n_t": 139,
+   "n_r27": 808,
+   "n_r26": 304,
+   "s_t": 2.67,
+   "s_r27": 2.43,
+   "s_r26": 2.22,
+   "ci_t": [
+    2.26,
+    3.14
+   ],
+   "lift": 1.1,
+   "growth": 1.09,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Mixture of Experts",
+   "n_t": 91,
+   "n_r27": 549,
+   "n_r26": 238,
+   "s_t": 1.74,
+   "s_r27": 1.65,
+   "s_r26": 1.74,
+   "ci_t": [
+    1.42,
+    2.14
+   ],
+   "lift": 1.06,
+   "growth": 0.95,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "State space / linear attention",
+   "n_t": 55,
+   "n_r27": 308,
+   "n_r26": 161,
+   "s_t": 1.05,
+   "s_r27": 0.93,
+   "s_r26": 1.18,
+   "ci_t": [
+    0.81,
+    1.37
+   ],
+   "lift": 1.14,
+   "growth": 0.79,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Vision-language-action (VLA) / embodied",
+   "n_t": 222,
+   "n_r27": 1103,
+   "n_r26": 283,
+   "s_t": 4.26,
+   "s_r27": 3.31,
+   "s_r26": 2.07,
+   "ci_t": [
+    3.74,
+    4.84
+   ],
+   "lift": 1.29,
+   "growth": 1.6,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "World models",
+   "n_t": 199,
+   "n_r27": 976,
+   "n_r26": 152,
+   "s_t": 3.82,
+   "s_r27": 2.93,
+   "s_r26": 1.11,
+   "ci_t": [
+    3.33,
+    4.37
+   ],
+   "lift": 1.3,
+   "growth": 2.64,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Video generation",
+   "n_t": 200,
+   "n_r27": 657,
+   "n_r26": 262,
+   "s_t": 3.84,
+   "s_r27": 1.97,
+   "s_r26": 1.91,
+   "ci_t": [
+    3.35,
+    4.39
+   ],
+   "lift": 1.94,
+   "growth": 1.03,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Flow matching",
+   "n_t": 110,
+   "n_r27": 575,
+   "n_r26": 229,
+   "s_t": 2.11,
+   "s_r27": 1.73,
+   "s_r26": 1.67,
+   "ci_t": [
+    1.75,
+    2.54
+   ],
+   "lift": 1.22,
+   "growth": 1.03,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "3D Gaussian splatting",
+   "n_t": 68,
+   "n_r27": 226,
+   "n_r26": 138,
+   "s_t": 1.3,
+   "s_r27": 0.68,
+   "s_r26": 1.01,
+   "ci_t": [
+    1.03,
+    1.65
+   ],
+   "lift": 1.92,
+   "growth": 0.67,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Multimodal LLM (MLLM/VLM)",
+   "n_t": 394,
+   "n_r27": 2215,
+   "n_r26": 1143,
+   "s_t": 7.56,
+   "s_r27": 6.65,
+   "s_r26": 8.35,
+   "ci_t": [
+    6.87,
+    8.3
+   ],
+   "lift": 1.14,
+   "growth": 0.8,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Unified multimodal understanding+generation",
+   "n_t": 47,
+   "n_r27": 168,
+   "n_r26": 91,
+   "s_t": 0.9,
+   "s_r27": 0.5,
+   "s_r26": 0.66,
+   "ci_t": [
+    0.68,
+    1.2
+   ],
+   "lift": 1.79,
+   "growth": 0.76,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Scientific discovery / AI scientist",
+   "n_t": 32,
+   "n_r27": 232,
+   "n_r26": 103,
+   "s_t": 0.61,
+   "s_r27": 0.7,
+   "s_r26": 0.75,
+   "ci_t": [
+    0.43,
+    0.86
+   ],
+   "lift": 0.88,
+   "growth": 0.93,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Formal math / theorem proving",
+   "n_t": 42,
+   "n_r27": 193,
+   "n_r26": 92,
+   "s_t": 0.81,
+   "s_r27": 0.58,
+   "s_r26": 0.67,
+   "ci_t": [
+    0.6,
+    1.09
+   ],
+   "lift": 1.39,
+   "growth": 0.86,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Benchmark / evaluation papers",
+   "n_t": 846,
+   "n_r27": 5488,
+   "n_r26": 2353,
+   "s_t": 16.22,
+   "s_r27": 16.48,
+   "s_r26": 17.18,
+   "ci_t": [
+    15.25,
+    17.25
+   ],
+   "lift": 0.98,
+   "growth": 0.96,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Synthetic data",
+   "n_t": 64,
+   "n_r27": 358,
+   "n_r26": 323,
+   "s_t": 1.23,
+   "s_r27": 1.08,
+   "s_r26": 2.36,
+   "ci_t": [
+    0.96,
+    1.56
+   ],
+   "lift": 1.14,
+   "growth": 0.46,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Data selection / curation",
+   "n_t": 48,
+   "n_r27": 236,
+   "n_r26": 150,
+   "s_t": 0.92,
+   "s_r27": 0.71,
+   "s_r26": 1.1,
+   "ci_t": [
+    0.69,
+    1.22
+   ],
+   "lift": 1.3,
+   "growth": 0.65,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Federated learning",
+   "n_t": 41,
+   "n_r27": 388,
+   "n_r26": 221,
+   "s_t": 0.79,
+   "s_r27": 1.17,
+   "s_r26": 1.61,
+   "ci_t": [
+    0.58,
+    1.06
+   ],
+   "lift": 0.67,
+   "growth": 0.72,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Differential privacy",
+   "n_t": 23,
+   "n_r27": 152,
+   "n_r26": 93,
+   "s_t": 0.44,
+   "s_r27": 0.46,
+   "s_r26": 0.68,
+   "ci_t": [
+    0.29,
+    0.66
+   ],
+   "lift": 0.97,
+   "growth": 0.67,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Graph neural networks",
+   "n_t": 45,
+   "n_r27": 377,
+   "n_r26": 347,
+   "s_t": 0.86,
+   "s_r27": 1.13,
+   "s_r26": 2.53,
+   "ci_t": [
+    0.65,
+    1.15
+   ],
+   "lift": 0.76,
+   "growth": 0.45,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Time series foundation models",
+   "n_t": 102,
+   "n_r27": 805,
+   "n_r26": 398,
+   "s_t": 1.96,
+   "s_r27": 2.42,
+   "s_r26": 2.91,
+   "ci_t": [
+    1.61,
+    2.37
+   ],
+   "lift": 0.81,
+   "growth": 0.83,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Protein / molecule",
+   "n_t": 156,
+   "n_r27": 931,
+   "n_r26": 398,
+   "s_t": 2.99,
+   "s_r27": 2.8,
+   "s_r26": 2.91,
+   "ci_t": [
+    2.56,
+    3.49
+   ],
+   "lift": 1.07,
+   "growth": 0.96,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Medical / clinical",
+   "n_t": 130,
+   "n_r27": 1139,
+   "n_r26": 571,
+   "s_t": 2.49,
+   "s_r27": 3.42,
+   "s_r26": 4.17,
+   "ci_t": [
+    2.1,
+    2.95
+   ],
+   "lift": 0.73,
+   "growth": 0.82,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Medical QA",
+   "n_t": 10,
+   "n_r27": 78,
+   "n_r26": 35,
+   "s_t": 0.19,
+   "s_r27": 0.23,
+   "s_r26": 0.26,
+   "ci_t": [
+    0.1,
+    0.35
+   ],
+   "lift": 0.82,
+   "growth": 0.92,
+   "small_lift": true,
+   "small_growth": false
+  },
+  {
+   "topic": "Causal inference",
+   "n_t": 254,
+   "n_r27": 1735,
+   "n_r26": 486,
+   "s_t": 4.87,
+   "s_r27": 5.21,
+   "s_r26": 3.55,
+   "ci_t": [
+    4.32,
+    5.49
+   ],
+   "lift": 0.93,
+   "growth": 1.47,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Continual learning",
+   "n_t": 119,
+   "n_r27": 812,
+   "n_r26": 287,
+   "s_t": 2.28,
+   "s_r27": 2.44,
+   "s_r26": 2.1,
+   "ci_t": [
+    1.91,
+    2.72
+   ],
+   "lift": 0.94,
+   "growth": 1.16,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Model merging",
+   "n_t": 22,
+   "n_r27": 98,
+   "n_r26": 68,
+   "s_t": 0.42,
+   "s_r27": 0.29,
+   "s_r26": 0.5,
+   "ci_t": [
+    0.28,
+    0.64
+   ],
+   "lift": 1.43,
+   "growth": 0.59,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Knowledge distillation",
+   "n_t": 437,
+   "n_r27": 2452,
+   "n_r26": 645,
+   "s_t": 8.38,
+   "s_r27": 7.36,
+   "s_r26": 4.71,
+   "ci_t": [
+    7.66,
+    9.16
+   ],
+   "lift": 1.14,
+   "growth": 1.56,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "In-context learning",
+   "n_t": 34,
+   "n_r27": 243,
+   "n_r26": 196,
+   "s_t": 0.65,
+   "s_r27": 0.73,
+   "s_r26": 1.43,
+   "ci_t": [
+    0.47,
+    0.91
+   ],
+   "lift": 0.89,
+   "growth": 0.51,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Personalization",
+   "n_t": 45,
+   "n_r27": 392,
+   "n_r26": 211,
+   "s_t": 0.86,
+   "s_r27": 1.18,
+   "s_r26": 1.54,
+   "ci_t": [
+    0.65,
+    1.15
+   ],
+   "lift": 0.73,
+   "growth": 0.76,
+   "small_lift": false,
+   "small_growth": false
+  },
+  {
+   "topic": "Pluralistic / cultural alignment",
+   "n_t": 12,
+   "n_r27": 78,
+   "n_r26": 81,
+   "s_t": 0.23,
+   "s_r27": 0.23,
+   "s_r26": 0.59,
+   "ci_t": [
+    0.13,
+    0.4
+   ],
+   "lift": 0.98,
+   "growth": 0.4,
+   "small_lift": true,
+   "small_growth": false
+  },
+  {
+   "topic": "Agent safety / guardrails",
+   "n_t": 25,
+   "n_r27": 249,
+   "n_r26": 78,
+   "s_t": 0.48,
+   "s_r27": 0.75,
+   "s_r26": 0.57,
+   "ci_t": [
+    0.32,
+    0.71
+   ],
+   "lift": 0.64,
+   "growth": 1.31,
+   "small_lift": false,
+   "small_growth": false
+  }
+ ],
+ "areas": [
+  {
+   "area": "foundation or frontier models, including LLMs",
+   "name_ko": "파운데이션·프런티어 모델 (LLM)",
+   "n_t": 814,
+   "n_r27": 5488,
+   "s_t": 15.61,
+   "s_r27": 16.48,
+   "lift": 0.95
+  },
+  {
+   "area": "applications to computer vision, audio, language, and other modalities",
+   "name_ko": "응용: 비전·오디오·언어 등",
+   "n_t": 767,
+   "n_r27": 3724,
+   "s_t": 14.71,
+   "s_r27": 11.18,
+   "lift": 1.31
+  },
+  {
+   "area": "generative models",
+   "name_ko": "생성 모델",
+   "n_t": 495,
+   "n_r27": 2173,
+   "s_t": 9.49,
+   "s_r27": 6.53,
+   "lift": 1.45
+  },
+  {
+   "area": "datasets and benchmarks",
+   "name_ko": "데이터셋·벤치마크",
+   "n_t": 354,
+   "n_r27": 2458,
+   "s_t": 6.79,
+   "s_r27": 7.38,
+   "lift": 0.92
+  },
+  {
+   "area": "applications to robotics, autonomy, planning",
+   "name_ko": "응용: 로보틱스·자율·계획",
+   "n_t": 313,
+   "n_r27": 1609,
+   "s_t": 6.0,
+   "s_r27": 4.83,
+   "lift": 1.24
+  },
+  {
+   "area": "alignment, fairness, safety, privacy, and societal considerations",
+   "name_ko": "정렬·공정성·안전·프라이버시",
+   "n_t": 308,
+   "n_r27": 2599,
+   "s_t": 5.91,
+   "s_r27": 7.81,
+   "lift": 0.76
+  },
+  {
+   "area": "reinforcement learning",
+   "name_ko": "강화학습",
+   "n_t": 272,
+   "n_r27": 1944,
+   "s_t": 5.22,
+   "s_r27": 5.84,
+   "lift": 0.89
+  },
+  {
+   "area": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
+   "name_ko": "표현 학습",
+   "n_t": 252,
+   "n_r27": 1640,
+   "s_t": 4.83,
+   "s_r27": 4.93,
+   "lift": 0.98
+  },
+  {
+   "area": "optimization",
+   "name_ko": "최적화",
+   "n_t": 218,
+   "n_r27": 1352,
+   "s_t": 4.18,
+   "s_r27": 4.06,
+   "lift": 1.03
+  },
+  {
+   "area": "applications to physical sciences (physics, chemistry, biology, etc.)",
+   "name_ko": "응용: 물리·화학·생물",
+   "n_t": 218,
+   "n_r27": 1606,
+   "s_t": 4.18,
+   "s_r27": 4.82,
+   "lift": 0.87
+  },
+  {
+   "area": "learning theory",
+   "name_ko": "학습 이론",
+   "n_t": 217,
+   "n_r27": 1164,
+   "s_t": 4.16,
+   "s_r27": 3.5,
+   "lift": 1.19
+  },
+  {
+   "area": "interpretability and explainable AI",
+   "name_ko": "해석 가능성",
+   "n_t": 160,
+   "n_r27": 1414,
+   "s_t": 3.07,
+   "s_r27": 4.25,
+   "lift": 0.72
+  },
+  {
+   "area": "probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",
+   "name_ko": "확률적 방법",
+   "n_t": 123,
+   "n_r27": 740,
+   "s_t": 2.36,
+   "s_r27": 2.22,
+   "lift": 1.06
+  },
+  {
+   "area": "other topics in machine learning (i.e., none of the above)",
+   "name_ko": "기타 ML",
+   "n_t": 117,
+   "n_r27": 902,
+   "s_t": 2.24,
+   "s_r27": 2.71,
+   "lift": 0.83
+  },
+  {
+   "area": "learning on graphs and other geometries & topologies",
+   "name_ko": "그래프·기하 학습",
+   "n_t": 112,
+   "n_r27": 777,
+   "s_t": 2.15,
+   "s_r27": 2.33,
+   "lift": 0.92
+  },
+  {
+   "area": "transfer learning, meta learning, and lifelong learning",
+   "name_ko": "전이·메타·평생 학습",
+   "n_t": 109,
+   "n_r27": 874,
+   "s_t": 2.09,
+   "s_r27": 2.62,
+   "lift": 0.8
+  },
+  {
+   "area": "learning on time series and dynamical systems",
+   "name_ko": "시계열·동역학계",
+   "n_t": 103,
+   "n_r27": 939,
+   "s_t": 1.98,
+   "s_r27": 2.82,
+   "lift": 0.7
+  },
+  {
+   "area": "infrastructure, software libraries, hardware, systems, etc.",
+   "name_ko": "인프라·시스템",
+   "n_t": 89,
+   "n_r27": 579,
+   "s_t": 1.71,
+   "s_r27": 1.74,
+   "lift": 0.98
+  },
+  {
+   "area": "applications to neuroscience & cognitive science",
+   "name_ko": "응용: 신경·인지과학",
+   "n_t": 87,
+   "n_r27": 590,
+   "s_t": 1.67,
+   "s_r27": 1.77,
+   "lift": 0.94
+  },
+  {
+   "area": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
+   "name_ko": "뉴로심볼릭·하이브리드",
+   "n_t": 53,
+   "n_r27": 449,
+   "s_t": 1.02,
+   "s_r27": 1.35,
+   "lift": 0.75
+  },
+  {
+   "area": "causal reasoning",
+   "name_ko": "인과 추론",
+   "n_t": 34,
+   "n_r27": 275,
+   "s_t": 0.65,
+   "s_r27": 0.83,
+   "lift": 0.79
+  }
+ ]
+}
