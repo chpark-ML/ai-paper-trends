@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 학회 논문 동향</title>
+<meta name="description" content="NeurIPS 2026 채택 논문, ICLR 2027 고득점 제출, 5개 학회 동향 페이지를 한 화면에서 오가며 본다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: a menu (left on wide screens, a select on phones) and the chosen page filling the rest.
+   With no page chosen, the right side lists every page with a line on what it holds. */
+:root {
+  --bg: #f4f6f7; --surface: #ffffff; --line: #d6dde1; --ink: #12191d; --ink-2: #47545b; --ink-3: #7a868c;
+  --accent: #0b6b74; --accent-soft: #e1f0f1; --chip: #edf1f3;
+  --f-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, "IBM Plex Sans KR", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #101518; --surface: #171e22; --line: #2c363c; --ink: #edf2f4; --ink-2: #b4c0c6; --ink-3: #85929a; --accent: #5cc4cd; --accent-soft: #14353a; --chip: #212a30; }
+}
+:root[data-theme="dark"] { --bg: #101518; --surface: #171e22; --line: #2c363c; --ink: #edf2f4; --ink-2: #b4c0c6; --ink-3: #85929a; --accent: #5cc4cd; --accent-soft: #14353a; --chip: #212a30; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.app { display: grid; grid-template-columns: 264px minmax(0, 1fr); height: 100vh; height: 100dvh; }
+aside { background: var(--surface); border-right: 1px solid var(--line); overflow-y: auto; padding: 22px 12px 32px; }
+.brand { display: block; padding: 0 10px 6px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 17px; line-height: 1.35; }
+.brand small { display: block; margin-top: 3px; font: 500 11px var(--f-mono); letter-spacing: .06em; color: var(--ink-3); }
+nav h2 { margin: 20px 10px 6px; font: 600 11.5px var(--f-mono); letter-spacing: .05em; color: var(--ink-3); }
+nav a { display: block; padding: 7px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: 14.5px; line-height: 1.4; }
+nav a:hover { background: var(--chip); color: var(--ink); }
+nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.bar { display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar .cur { flex: 1; min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar select { display: none; }
+.bar .ext { font-size: 13.5px; white-space: nowrap; }
+iframe { flex: 1; width: 100%; border: 0; background: var(--bg); }
+.home { flex: 1; overflow-y: auto; padding: 36px 24px 72px; }
+.home-in { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 34px; }
+.home h1 { margin: 0; font-size: clamp(24px, 4.4vw, 34px); line-height: 1.3; letter-spacing: -0.015em; }
+.home .lead { margin: 10px 0 0; color: var(--ink-2); max-width: 70ch; }
+.home h2 { margin: 0; font-size: 19px; }
+.home .note { margin: 2px 0 12px; color: var(--ink-3); font-size: 13.5px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.card { display: block; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; color: var(--ink); text-decoration: none; }
+.card:hover { border-color: var(--accent); }
+.card b { display: block; margin-bottom: 4px; font-size: 15.5px; }
+.card span { color: var(--ink-2); font-size: 13.5px; line-height: 1.55; }
+@media (max-width: 860px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  aside { display: none; }
+  .bar { padding: 8px 16px; }
+  .bar .cur { display: none; }
+  .bar select { display: block; flex: 1; min-width: 0; padding: 8px 10px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+  .home { padding: 24px 16px 56px; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <a class="brand" href="#">AI 학회 논문 동향<small>NEURIPS 2026 · ICLR 2027 · 5개 학회</small></a>
+    <nav aria-label="페이지"><h2>5개 학회 동향</h2><a href="#trends.html" data-path="trends.html">학회 연구 동향</a><h2>NeurIPS 2026 채택 논문</h2><a href="#interests.html" data-path="interests.html">관심 분야 리포트</a><a href="#explorer.html" data-path="explorer.html">논문 탐색기</a><a href="#medical_qa.html" data-path="medical_qa.html">Medical QA 연구 지도</a><a href="#opsd.html" data-path="opsd.html">On-policy·Self-distillation 연구 지도</a><a href="#med_datasets.html" data-path="med_datasets.html">데이터셋 트랙 의료 논문</a><h2>ICLR 2027 고득점 제출</h2><a href="#iclr2027/report.html" data-path="iclr2027/report.html">리포트</a><a href="#iclr2027/explorer.html" data-path="iclr2027/explorer.html">논문 탐색기</a><a href="#iclr2027/medical_llm.html" data-path="iclr2027/medical_llm.html">의료 LLM 연구 지도</a><a href="#iclr2027/rag.html" data-path="iclr2027/rag.html">RAG·검색 에이전트 연구 지도</a><a href="#iclr2027/opsd.html" data-path="iclr2027/opsd.html">On-policy·Self-distillation 연구 지도</a></nav>
+  </aside>
+  <main>
+    <div class="bar">
+      <select id="pick" aria-label="페이지 선택"><option value="">전체 페이지 (처음 화면)</option><optgroup label="5개 학회 동향"><option value="trends.html">학회 연구 동향</option></optgroup><optgroup label="NeurIPS 2026 채택 논문"><option value="interests.html">관심 분야 리포트</option><option value="explorer.html">논문 탐색기</option><option value="medical_qa.html">Medical QA 연구 지도</option><option value="opsd.html">On-policy·Self-distillation 연구 지도</option><option value="med_datasets.html">데이터셋 트랙 의료 논문</option></optgroup><optgroup label="ICLR 2027 고득점 제출"><option value="iclr2027/report.html">리포트</option><option value="iclr2027/explorer.html">논문 탐색기</option><option value="iclr2027/medical_llm.html">의료 LLM 연구 지도</option><option value="iclr2027/rag.html">RAG·검색 에이전트 연구 지도</option><option value="iclr2027/opsd.html">On-policy·Self-distillation 연구 지도</option></optgroup></select>
+      <span class="cur" id="cur">전체 페이지</span>
+      <a class="ext" id="ext" target="_blank" rel="noopener" hidden>새 탭에서 열기 ↗</a>
+    </div>
+    <div class="home" id="home">
+      <div class="home-in">
+        <header>
+          <h1>AI 학회 논문 동향</h1>
+          <p class="lead">모든 페이지를 이 화면에서 본다. 왼쪽 메뉴(휴대폰은 위쪽 목록)나 아래 카드에서 페이지를 고르면 오른쪽에 열린다. 주소 끝의 #이 지금 보는 페이지라서, 그 주소를 그대로 공유하면 같은 페이지가 열린다.</p>
+        </header>
+        <section><h2>5개 학회 동향</h2><p class="note">NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문</p><div class="cards"><a class="card" href="#trends.html"><b>학회 연구 동향</b><span>키워드별 학회·연도 편수와 그 연구를 낸 기관 순위</span></a></div></section><section><h2>NeurIPS 2026 채택 논문</h2><p class="note">채택 논문 9,094편</p><div class="cards"><a class="card" href="#interests.html"><b>관심 분야 리포트</b><span>학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 논문 목록, 하이라이트, 연구 제안</span></a><a class="card" href="#explorer.html"><b>논문 탐색기</b><span>전체 9,094편을 분야·세부 주제·키워드·발표 형식으로 걸러 보기</span></a><a class="card" href="#medical_qa.html"><b>Medical QA 연구 지도</b><span>Medical QA 논문을 갈래로 나눈 연구 흐름</span></a><a class="card" href="#opsd.html"><b>On-policy·Self-distillation 연구 지도</b><span>OPD·OPSD 논문을 갈래로 나눈 연구 흐름</span></a><a class="card" href="#med_datasets.html"><b>데이터셋 트랙 의료 논문</b><span>Evaluations &amp; Datasets 트랙의 의료 논문 60편을 데이터·평가 종류별 갈래로 정리</span></a></div></section><section><h2>ICLR 2027 고득점 제출</h2><p class="note">결정 발표 전 · 리뷰어 전원 3점 이상 5,215편</p><div class="cards"><a class="card" href="#iclr2027/report.html"><b>리포트</b><span>분야·키워드 트렌드·관심 분야·최고 점수 논문</span></a><a class="card" href="#iclr2027/explorer.html"><b>논문 탐색기</b><span>고득점 제출 논문을 분야·세부 주제·키워드·점수로 걸러 보기</span></a><a class="card" href="#iclr2027/medical_llm.html"><b>의료 LLM 연구 지도</b><span>의료 LLM 논문을 갈래로 나눈 연구 흐름</span></a><a class="card" href="#iclr2027/rag.html"><b>RAG·검색 에이전트 연구 지도</b><span>RAG·검색 에이전트 논문을 갈래로 나눈 연구 흐름</span></a><a class="card" href="#iclr2027/opsd.html"><b>On-policy·Self-distillation 연구 지도</b><span>OPD·OPSD 논문을 갈래로 나눈 연구 흐름</span></a></div></section>
+      </div>
+    </div>
+    <iframe id="view" title="선택한 페이지" hidden></iframe>
+  </main>
+</div>
+<script>
+const PAGES = [{"path": "trends.html", "label": "5개 학회 동향 · 학회 연구 동향"}, {"path": "interests.html", "label": "NeurIPS 2026 채택 논문 · 관심 분야 리포트"}, {"path": "explorer.html", "label": "NeurIPS 2026 채택 논문 · 논문 탐색기"}, {"path": "medical_qa.html", "label": "NeurIPS 2026 채택 논문 · Medical QA 연구 지도"}, {"path": "opsd.html", "label": "NeurIPS 2026 채택 논문 · On-policy·Self-distillation 연구 지도"}, {"path": "med_datasets.html", "label": "NeurIPS 2026 채택 논문 · 데이터셋 트랙 의료 논문"}, {"path": "iclr2027/report.html", "label": "ICLR 2027 고득점 제출 · 리포트"}, {"path": "iclr2027/explorer.html", "label": "ICLR 2027 고득점 제출 · 논문 탐색기"}, {"path": "iclr2027/medical_llm.html", "label": "ICLR 2027 고득점 제출 · 의료 LLM 연구 지도"}, {"path": "iclr2027/rag.html", "label": "ICLR 2027 고득점 제출 · RAG·검색 에이전트 연구 지도"}, {"path": "iclr2027/opsd.html", "label": "ICLR 2027 고득점 제출 · On-policy·Self-distillation 연구 지도"}];
+const byPath = Object.fromEntries(PAGES.map(p => [p.path, p]));
+const $ = s => document.querySelector(s);
+const view = $('#view'), home = $('#home'), cur = $('#cur'), ext = $('#ext'), pick = $('#pick');
+const TITLE = document.title;
+let loaded = null;  // the page the iframe holds now, so a click on it does not reload it
+
+function show(path, load = true) {
+  const p = byPath[path];  // only listed pages open; anything else in the address shows the start screen
+  document.querySelectorAll('nav a').forEach(a => a.dataset.path === path ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  pick.value = p ? path : '';
+  if (!p) {
+    view.hidden = true; home.hidden = false; ext.hidden = true;
+    cur.textContent = '전체 페이지'; document.title = TITLE;
+    return;
+  }
+  home.hidden = true; view.hidden = false; ext.hidden = false;
+  if (load && loaded !== path) { view.src = path; loaded = path; }
+  cur.textContent = p.label; ext.href = path; document.title = p.label + ' · ' + TITLE;
+}
+
+const route = () => show(decodeURIComponent(location.hash.slice(1)));
+window.addEventListener('hashchange', route);
+pick.addEventListener('change', () => { location.hash = pick.value; });
+// A link inside a page (e.g. the ICLR report linking a research map) changes the iframe: follow it in the menu.
+view.addEventListener('load', () => {
+  let at;
+  try { at = new URL(view.contentWindow.location.href).pathname; } catch (err) { return; }
+  const base = new URL('.', location.href).pathname;
+  if (!at.startsWith(base)) return;
+  at = decodeURIComponent(at.slice(base.length));
+  loaded = at;
+  if (byPath[at] && at !== decodeURIComponent(location.hash.slice(1))) { history.replaceState(null, '', '#' + at); show(at, false); }
+});
+route();
+</script>
+</body>
+</html>
