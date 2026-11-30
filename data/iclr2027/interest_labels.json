@@ -1,0 +1,6717 @@
+[
+ {
+  "id": "07yzzNm8j7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "08LXl1mANz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "0EeNLyAKSb",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "원시 문서에서 검색 에이전트용 QA·증거 레이블을 자동 구축하는 데이터 파이프라인 DocArena"
+ },
+ {
+  "id": "0Hu8TxNOqW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "0IJBxo578w",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "0MZtRDw81t",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "지식 기반 VQA에서 교차 궤적 검증으로 유사 개체 오인을 줄이는 테스트타임 스케일링 DiVE"
+ },
+ {
+  "id": "0T6Adl0o4z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM tool planning",
+  "summary_ko": "도구 그래프를 토큰화하고 온폴리시 도구 문맥 증류로 학습하는 LLM 도구 계획 GRAFT"
+ },
+ {
+  "id": "0imYw5ajm4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "0ixgCzanCD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "0zTjUsZYxz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1BgLPiFs5i",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1E1Id8744W",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "웹 검색으로 최신 개체 참조 이미지를 찾아 생성하는 에이전트형 이미지 생성 벤치마크 Savanna"
+ },
+ {
+  "id": "1GB4DBIf4p",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "핵심 구간에만 짧게 적용하는 선택적 온폴리시 자기증류로 추론 RL을 개선하는 STEPS"
+ },
+ {
+  "id": "1MI7X0ZL2J",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM safety alignment",
+  "summary_ko": "안전 핵심 토큰에만 집중해 효율을 높인 온폴리시 자기증류 안전 정렬 EOPSA"
+ },
+ {
+  "id": "1OW8KrZY8s",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1SqnHfZJja",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1TM3o2opPt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1caM4AChuR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1hA3HMyD74",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "VLM video reasoning",
+  "summary_ko": "정답 여부를 조건으로 한 교사의 온폴리시 증류로 비디오 VLM 반성적 다회차 추론 학습 CCOPD"
+ },
+ {
+  "id": "1k4rCXykad",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1kdyECT6ST",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1mVOXtbUnS",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "1uKiakJHan",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정답 우도 증가량으로 롤아웃 없이 검색 에이전트의 과정 보상을 만드는 DeltaPRM"
+ },
+ {
+  "id": "1yBVddIkKK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "20aqR8E6En",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "25z7pNpv1b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "28LiMirlkC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2Hr4PyIsGt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2NjyZZ4VLT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM tool-use agents",
+  "summary_ko": "거절된 도구 호출 피드백을 보강해 양방향 자기증류로 에이전트 RL을 돕는 BEAD"
+ },
+ {
+  "id": "2RuXSrvuem",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2XrIHeO9jb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2dhoYgHiC2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2hkHTTSexE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "flow-matching image generation",
+  "summary_ko": "열화 참조로 외삽 방향을 강화한 플로우 매칭 모델용 온폴리시 증류 DreOPD"
+ },
+ {
+  "id": "2kikxAC7hB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "2rFN9LiyVH",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "RAG용 KV 캐시 재사용 기법의 정확도 손실을 측정하는 평가 방법론과 데이터 생성 도구 Boxoffice"
+ },
+ {
+  "id": "2uO2du40PO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM agents",
+  "summary_ko": "자기 경험에서 스킬을 합성하고 적합한 스킬은 자기증류로 내재화하는 LLM 에이전트 CASU"
+ },
+ {
+  "id": "2xy815Qm47",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "323rMmFiY8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM deepfake detection",
+  "summary_ko": "대조적 교사 문맥의 온폴리시 자기증류로 MLLM 딥페이크 탐지의 반성적 추론 강화 SeeTR"
+ },
+ {
+  "id": "339swmaY5N",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "36IAuaaGIZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3GvThWswFd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "정답을 본 교사의 어텐션까지 학생에 증류하는 온폴리시 자기증류 OPASD"
+ },
+ {
+  "id": "3QjD8Nv1A6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3WJt45k8b3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3YkirBMDWU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3appZGYsMg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3gM8Kufk6y",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3lSas96zVV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "3orA8cWU7W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "46ccnONDJU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multimodal VLM reasoning",
+  "summary_ko": "언어·그라운딩 전문가를 베이지안으로 결합한 교사로 멀티모달 온폴리시 증류 LEGO-OPD"
+ },
+ {
+  "id": "4C7KaZ5JSA",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "4HiVB5eVlZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "4HmKWgvoR5",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "실웹 경험 메모리로 로컬 검색 환경을 보정해 딥서치 RL 비용을 줄이는 SEA"
+ },
+ {
+  "id": "4URcCTVNZQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "4fy7N1aVYn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "509ozbvjTG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "50wZa8inrE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "5DaGkXBgC8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "5LLu9seteI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "5TNkBy1xcM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "5fybnwuRtW",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "영상을 검색·시청해 답하는 오픈웹 에이전트형 비디오 브라우징 벤치마크와 에이전트 Video-Browser"
+ },
+ {
+  "id": "5nZYvSLKhV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "5nmkbdcMvZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "image editing reward model",
+  "summary_ko": "체크리스트를 본 특권 교사의 온폴리시 자기증류로 이미지 편집 보상모델 학습 CheckDistill"
+ },
+ {
+  "id": "5offY6ZcaQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "63b2JLGQOn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6BgHc3SjtG",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "증거·결론 공진화로 1억 토큰 코퍼스 위 에이전트 추론을 돕는 하네스 LongHarness"
+ },
+ {
+  "id": "6E6432FEEO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6EtRxxQjwx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "autonomous driving VLA",
+  "summary_ko": "보상 분산 인식 RL로 상보적 주행 전문가를 만들고 온폴리시 증류로 통합하는 Driving-OPD"
+ },
+ {
+  "id": "6P6jv40NjZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6PpWZhmZ6l",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "웹 검색으로 롱테일 개체를 찾아 전사하는 검색 증강 음성 인식 에이전트 Search-ASR"
+ },
+ {
+  "id": "6TN5XjXY6B",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6UUCCjEynY",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "HotpotQA 등 멀티홉 QA 벤치마크의 결함을 감사·수정해 RAG 평가 기준을 재정립"
+ },
+ {
+  "id": "6W54LGr4yM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6WXGN1g1Fr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6co6OsqoT3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6inpXQUf97",
+  "cats": [
+   "medical_agent",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "반사실적 단계 가격 책정으로 순차적 의료 진단 에이전트의 RL 신용 할당 개선 CoSteP"
+ },
+ {
+  "id": "6v4Si7sR7o",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "6wfS5dCSF7",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM 어텐션 가중치를 선형 프로브로 읽어 RAG 문장 단위 인용을 생성하는 CiteProbe"
+ },
+ {
+  "id": "6x2I3ITASd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "719zzAvpdc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "77pnh3sHhV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7E9jt5PQ7S",
+  "cats": [
+   "medical_agent",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "특권 환자 정보로 묻지 않은 질문까지 신용을 주는 다회차 의료 문진 RL PCQC"
+ },
+ {
+  "id": "7EkDxCbiuO",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "문헌 반응 메커니즘 그림을 검색해 활용하는 시각 기반 반응 메커니즘 예측 MechaVLM"
+ },
+ {
+  "id": "7EtSASfnVn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "omni-modal audio-visual reasoning",
+  "summary_ko": "오디오-비주얼 결합 추론 벤치마크·데이터와 모달리티 분해 자기증류 OmniReasoning"
+ },
+ {
+  "id": "7F6l2JI9Fn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7LUU7dOK8Q",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7QZdomYFXD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM post-training (math, code, tool use)",
+  "summary_ko": "학생의 실패 답안을 최소 수정한 정답으로 근-온폴리시 학습하는 투영 증류"
+ },
+ {
+  "id": "7SjXsz9A80",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7bsXysvipt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "OPD theory for LLMs",
+  "summary_ko": "온폴리시 증류의 시간 신용 규칙별 그래디언트 분산 지평 스케일링을 엄밀히 분석"
+ },
+ {
+  "id": "7gD307Meeo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7kbo1DjUvJ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7u9QRzksL5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "7vCTvCbDep",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "88aYUPczhq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8OuDiCC4lw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "language BCI speech decoding",
+  "summary_ko": "음성 교사 혼합과 특권 온폴리시 자기증류로 언어 BCI 신경 디코딩을 개선한 MOST-OPSD"
+ },
+ {
+  "id": "8TjfC8h4iz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8UBXpZ0n2K",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8YlT0AchRV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8d1C6Gf5cl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8gRfzWnWMZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "상태 선택·SGD·목표 평활화로 희소·안정·고속화한 온폴리시 자기증류 S³-OPSD"
+ },
+ {
+  "id": "8nVhRvPkoB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "8o9IHeHKOh",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9G6X8auUdk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9NcLBhJett",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9PlqJbGOfE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9SlV59TAcV",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "소량 고품질 궤적과 루프 인지 필터링으로 딥리서치 에이전트를 학습하는 daVinci-Searcher"
+ },
+ {
+  "id": "9V4bHxQRc4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9cqxQw3DMn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9kGzeI4Wgn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "9xH6ZcIUv4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "A3NX4PJc0I",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "A7LRs2y204",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "A9LT4rmptP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM agents",
+  "summary_ko": "이력 정렬 행동 대비로 특권정보를 구성하는 에이전트 온폴리시 자기증류 HASD"
+ },
+ {
+  "id": "ANUVkCFGmb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AULx4qdRPs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AeotKSTZrH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AiTVmLVnt1",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM agents",
+  "summary_ko": "전이 보상 기반 메모리 편집과 자기증류 통합을 함께 학습하는 에이전트 RL MECA"
+ },
+ {
+  "id": "AlPtNEYCnw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "AR video generation",
+  "summary_ko": "AR 모델 점수로 양방향 교사 없이 퓨스텝 비디오 생성기를 증류하는 On-Policy Forcing"
+ },
+ {
+  "id": "An4EXp1kt0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AnSVg6D6pK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AsDkLi7mAk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AuhSYSUfO6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Aunry83bAy",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "AzyMEGzxFy",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "B4kFuN1Azr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "B65JGdo51z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BASjNTb7kE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BBazok7QP3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM reasoning",
+  "summary_ko": "학생 생성 접두부에 교사를 적응시켜 온폴리시 증류를 개선하는 공동학습 SCOUT"
+ },
+ {
+  "id": "BDTpce4JCC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BKaIISNKkO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BOyTp7MiOV",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색 에이전트와 비평가 역할을 공진화시키는 자기개선 검색 에이전트 CAFE"
+ },
+ {
+  "id": "BRz6kEJFs7",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM 문장 구조화로 흉부 X선 제로샷 다중작업을 개선한 비전-언어 사전학습 SentZero"
+ },
+ {
+  "id": "BUZoqCgWXn",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정답 없는 의료·법률 과제에서 LLM 아첨성 판단 변경의 지속성을 평가하는 SOLIPS"
+ },
+ {
+  "id": "BWw1mzIisX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BcSLVt0VMu",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "에이전트 검색 생태계의 콘텐츠 에이전트 경쟁을 분석하고 후생 증진 메커니즘을 설계한 DEC"
+ },
+ {
+  "id": "Bd47PXo8f6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "반사실 가치 모델로 교사 행동의 이득을 추정해 모방을 조절하는 온폴리시 증류 CFOPD"
+ },
+ {
+  "id": "BnxBls3w8x",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BwKroCsz1W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ByTiyPcxn0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "BzSjz4MgZ3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "C3TIsOmStE",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "임상 시계열을 VLM 차트 표현에 주입해 위험 예측·시간 질의응답을 하는 어댑터 ViSTA"
+ },
+ {
+  "id": "CByAJ2zQdl",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "웹 페이지를 객체로 컴파일해 검색·브라우징을 통합한 에이전트 웹 접근 인터페이스 Web$hell"
+ },
+ {
+  "id": "CS0Sx3gpKP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "약한 모델 쌍의 로짓 차이로 프록시 교사를 만들어 강한 학생을 증류하는 W2S-OPD"
+ },
+ {
+  "id": "CXSB8FgWxu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "CjfiLD0imi",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "CriSopAQzW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "CwnWJy2XZr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "CxFAO6u9vL",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "D2AfBRZ01K",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "D6dtJQVk5f",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DAA5EWl9Ae",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DMeOaBA5hO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DNqLcirNz5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DQwi6rvyD6",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색된 지오태그 이미지를 조건으로 위치를 생성하는 검색증강 플로 매칭 RAFMa"
+ },
+ {
+  "id": "DTXigl9Qsf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DYFfmOhBcV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DfBO0aFJqf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DfQ3hgmXJI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Dgx5g0L9qg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Ds2rDCUAHc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DsF9dWgvpF",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "DzqjXJUOtD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "OPD poisoning attacks (math, code)",
+  "summary_ko": "온폴리시 증류 교사 확률을 조작해 트리거를 증폭하는 공격 Echo Poisoning과 방어 Sentinel"
+ },
+ {
+  "id": "EB3UnwGdtD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EIoFLnJ7AE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "VLM dynamic spatial reasoning",
+  "summary_ko": "근거성·학습가능성 신호로 교사 감독을 재배분하는 VLM 공간추론 온폴리시 증류 G²-OPD"
+ },
+ {
+  "id": "EJvMUow9ou",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EKnbudzM6C",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "층간 탐색 유지 신호로 자기교사 지도를 조절하는 온폴리시 자기증류 RESD"
+ },
+ {
+  "id": "ELbKq3PrHc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ERyfhFnfcY",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EZIT4KKU9j",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EZP3iNLKPJ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Ec8ZUoTRZ0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EhutNBs58R",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "AR image generation",
+  "summary_ko": "비동기 투기적 롤아웃으로 AR 이미지 생성기의 온폴리시 증류를 가속하는 AOSR"
+ },
+ {
+  "id": "EkkRujJohS",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "의사 에이전트가 대화·검사·진찰로 근거를 능동 수집하는 멀티모달 임상 샌드박스 OmniClinic"
+ },
+ {
+  "id": "ElDLETb4Xn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EmKx9dIbAs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EnLqDyNpC6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EoTAuTzgJZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "EsR3RW9WcO",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "원자 사실 그래프로 장문 문서 비사실형 질의응답을 이끄는 프레임워크와 벤치마크 FactWeaver"
+ },
+ {
+  "id": "Ez2fKIyYoo",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "어텐션 헤드 출력 풀링·선형 프로브로 RAG 문맥 환각을 탐지하는 HeadAxis"
+ },
+ {
+  "id": "F7WOprbcat",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "계속 탐색의 한계효용을 반사실 롤아웃으로 추정해 검색 중단 시점을 학습하는 Action-Timing"
+ },
+ {
+  "id": "F9RSsSAFP8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FAvbFOP5f7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FB0LQKXNBI",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "IoU 보상과 질병 라벨·LLM 심판 보상의 2단계 GRPO로 방사선 리포트를 생성하는 VIGOR"
+ },
+ {
+  "id": "FKIWSV1kSL",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FOQO99yuux",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FYCUwYTT6g",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM perception",
+  "summary_ko": "합성 장면의 공간 안내를 특권정보로 쓰는 MLLM 온폴리시 자기증류 Where-OPD"
+ },
+ {
+  "id": "FaTXdk2WIv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FdHe9n4KwL",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FgNg0T6sTW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FgjKyrV9Us",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM pruning for distillation",
+  "summary_ko": "증류가 복구할 수 있는 부분을 제거하는 LLM 증류 인지 가지치기 DAP"
+ },
+ {
+  "id": "Fj1JACpMeM",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "개인 파일로 옴니모달 하이퍼그래프 지식베이스를 구축·유지하는 에이전트 시스템 KnowledgeClaw"
+ },
+ {
+  "id": "FlnhnuM3qO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "AR video generation",
+  "summary_ko": "실제 장영상 문맥을 쓰는 자기 교사로 퓨스텝 AR 비디오 생성기를 후학습하는 OPSD-V"
+ },
+ {
+  "id": "FnECAZmjmq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "spoken dialogue models",
+  "summary_ko": "전사·근거를 본 자신을 교사로 쓰는 음성 대화 모델 계층적 온폴리시 자기증류 VoxOPD"
+ },
+ {
+  "id": "Fprv3ftIzX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "FszvpTQqwg",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색된 유사 객체 영상으로 테스트 시점 적응하는 객체 일관 비디오 아웃페인팅 RAVO"
+ },
+ {
+  "id": "FtBATWQmg4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "G0eMUChdpQ",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "Med-LVLM의 의학 개념 활용 실패를 분석하고 디코더 활성 편집으로 VQA를 개선한 MedSteer"
+ },
+ {
+  "id": "GB66TtL6SU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM text reading",
+  "summary_ko": "축소 이미지·정답 전사를 특권정보로 쓴 온폴리시 자기증류로 흐릿한 텍스트를 읽는 SQUINT OPSD"
+ },
+ {
+  "id": "GEavK4L76f",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GFFm8mrSRa",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GLX4jwxjQ6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GLaPu1Yuu8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GMRGQIf7n4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GUe8parm8V",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM agents",
+  "summary_ko": "성공 형제 궤적의 특권 안내로 결과 크레딧을 재분배하는 에이전트 RL TASPO"
+ },
+ {
+  "id": "GXJlfZBXPl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GZV2k3I9mo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GdGQabLUmD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GlbZrgNGVP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GoHB13XU9B",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "GtGzgx41RQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Gw5ySwdrU1",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "few-step diffusion generation",
+  "summary_ko": "학생 롤아웃에서 교사 속도를 회귀하는 단순 온폴리시 소수 스텝 확산 증류 SMD"
+ },
+ {
+  "id": "GzFM1pJ3PN",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "H6YrYT7zC4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "H7OXejmO6G",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "롤아웃 간 검색 증거를 집계해 병렬 검색 에이전트 궤적을 고르는 선택기 TRACE"
+ },
+ {
+  "id": "HDFKzKI82d",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "HGN2jtzKg0",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "흉부 X선 리포트 생성 환각 탐지의 AUROC 비교를 자명한 축 대비 헤드룸으로 진단"
+ },
+ {
+  "id": "HIll7SzkSu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "Hellinger·Fisher-Rao 기하 항으로 특권 문맥 자기증류의 드리프트를 제어하는 GeoSD"
+ },
+ {
+  "id": "HWvcN027fr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "HaBr1WrToM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "HlGa2G4W27",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Hn9Rz0S8Y3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Hrow05Quas",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "MLLM multimodal embeddings",
+  "summary_ko": "특권 관계 증거를 본 사후 추론을 사전 추론으로 이전하는 MLLM 임베딩 학습 PILOT"
+ },
+ {
+  "id": "HuOAuecWpX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Hx3GpkaQ5T",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "I1RvKeAgPO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "I8dR1Vqxf9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "불확실 구간을 교사 재작성으로 교체해 추론 수정을 배우는 구간 단위 OPD Seg-OPD"
+ },
+ {
+  "id": "IBXfuf1ODe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "IGmM2Do74x",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "복합 단서와 충분성 판단으로 반복 재순위화하는 개인화 LLM 메모리 랭커 ReMind"
+ },
+ {
+  "id": "IKCOkSUj2g",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "IMLGVETBqj",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "IVUfsgjVmc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "교사의 국소 후보 순위 구조를 감독 신호로 쓰는 랭킹 기반 온폴리시 증류 Rank-OPD"
+ },
+ {
+  "id": "InB0mOBIhe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "InGCsIAFlz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "IpaGueuAft",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "IrxPCfXkB5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ItTH1nQI0c",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "메모리 유형별 무효화 위험으로 검색 기록의 현재 유효성을 보정하는 에이전트 메모리 TCM"
+ },
+ {
+  "id": "IytBZgafMy",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "표현 간 간섭을 채널 격리 검색으로 분리한 장기 에이전트 메모리 PrismMem"
+ },
+ {
+  "id": "J5LbOg4v7d",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "출처 DAG를 따라 TD(λ)로 메모리 Q값을 전파하는 자기진화 메모리 에이전트 MemQ"
+ },
+ {
+  "id": "J6n03E7oYK",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "행동 탐침으로 조기 종료를 막으며 지식집약 에이전트 추론 토큰을 줄이는 OPERA"
+ },
+ {
+  "id": "J7iOy8XxLM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "J99AInECr2",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장편 창작 에이전트를 위한 세계·인물 신념 그래프 기반 구조화 메모리 NarraWorld"
+ },
+ {
+  "id": "JBGQZyLEWh",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM knowledge domains",
+  "summary_ko": "검색 조건 교사의 신념 변화로 예제를 고르는 온폴리시 자기증류 InFlow"
+ },
+ {
+  "id": "JDZIxdJ9Dh",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "JErEPDsUBc",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "내용·그래프 이중 압축과 원본 국소 복원으로 효율적인 LLM 장기 메모리 DuCoMem"
+ },
+ {
+  "id": "JZSS6Stlhv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "K2M8VBBgdO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "K8g604h9hG",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "보존 메모리 상태 기반 크레딧 할당으로 메모리형 검색 에이전트를 RL 학습하는 MemCredit"
+ },
+ {
+  "id": "KG93HHa9L5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KHG8HbEhFU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "Fisher 효용으로 토큰 중요도를 도출해 가중하는 온폴리시 증류 FUW"
+ },
+ {
+  "id": "KHQHyObYrJ",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "성공 경험의 그리퍼-물체 기하를 검색해 VLA 행동 생성을 안내하는 무학습 RAAG"
+ },
+ {
+  "id": "KJKmqZkDAR",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "교사의 엔티티 친숙도로 딥서치 증류 데이터 합성을 거르는 자기보고 게이팅 SEF"
+ },
+ {
+  "id": "KL1GKVKJaE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KNK5aUOnD9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "video diffusion control",
+  "summary_ko": "CFG 하 온폴리시 확산 증류의 음성 분기 비대칭을 고치는 분기 인지 목적 PDM"
+ },
+ {
+  "id": "KNvYMcsBMp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KSvQCjYfyJ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KcSYdf3gss",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "OmniLLM audio-video",
+  "summary_ko": "전체 문맥 교사로 압축 문맥 학생을 정답 없이 적응시키는 OmniLLM 자기증류 CAFD"
+ },
+ {
+  "id": "Kd9QTd2nBx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KdwekoQvgE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KeVhglxNFI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "diffusion LM",
+  "summary_ko": "정답 조건 교사 궤적과 시간 인지 감독으로 확산 LLM을 가속하는 자기증류 TAD"
+ },
+ {
+  "id": "Kg48gwt1R1",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "EHR 다중모달 불규칙 시계열을 직렬화해 샘플링 패턴까지 학습하는 LLM MILM"
+ },
+ {
+  "id": "KmpO3yoSdD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KobVIMmWcC",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM 분해 경로로 학습한 다중 라운드 질의 인코더로 LLM 호출 없는 멀티홉 RAG LI-RAG"
+ },
+ {
+  "id": "KsQF8vbFFC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KsdcIM2Jvb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KuoHhKvV9P",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "KwJvnZFdu6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "L4KwMHm1np",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "X선·CT·MRI·PET/CT 베트남어 판독문 의료 VLM 데이터셋·벤치마크 ViMed-Rad"
+ },
+ {
+  "id": "L5QyVmdaC4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "L7Wb1kiRMq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LADMspX1Cd",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "학습된 Writer로 문서 KV를 미리 컴파일하는 RAG용 위치 독립 KV 캐시 SemPIC"
+ },
+ {
+  "id": "LDgyEtkayX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM behavior simulation",
+  "summary_ko": "다중 교사 온폴리시 증류로 능력 전문가를 통합한 개인 행동 시뮬레이션 LLM Socio-Foundation"
+ },
+ {
+  "id": "LL6AvwMYXi",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LUrQEH43d5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM personalization",
+  "summary_ko": "루브릭을 본 교사로 토큰 단위 감독하는 LLM 개인화 온폴리시 자기증류 GRASP"
+ },
+ {
+  "id": "LVhtPhBHbt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LYRkZDWYpO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LZxfSX1Oqu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM multi-domain",
+  "summary_ko": "옵티마이저 업데이트 투영으로 다중 교사 온폴리시 증류의 도메인 간섭을 줄이는 UP-MOPD"
+ },
+ {
+  "id": "La5pYzpBsd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LaMTigvqom",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM reasoning",
+  "summary_ko": "접두사 생존 가능성으로 교사 감독을 선별·조절하는 온폴리시 증류 ViableOPD"
+ },
+ {
+  "id": "LbGqNEnzW9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "마지막 층 잠재 정렬을 짧게 섞어 붕괴를 막는 잠재 온폴리시 증류 LastOPD"
+ },
+ {
+  "id": "LvWfC8HCom",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Lw7Tob97Ua",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "LxcRUHhSTl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Ly6TUFXbuy",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "M3oCmJtb7J",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "고자원 언어 수리 스킬을 검색해 저자원 언어 프로그램 수리를 돕는 RepairChemist"
+ },
+ {
+  "id": "MHORiHecMd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "MWYoKzhaSs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Mc23U3z76Z",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색한 원본 궤적을 읽기 시점에 과제 맞춤으로 큐레이션하는 에이전트 메모리 JITMEM"
+ },
+ {
+  "id": "Mj329S1TCg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Mj6Wz4S1Sm",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "MjIHuUCIDr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM agents",
+  "summary_ko": "상태 전이를 본 교사 모드로 토큰 크레딧을 만드는 다중 턴 에이전트 자기증류 SDIAL"
+ },
+ {
+  "id": "MjSR1GFfKw",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "공유 INT4 기본 KV와 요청별 오버레이로 고팬아웃 RAG 메모리를 줄이는 OneBaseKV"
+ },
+ {
+  "id": "MrNCcG3NCj",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "MssIoMeGST",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "대화형 LLM 에이전트의 메모리 이해·적용·평가 활용 능력 벤치마크 MUSE-Bench"
+ },
+ {
+  "id": "Mz7VSShqYl",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "레이블 없는 대화 턴 의존성으로 장기 메모리 검색기를 학습하는 MemRevela"
+ },
+ {
+  "id": "N29J2wJcTR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "N5RAVYx0b3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "N6icFAD93b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "NAT0XykE2Z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM multi-task reasoning",
+  "summary_ko": "교사·학생 공동 정답 여부로 피드백 방향과 방식을 정하는 다중 과제 OPD DuoOPD"
+ },
+ {
+  "id": "NDlFU2MnU9",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "파라메트릭 지식 참여를 정책으로 조절해 충실한 RAG를 만드는 SPARK"
+ },
+ {
+  "id": "NGHAx9Mp9R",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "NMvPfKRsJ6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "NOH2A7lGJk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "MLLM continual learning",
+  "summary_ko": "MLLM 지속학습에서 취약 능력을 겨냥해 전문가 교사를 고르는 on-policy 증류 RESPOND"
+ },
+ {
+  "id": "NVwYWdQv9b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "강한 교사와 부정 조향한 자신의 로그확률 차이를 보상으로 쓰는 대조 증류 기법"
+ },
+ {
+  "id": "NYbFznej32",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LMM adversarial OCR",
+  "summary_ko": "변환 관측 특권 on-policy 자기증류와 GRPO로 적대적 OCR 인식을 강화한 ArmorOCR"
+ },
+ {
+  "id": "NYmZTQDxnc",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "로컬 비디오 시뮬레이터와 RDR-GRPO로 학습한 오픈웹 비디오 리서치 에이전트 VideoResearchAgent"
+ },
+ {
+  "id": "NZ78mRBqgv",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM 에이전트 메모리를 통한 포이즈닝의 전파와 영향을 추적하는 벤치마크 MemoryDojo"
+ },
+ {
+  "id": "Nl50dd67jb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "NrJ9XaVHDD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM hallucination mitigation",
+  "summary_ko": "경험·증거 특권 교사 on-policy 자기증류로 MLLM 환각을 교정하는 감독 회로 CogRef"
+ },
+ {
+  "id": "NwY6n95NIv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "O2ZVPICoz4",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "경량 검색기와 이중 시계 RoPE로 스트리밍 비디오 LLM의 증거 검색을 개선한 ChronosKV"
+ },
+ {
+  "id": "OQ5HpFCuRV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "OQGvRiW0te",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "OUSIqfNRkx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "OcVNcBSYvo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "OgGyOdeWn1",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색 헤드 동적 게이팅과 은닉공간 조향으로 주어진 문맥에 대한 충실도를 높인 DASH"
+ },
+ {
+  "id": "Oqm561GvVP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "cross-tokenizer LLM reasoning",
+  "summary_ko": "토크나이저가 다른 교사·학생 OPD에 바이트 호환 완성 집합 감독을 더한 ESCD"
+ },
+ {
+  "id": "Ot1sGn9Wbp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "P5zViilGZ6",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "자세 색인 시각 특징 저장·검색으로 반복 객체 탐색 VLM 에이전트를 돕는 LociNav"
+ },
+ {
+  "id": "P8cMuhbbfz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PFjdmSCPA4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "수학 프리미티브 진단 벤치마크 PRIM과 프리미티브 특권 자기증류 ABSORB"
+ },
+ {
+  "id": "PIj90T0pCO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PJ0r1ncVMs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PJ9QZAYNO6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PQdqz0vaG5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PTO4ZmYpYT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM agents",
+  "summary_ko": "학생 상태에 맞춰 세 특권 뷰 교사를 섞는 에이전트 RL용 on-policy 자기증류 SCOUT"
+ },
+ {
+  "id": "PVp2s3KOp9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Pcfiz1quEI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Pd6IfvSUrd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multi-turn LLM agents",
+  "summary_ko": "턴 단위 어드밴티지 보정으로 다중 턴 에이전트 on-policy 증류를 개선한 TACT"
+ },
+ {
+  "id": "Pezz4qs7vo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PkRztDiZ7c",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "요약이 누락한 정보를 기록해 계층 멀티모달 문서 트리 에이전트 검색을 돕는 RAISE"
+ },
+ {
+  "id": "PlTvk9ITIw",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "영상의학 판독 사고과정을 질문 체인으로 감독하는 복부 CT VLM 벤치마크·학습 RadThinking"
+ },
+ {
+  "id": "PqbSUqMSXs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "PtmbFJLpnv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM visual token reduction",
+  "summary_ko": "전체 토큰 자기 교사로 극단적 시각 토큰 축소 MLLM을 on-policy 자기증류하는 LT-OPD"
+ },
+ {
+  "id": "Pz5Z1oz70O",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Q0YlZmclpr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "검증되지 않은 동료 풀이들의 공통 잔차로 학습하는 on-policy 자기증류 SRD"
+ },
+ {
+  "id": "Q2GWHYAOof",
+  "cats": [
+   "medical_agent",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "임상 가이드라인을 실행 가능 구조와 모델 판단으로 나눈 임상 추론 하네스 GEVHarness"
+ },
+ {
+  "id": "Q9UhSURI9U",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "선형 어텐션 모델에 희소 에피소드 메모리 검색과 재생을 붙인 학습 불필요 기법 NoteBank"
+ },
+ {
+  "id": "QIfIKZ1qGX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Qad1mUrExr",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "지식 공백 기반 가설 생성·실험·감사로 알츠하이머 연구를 수행하는 AI 과학자 DeepQuest"
+ },
+ {
+  "id": "Qd5CJggfJb",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정상 절차 잠재 동역학과의 차이를 근거로 임상 술기를 평가하는 ATV와 데이터셋 ClinSkill-V"
+ },
+ {
+  "id": "QgbGhfwd3u",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Qm9lrLBdxp",
+  "cats": [
+   "medical_agent",
+   "medical_rag",
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검증기 기반 단계 신용 할당으로 EHR 검색·메모리 에이전트를 RL 학습하는 VAPA"
+ },
+ {
+  "id": "QpzyPpdfH3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Qusgqvv8by",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "QwErjR529K",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "R1DJlJnB1W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RE0leHUbUp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RGI3iyJOsE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM multi-domain model merging",
+  "summary_ko": "OPD 기반 모델 병합에서 RL 교사가 SFT 교사보다 나은 학생을 만듦을 보인 Train4Merge"
+ },
+ {
+  "id": "RHWY8K0lke",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RUygi0fhiT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RbG5JOMqg3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Rf3L7Jkvg7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RkkWs8AMer",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Rmn5gtWC7k",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정보 탐색과 활용을 분리해 적대적으로 최적화하는 딥리서치 에이전트 AgentDisCo"
+ },
+ {
+  "id": "RsR9OqpcE9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RyIGne4oFm",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "RyzSMVgXVB",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "질의별 증거 표현 세분도를 골라 멀티모달 RAG 토큰 비용을 줄이는 라우터 GATOR"
+ },
+ {
+  "id": "S2FVm50WjS",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SMBFj6xJeQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SauNY7P5yQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SbI8ap4e6o",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ScB8DeYBmy",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SfYmNLzBGl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SkOgWzmxMC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "joint audio-video generation",
+  "summary_ko": "모달리티별 RL 교사를 안정적으로 증류하는 오디오-비디오 생성 OPD 프레임워크 OmniOPD"
+ },
+ {
+  "id": "Sl9gPx4gk3",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "질의 시점에 증거 체인을 구성하는 장기 대화 메모리 검색 기법 Chain on Demand"
+ },
+ {
+  "id": "Slvs7Ada25",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Soo1kJI9oA",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "diffusion policy RL post-training",
+  "summary_ko": "자기증류를 정책경사 갱신과 교차해 확산 LM·확산 정책 RL을 안정화한 DiPOD"
+ },
+ {
+  "id": "SpLs5saqpk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SvbGUo8tLU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SwGtiMX805",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "SxLSMZz5SR",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "계층적 잔차 KV 캐시 트리로 스트리밍 비디오 증거를 다중 세분도로 검색하는 ResKV-Tree"
+ },
+ {
+  "id": "T2vmqzV4MD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TCUMPNTlIq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TDT8wlJowQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "ultrasound video world model",
+  "summary_ko": "임상 초음파 영상 사전지식을 자기증류로 옮긴 상호작용형 초음파 월드 모델 UltraWorld"
+ },
+ {
+  "id": "TE2XR1JsY3",
+  "cats": [
+   "medical_rag",
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "유사 환자 사례 그래프를 정보이득으로 탐색해 LLM의 EHR 임상 추론을 돕는 GraphWalker"
+ },
+ {
+  "id": "TGFT9c6e8W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "image-to-video diffusion",
+  "summary_ko": "이미지 전문가를 교사로 비디오 확산 모델을 움직임 보존 on-policy 증류하는 MILD"
+ },
+ {
+  "id": "TQsYTmdtjC",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "불충분한 검색 서브그래프에 연결 트리플을 삽입해 매개변수 지식을 끌어내는 RL 기법 VAKE"
+ },
+ {
+  "id": "TRVP5LTMC9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TSIMde19fH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TXu9q35Dmi",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "루브릭 평가로 얻은 반성 경험을 재사용해 반복 메모리 검색을 개선한 R²-Mem"
+ },
+ {
+  "id": "ThpZqtX7gS",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TkWra2xsDM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Tt2J9vywNs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "TtxteoxAiz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "U31XRrRRwp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "U3XQbRi1eq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "U3tUQMooJO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "U42YXhYvh0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "U4SXtm1SBf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "UD6qMQOhR0",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색 단계의 상호작용·순차 의존을 반영한 Shapley 신용 할당 검색 에이전트 RL SPGRPO"
+ },
+ {
+  "id": "UH3WPqYlrS",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "KG 구축과 추론 전 주기에 걸친 GraphRAG 포이즈닝 방어 프레임워크 SafeG"
+ },
+ {
+  "id": "UNz3iuVVbo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "unified diffusion multimodal LLM",
+  "summary_ko": "AR VLM과 흐름 모델을 교차 패러다임 OPD로 증류한 통합 확산 멀티모달 LLM Conflux"
+ },
+ {
+  "id": "UNzpQRKzqm",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "USw9ykuPYE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "UVPZsieErl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multi-turn LLM agents",
+  "summary_ko": "비동기 다중 턴 에이전트 OPD의 롤아웃·턴 선택을 개선한 배치 선택 기법 DivOPD"
+ },
+ {
+  "id": "UYnfig3045",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM reasoning and agents",
+  "summary_ko": "특권 교사와 학생 역할을 한 정책으로 함께 학습하는 on-policy 자기증류 JOLT"
+ },
+ {
+  "id": "UZDfYOEoxC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "UcK90RZMcV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "UhOnATDms9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Umr7o4QlqL",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM 중간 상태로 그래프 메모리를 반복 질의해 읽는 그래프 추론 프레임워크 ReGraph"
+ },
+ {
+  "id": "UqU6DTKKdH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "미래 불일치로 개입 위치를 고르고 부호 있는 피드백을 주는 OPD 기법 ACT"
+ },
+ {
+  "id": "UsY1AKR8JG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "audio LLM speech judge",
+  "summary_ko": "소수 인간 선호로 교사를 보정하고 온폴리시 증류·RL로 학습한 진단형 음성 평가 모델 SpeechCritic"
+ },
+ {
+  "id": "UtOpoFqHdi",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "UyNKm8dbZE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "V17rbeVQBV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "V32KUCuNhr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM instruction following",
+  "summary_ko": "제약별 토큰 수준 크레딧 할당과 시연 조건부 자기증류로 지시 따르기를 개선하는 LoCo"
+ },
+ {
+  "id": "V3eOjjQapB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "VB0oDV42rx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "VH0SVELcXH",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "의료 VQA에서 VLM 자기검증의 허위 수용을 진단·완화하는 VeriMap과 MirageCheck"
+ },
+ {
+  "id": "VHD7PibsBE",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "가설 지식그래프 위 추측적 브리지 엔티티 탐색으로 멀티홉 GraphRAG를 개선한 G-Speculator"
+ },
+ {
+  "id": "VTsuAUDmeN",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM agent memory management",
+  "summary_ko": "KV 상태를 보존하는 가역적 에이전트 컨텍스트 관리와 온폴리시 증류 지원 RETURN"
+ },
+ {
+  "id": "VeFsdb2Do6",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "efficiency",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "문맥·모델 변경 하 KV 캐시 재사용 복구·압축 기법을 비교하는 벤치마크 KVShareArena"
+ },
+ {
+  "id": "VsfKX3cZm9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "W0wu5gEfrC",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "제로분산 쿼리를 풀에 되돌려 재샘플링하는 검색 에이전트 GRPO 학습 기법 Query Recycling"
+ },
+ {
+  "id": "W1MVAZmjG8",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "외부 지식 검색으로 능력 모듈 재사용을 이끄는 멀티모달 지속 지시 튜닝 ReCAP"
+ },
+ {
+  "id": "W8DIp43Z0i",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "W8ySWD8L6y",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning and code",
+  "summary_ko": "이웃 토큰 대조 어드밴티지로 샘플 토큰 편향을 보정한 온폴리시 증류 NC-OPD"
+ },
+ {
+  "id": "WDxzxRDx8G",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "multilingual LLM",
+  "summary_ko": "인스턴스별 특권 언어 맥락을 고르는 다국어 온폴리시 자기증류 APL-OPSD"
+ },
+ {
+  "id": "WIuBd6xzdW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WWD5NfEeO2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multi-turn LLM agents",
+  "summary_ko": "교사-학생 발산 기반 턴 중요도로 감독을 재분배하는 멀티턴 에이전트 OPD DT-OPD"
+ },
+ {
+  "id": "WctDNkSMuc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WeKDI37cN1",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "temporal video grounding VLM",
+  "summary_ko": "tIoU 기반 교정 분포로 시간적 비디오 그라운딩 온폴리시 증류를 개선한 Video-OPD++"
+ },
+ {
+  "id": "Wi7sZS9CBQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WiY7GTwHkb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WlMyCip81U",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WvJG4cT34f",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "앨범 메모리 그래프와 자기진화 검색 스킬로 개인 사진을 찾는 딥 이미지 검색 에이전트 Mneme"
+ },
+ {
+  "id": "WyVkkjeYVr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "WyqZuE0Rdb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "diffusion VLM",
+  "summary_ko": "학생 궤적 마스크로 교사 응답을 재구성하는 확산 VLM 온폴리시 증류 CT-OPD"
+ },
+ {
+  "id": "X1OoGtCMCQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "X4WbRy6BGr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM long-context personalization memory",
+  "summary_ko": "소프트 메모리 리더를 보상과 온폴리시 증류로 학습하는 장기 개인화 메모리 MemFlow"
+ },
+ {
+  "id": "XFjtmKHspO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XHSWDmsGta",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "어휘 검색엔진 위에서 LLM이 질의 계획·증거 추출을 맡는 과학 지식 레이어 LIBRARIAN"
+ },
+ {
+  "id": "XLQEZJpeZN",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XND4c4fKFW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "온폴리시 자기증류의 초기화 조건을 분석하고 발산 인지 SFT 워밍업을 제안한 연구"
+ },
+ {
+  "id": "XOELT3GRtB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XSoAH3GPyx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XTxvmGn75Z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Xe8kWl4hQD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XfFQngfAoh",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "개념-에피소드 연상 결합으로 망각을 줄이는 LLM 시스템용 외부 연상 메모리 Memini"
+ },
+ {
+  "id": "XfaGuMOP77",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XjBn7gm35b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "offline goal-conditioned RL",
+  "summary_ko": "근미래 상태를 특권 교사 정보로 쓰는 오프라인 목표조건 강화학습 자기증류 NEFD"
+ },
+ {
+  "id": "XmV6XsPvQr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "XrEbjPHYoe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM continual learning",
+  "summary_ko": "교사 정보 예산으로 토큰별 목표를 조절하는 지속학습용 온폴리시 자기증류 iSDFT"
+ },
+ {
+  "id": "Xxo1hTtT3d",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Y0CBN3otSQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "multi-turn image editing",
+  "summary_ko": "자기 생성 조건 상태로 학습하는 멀티턴 이미지 편집 온폴리시 자기증류 MT-OPSD"
+ },
+ {
+  "id": "Y0HJnuGgus",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Y1xAVjc50m",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Y72FuSUQ7h",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Y8wsZl1c4s",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "long-horizon LLM agents",
+  "summary_ko": "계획·실행 분리와 서브태스크 트리 크레딧으로 장기 에이전트를 증류하는 SCAD"
+ },
+ {
+  "id": "YMhs6LEDZH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "hybrid linear-attention LLM conversion",
+  "summary_ko": "하이브리드 선형 어텐션 학생이 자기 궤적에서 풀어텐션 교사에게 배우는 OPAL"
+ },
+ {
+  "id": "YP3CqEeU4S",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YUUQwuqvD6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YXMCrebFiU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YhGiD7wpkt",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "파인튜닝이 검색 에이전트의 중단·계속 판단 근거를 어떻게 바꾸는지 분석한 연구"
+ },
+ {
+  "id": "Yo9FTxIKBv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YoY3Gk7Syu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YrFQfNdCBC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM reasoning",
+  "summary_ko": "시연 조건부 온폴리시 자기증류가 출력 다양성을 낮추는 원인을 분석한 연구"
+ },
+ {
+  "id": "Ysfb5v0XRb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YtETX0hVPF",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "YtvWJGtGzI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "video reasoning segmentation",
+  "summary_ko": "숨겨진 상호작용 인과추론 비디오 객체 분할 벤치마크와 특권 OPD를 제시한 CaReVOS"
+ },
+ {
+  "id": "YuF0QT9OI7",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "사전학습 분포 호환성과 문맥 충실도를 함께 맞추는 롤아웃 없는 RAG 후학습 TIDE"
+ },
+ {
+  "id": "ZCHk7HSwRd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZIF61XReMF",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZJJ1RPC4de",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "맥락 보존 사실 메모리와 엔티티 표현을 연결한 장기 대화 에이전트 메모리 ContextFact"
+ },
+ {
+  "id": "ZLQQfL1oz4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZOHaSrepMQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZTCOyaPEGG",
+  "cats": [
+   "medical_agent",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "전문의 정렬 계층형 루브릭으로 개인 건강 에이전트를 평가하는 프레임워크 RubricsTree"
+ },
+ {
+  "id": "ZXvQ3FOvhr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZbCrgKZiAL",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "세션 간 기억 결합으로 드러나는 잠재 프라이버시 위험을 평가하는 벤치마크 MemJoin"
+ },
+ {
+  "id": "Zh4k6rhTD7",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "루브릭 발견과 검색 기반 사실 검증을 분리해 딥리서치 에이전트를 최적화한 RubricAtlas"
+ },
+ {
+  "id": "Zi3dAXjPqh",
+  "cats": [
+   "medical_qa",
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "불확실 증거 그래프의 진단 도달성으로 추론하는 학습 불필요 에이전트형 WSI-VQA ARGUE"
+ },
+ {
+  "id": "ZnAAI3cg7p",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "block diffusion LM math and code",
+  "summary_ko": "블록 경계 정렬과 신뢰도 보정으로 블록 확산 LM 온폴리시 증류를 안정화한 Un-OPD"
+ },
+ {
+  "id": "ZnOvehD6VP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZpkxX0dIzD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ZqgPzC476U",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "Zr8MSV01KG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multi-view video generation",
+  "summary_ko": "비디오·다중뷰 이중 교사 온폴리시 증류로 다중뷰 비디오를 생성하는 MultiLive"
+ },
+ {
+  "id": "ZwAqnNaEFS",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "의료 VLM의 시각 토큰을 병합·압축해 추론 효율을 높이는 프레임워크 MedScissor"
+ },
+ {
+  "id": "ZymMfXyt8z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "a3BvZlrSyB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "a79fe9gjJE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "aD1zhekGUI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "aDOccokoIO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "aEr7V9GecQ",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "쿼리·문서 궤적 조향으로 에이전틱 RAG의 검색 행동 균질화를 막는 QDTS"
+ },
+ {
+  "id": "aJacDo8LVg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ah64v1jnvQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "al2VWDI7lR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "aoFh9Q6Toi",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "apIDAC7f2K",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "aqVMf1SyfA",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "b37m1YoFSI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "b4gksCfdgH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "b6sqtFuUwe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM RLVR scientific reasoning",
+  "summary_ko": "배치 간 성공 응답을 캐리어에 축적해 온폴리시로 읽는 RLVR 자기증류 CBSD"
+ },
+ {
+  "id": "b9cESikp4B",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정형·비정형 소스를 잇는 교차 소스 궤적으로 학습한 딥리서치 에이전트 HybridResearcher"
+ },
+ {
+  "id": "bA6HOzShFe",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색 증거로 생성기의 세계지식 한계를 보완하는 에이전틱 시각 생성 벤치마크 SearchGen-Bench"
+ },
+ {
+  "id": "bBqqgUNRaV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "bFePqf6Z0v",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "bL0K0Fcsdb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "egocentric video spatial reasoning VLM",
+  "summary_ko": "계획·지각 교사의 세그먼트 단위 다중교사 OPD로 자기중심 영상 공간추론을 내재화한 EgoP²C"
+ },
+ {
+  "id": "bVFnejIBJz",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "편극 하이퍼그래프 조직 표현으로 생의학 LLM을 스펙트럼 적응시킨 암 생존 예측 PHISA"
+ },
+ {
+  "id": "bVzQ1Z3T1p",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "bYTx2ULAGC",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "정답 역추적 단서로 단계별 보상을 주는 장기 검색 에이전트 학습 ABSeeker"
+ },
+ {
+  "id": "bYWDkFjA4k",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "text-to-image generation",
+  "summary_ko": "자기 반성을 조건으로 한 자기교사로 속도장을 증류하는 T2I 온폴리시 자기증류 T2I-OPSD"
+ },
+ {
+  "id": "bkgtGTOmAI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "bkwlR0ND2g",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "bw8Ro9xG1y",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "c3NWMlZw4r",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "cWQOoP3ZJp",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장기 에이전트 RL에서 오류 행동을 국소 수리해 신용할당하는 딥리서치 학습법 FocalRL"
+ },
+ {
+  "id": "ccYdNI4WnD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "VLA robot policies",
+  "summary_ko": "대형 VLA를 경량 학생으로 옮기는 플로우 맵 기반 온폴리시 증류 프레임워크 FastOPD"
+ },
+ {
+  "id": "cgQptc28N7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM conversational assistants",
+  "summary_ko": "사용자 잠재 생각을 특권 정보로 쓰는 비대칭 온폴리시 자기증류 어시스턴트 학습 OASIS"
+ },
+ {
+  "id": "cheV6qQzcv",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "중간 테이블 상태 검증으로 턴 단위 신용할당하는 와이드 서치 에이전트 RL VISTA"
+ },
+ {
+  "id": "ck9F16zS9F",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM and MLLM post-training",
+  "summary_ko": "학생 상태 노출과 교사 신호 보정으로 LLM·MLLM 온폴리시 증류를 통합한 Uni-OPD"
+ },
+ {
+  "id": "d8rnvJ77pH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "d943RAfDAV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dCO9l3C571",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dF36jNvp1t",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dHsk6g3pRH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dPgomDHPXt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dUohJcw31i",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM agent safety guardrails",
+  "summary_ko": "단계별 개입 시점 정렬과 피드백 자기증류로 학습한 에이전트 안전 가드레일 StepSafe"
+ },
+ {
+  "id": "dY63wiBv2x",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dZQ6ga61X3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dilN12vYZ1",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "협력게임 최소코어로 컨텍스트 속 콘텐츠 제작자에게 생성 기여를 배분하는 메커니즘"
+ },
+ {
+  "id": "dnKYGyg70V",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "medical language world models",
+  "summary_ko": "특권 자기증류와 개입 반응 정렬로 의료 언어 월드모델 롤아웃 강건성 개선 MedRoAM"
+ },
+ {
+  "id": "dovVrIZ10J",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "텍스트 설명이 놓친 잔차 표현까지 검색하는 학습 불필요 멀티모달 RAG 검색 QCR²"
+ },
+ {
+  "id": "dv227oqMy3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "dxLO4bR7B9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "VLM text image translation",
+  "summary_ko": "시각 토큰 압축과 특권 컨텍스트 온폴리시 자기증류로 효율화한 이미지 텍스트 번역 ConServe"
+ },
+ {
+  "id": "dxRoNNR0WF",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "e7PAlA4pjo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "e7mxvL0i2r",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "eDtO9di9ih",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "전부 틀린 롤아웃 간 답 불일치로 토큰 단위 음의 신용을 주는 자기증류형 RLVR SibCredit"
+ },
+ {
+  "id": "eLvp9bvgj8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "eNGsbYDNl4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "eNu6B1DJvr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "eRW0CRmSe6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM persona belief internalization",
+  "summary_ko": "특권 페르소나 컨텍스트로 온폴리시 자기증류해 페르소나 신념을 내재화 Persona-SDFT"
+ },
+ {
+  "id": "ea9pUx9xjy",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "학생 기준 반사실적 어드밴티지로 교사 행동을 가중하는 온폴리시 증류 AOPD"
+ },
+ {
+  "id": "ebI50xHToH",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "동적 윈도와 다중 증거 검색으로 불규칙 시계열 예측을 돕는 검색증강 프레임워크 ARISE"
+ },
+ {
+  "id": "entdQSKDfx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "eoGzZttUQr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "일치·불일치 영역별로 정·역 KL을 나눠 길이 붕괴를 막는 온폴리시 증류 DKLD"
+ },
+ {
+  "id": "ewLDXGTHGt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ewUkf1LIfW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ezmbV0t3L4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "code agents issue reproduction",
+  "summary_ko": "계획 수준 온폴리시 증류와 국소 전문가 교정으로 이슈 재현 코드 에이전트 학습 LoEC"
+ },
+ {
+  "id": "f8mnyG0oJI",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "video-to-audio generation",
+  "summary_ko": "캡션 조건 생성기를 교사로 한 자기증류로 캡션 없이 영상-오디오를 생성 TacitV2A"
+ },
+ {
+  "id": "fNWmDATSTU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fPHxboFEwZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fRrdB5HcXt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fWZhqCfsio",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fgPrDLeOd8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fhIZw4hrrt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fk9h8CvR0c",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장문 LLM 시스템의 메모리 준비·정보 접근·증거 활용 실패 진단 벤치마크 SEA-Boundary"
+ },
+ {
+  "id": "fptX8hpejo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fuPa6FiW3P",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fvh4NseIJM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "fvlnkCpAbp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "g2Uj82aU84",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "g63ZacFUUV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gIk1mj2Emj",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gJbDXyh1pV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM interactive agents",
+  "summary_ko": "에이전트 증류에서 이력·행동 두 수준의 온폴리시성을 분리한 계층적 자기증류 연구"
+ },
+ {
+  "id": "gLbaA3jrFe",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "임상 LLM 파인튜닝 방식과 세 가지 프라이버시 공격 지표를 함께 감사하는 벤치마크"
+ },
+ {
+  "id": "gPGnc81k3P",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gRDe98c41c",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gc460WqLcU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gdMWYAoVj0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "giDkGo9omD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "grRv3lEehM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gsPKv96g4R",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "LLM이 추론한 범주의 이미지를 검색·3D화해 쓰는 학습 불필요 3D 추론 분할 RA3D"
+ },
+ {
+  "id": "guKIzN8LaX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "gxtzawi49a",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장기 1인칭 영상을 텍스트 에피소드 메모리로 만들고 에이전트로 검색하는 시스템 MemLife"
+ },
+ {
+  "id": "gylc519jq8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "h0aSMOkfhu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "h2pbt1cdOM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "h9ltDKMv4s",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "h9oDIdD6ok",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hJzQAj5BWv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hNBtS0z51X",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "임상 상담 루브릭 RL의 보상 해킹을 프로토콜 단위 루브릭 집계로 완화하는 ProRubric"
+ },
+ {
+  "id": "hNX8VA0hi4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hO1PWcnMT0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "GUI agents",
+  "summary_ko": "특권 조건 자기교사로 다중 턴 GUI 에이전트에 온폴리시 자기증류를 확장한 GUI-SD-v2"
+ },
+ {
+  "id": "hRTpFhuTuq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hVIN8o7qlY",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM open-ended generation",
+  "summary_ko": "응답별 미충족 루브릭을 교사 컨텍스트로 쓰는 루브릭 공진화 RL+자기증류 MR.RLSD"
+ },
+ {
+  "id": "hcYNKtB6ZH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "heXhxXigeE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "파라미터 섭동 이웃 전문가 풀로 감독을 보강한 이웃 온폴리시 자기증류 N-OPSD"
+ },
+ {
+  "id": "hoMrocA56C",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hoVTOkIhvt",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "계층 메모리에서 증거를 검색해 잠재 메모리로 내재화하는 스트리밍 비디오 이해 LatentStream"
+ },
+ {
+  "id": "hoti3ZXTRG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hphaxV0AGr",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hreW5dFUtw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "hvx3qG3rB6",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "CT 판독 VLM 에이전트가 증거 기반 멀티모달 스킬을 축적하는 자기진화 프레임워크 3DMedEvo"
+ },
+ {
+  "id": "i4ahnQl7Vu",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "iN3it1mbUL",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "iO0N2x4fv1",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "iOMrEsKlZG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "inz4OAiTAa",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "안무 월드모델로 언제 어떤 동작을 검색할지 정하는 검색증강 음악-댄스 생성 CueDance"
+ },
+ {
+  "id": "j7P5aVzmSN",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jIYf5Wz8b4",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "전장 유전체 정렬 기반 검색으로 긴 컨텍스트까지 확장한 유전체 언어모델 RAGenome"
+ },
+ {
+  "id": "jNPf8vTi9k",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jP1CaRJ03z",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM agentic tool use",
+  "summary_ko": "정책 차이 기반 확률적 교사 개입으로 다중 턴 에이전트 온폴리시 증류를 개선한 STI-OPD"
+ },
+ {
+  "id": "jQagboByhg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jRJJKlciJo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "모델 자신의 거듭제곱 분포를 온폴리시 증류해 탐색 없이 추론을 날카롭게 하는 OPPD"
+ },
+ {
+  "id": "jS6mckx9oK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "교사의 국소 판별력이 붕괴한 접미부 감독을 잘라내는 강-약 온폴리시 증류 LDA-OPD"
+ },
+ {
+  "id": "jXlLqdMeNQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jY4qYRHpAV",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "다중 홉 검색 에이전트의 컨텍스트·상태 관리를 별도 단기 모델 호출로 처리 micro-turns"
+ },
+ {
+  "id": "jY8rAyZAlK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jbqd9set4Q",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM reasoning interpretability",
+  "summary_ko": "희소 크로스코더로 온폴리시 증류가 학생의 기존 특징을 재가중함을 밝힌 해석 연구"
+ },
+ {
+  "id": "jdPzKNH0dH",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jiqqqYSjff",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "블록체인 원시 기록 기반 증거 접지 질의응답 벤치마크와 증거 계층 ChainQABench"
+ },
+ {
+  "id": "jl7PfWbfeG",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장시간 비디오 RAG 벤치마크와 청크 적응형 검색 구성 선택 기법 V-RAGBench·CARVE"
+ },
+ {
+  "id": "jllPCIV3UN",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "SAE 개념 공간에 멀티모달 메모리 그래프를 구성해 장기 개인화 추론을 하는 LMMR"
+ },
+ {
+  "id": "jpSRTgPRnR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jq8Aibg2X7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "jqNZwJ4TiE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "junLsbcJhV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "k6IVm6JQzu",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "멀티모달 에이전트 메모리의 시각 세부 보존과 상태 변화 추론을 평가하는 MemEye"
+ },
+ {
+  "id": "k6gGotFd64",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "k9hRsLVqDf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "AR-to-diffusion LM conversion",
+  "summary_ko": "AR 모델을 확산 언어모델로 전환하는 on-policy 자기증류 프레임워크 CrossDLM"
+ },
+ {
+  "id": "kEggqPr5Wc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "OPD 교사 신호의 잡음을 분석하고 교사 없는 엔트로피 적응 학습법 OPSA 제안"
+ },
+ {
+  "id": "kErdmYc01b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kJA2gTmfDZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM reasoning",
+  "summary_ko": "학생 롤아웃 앞부분에 중첩 게이트 α-발산을 적용하는 on-policy 증류 O²PD"
+ },
+ {
+  "id": "kK5dgC2n6K",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "OPD에 KL 대신 갱신 방향만으로 충분함을 보이고 합의형 다중교사 증류 C-MOPD 제안"
+ },
+ {
+  "id": "kR9nwx4zFa",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kTuIMbhP1E",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kXZkkYseBp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kXfSP8LLOs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kaov8fd1BB",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "문서 코퍼스에서 예측 맥락을 찾는 딥리서치 기반 시계열 예측 벤치마크 Dr-CiK"
+ },
+ {
+  "id": "knv4wu3JP5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "kqCLUujaMh",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM multi-domain reasoning",
+  "summary_ko": "다중교사 on-policy 증류에서 교사 신호가 파라미터 갱신에 미치는 영향 분석"
+ },
+ {
+  "id": "l0IpwY3UFn",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "에고센트릭 영상에서 지속적 3D 객체 메모리를 구축해 공간 질의에 답하는 LEDGER"
+ },
+ {
+  "id": "l6yQeN0R8j",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "l8tEyXhOG6",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "RL로 학습한 질문 생성기로 검색·도구 기반 난제 벤치마크를 만드는 U2-Bench"
+ },
+ {
+  "id": "l9JKotBWh0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lDnWMr44x3",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "질병 진행을 측지 궤적으로 모델링한 종단 방사선 리포트 생성 EvoRG"
+ },
+ {
+  "id": "lDwFVzYN2W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lF7KVSgNjT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lHBkoPg6K4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lLjcKCHNI3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "interactive video world model",
+  "summary_ko": "외부 월드 상태와 장기 감독 교사 증류로 무한 인터랙티브 비디오를 생성하는 Alaya-EVOKE"
+ },
+ {
+  "id": "lMGk9GrpHK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lTot2GNSTA",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "장기 에이전트 메모리에서 상호보완적 증거를 조합해 회상하는 MemPursuit"
+ },
+ {
+  "id": "lWUM9JOGww",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lf5k0V2l9r",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "text-to-image diffusion",
+  "summary_ko": "다중교사 on-policy 증류와 소수 스텝 증류를 통합한 T2I 확산모델 학습 StepX-OPD"
+ },
+ {
+  "id": "lgh2yE8SLn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "liW6AQ3OqV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "정답·오답 힌트를 대조해 스타일 편향을 줄인 on-policy 자기증류 RL 기법 RLCSD"
+ },
+ {
+  "id": "lkZqOpAEr4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lkoLXuV8LT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ln32dm0b7b",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lrqJmeGMBt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lxLiDWpG89",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "lzmbp5BFV8",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "경험 그래프와 RL 학습 검색 코파일럿으로 고정 LLM 에이전트를 개선하는 ExpHarness"
+ },
+ {
+  "id": "m3CQsWsbtX",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "검색 증거를 통합하는 지식 집약적 에이전틱 이미지 생성·편집 레시피 WeAgent-MMGenEdit"
+ },
+ {
+  "id": "m3PWWodvGp",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "m3PkAq9eWP",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "개인 카메라롤 사진을 검색해 답하는 VQA 데이터셋과 계층 메모리 에이전트 camroll"
+ },
+ {
+  "id": "m3eJrKoGzl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "m9rZUsqldV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "mEZIHlARHY",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "mTkfFRmA7i",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "키워드 게이팅 하이브리드 검색으로 비용을 줄인 프라이버시 보존 RAG GateRAG"
+ },
+ {
+  "id": "mXWoxaGyMX",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "mgffGRI0Yj",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "mvjA2ZcTDf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "mw8CIwaxPZ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "n2TOvbmiTD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "메타학습 토큰 가중 네트워크로 on-policy 증류를 개선하는 이중 최적화 MetaOPD"
+ },
+ {
+  "id": "n4tcebRHmB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "n8NBtWMYf2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "n9A1jfCUVR",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "agentic-search",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "필요 증거를 더 많이 검색하는 질문을 고르도록 학습한 능동형 에이전트 Q&D"
+ },
+ {
+  "id": "n9BD1pFKkk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "nJrDPmSlNA",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "OPD privacy (math, medical QA, code)",
+  "summary_ko": "on-policy 증류 학생의 교사 데이터 멤버십 유출을 탐지하는 공격 LEAKY"
+ },
+ {
+  "id": "ndjcK7Ozn2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "RL 교사의 중간·최종 정책 이동 일치도로 게이팅하는 on-policy 증류 Waypoint-OPD"
+ },
+ {
+  "id": "nnD2pkTDXf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "noC2O6ZFgM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "physical video generation",
+  "summary_ko": "물리 시뮬레이션 교정 목표로 비디오 생성기를 on-policy 증류하는 자기개선 Gen-RSI"
+ },
+ {
+  "id": "npujifLssB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "nrpbe5hr2x",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "초음파 검사를 POMDP로 정식화한 LLM 에이전트 순차 의사결정 벤치마크 SonoArena"
+ },
+ {
+  "id": "ntZt8q7B4v",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "o0ZgbRKI4B",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "딥서치 에이전트 궤적을 증거 노출·정답 출현 상태로 평가하는 프레임워크 EAT"
+ },
+ {
+  "id": "o8vtAxsted",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "multi-turn LLM agents",
+  "summary_ko": "최종 과업 결과로 교사 감독을 보정하는 멀티턴 에이전트 on-policy 증류 OG-OPD"
+ },
+ {
+  "id": "oJWlezUBd8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "oh483ijJht",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "omATtr3hqv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "교사의 회고적 실패 진단을 교정 신호로 반영하는 on-policy 증류 RC-OPD"
+ },
+ {
+  "id": "omWeCwnPAk",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "oxLFTvR0i2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "oztuqLyPXV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "p4uuVFs3Jl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "p5qjVW50th",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "pEFaHlmGni",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "이벤트 단위 KV 캐시 검색으로 스트리밍 비디오 QA를 개선하는 Event-ReHead"
+ },
+ {
+  "id": "pIJ0FMoWhq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM tool-use agents",
+  "summary_ko": "반성 스킬 기반 SFT와 on-policy 증류 RL로 도구 사용 에이전트를 학습하는 Agent-Reflex"
+ },
+ {
+  "id": "pQuy0XSFjd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "pfRc4xNq1u",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "희소 어텐션 메모리로 1억 토큰까지 확장한 종단간 장기 메모리 모델 MSA"
+ },
+ {
+  "id": "pgcODLzF8Q",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "pkmWaSlBJq",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "diffusion transformer acceleration",
+  "summary_ko": "지시 앵커와 on-policy 증류 복원으로 참조 KV를 재사용하는 확산 가속 AnchorCache"
+ },
+ {
+  "id": "pmFTQlSOvM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "poF40nTMYK",
+  "cats": [
+   "medical_agent",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "EHR과 영상 도구에서 근거를 능동 탐색하는 임상 추론 에이전트 ClinSeekAgent"
+ },
+ {
+  "id": "pt14gnV3dl",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "q5NpkqNLNY",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM multi-domain reasoning",
+  "summary_ko": "비라우팅 교사를 비평자로 써 다중교사 on-policy 증류 충돌을 완화하는 ROAD MOPD"
+ },
+ {
+  "id": "qCLyaejIkB",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qCPcEC71m6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qECwbBiULR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM agents (function calling, search)",
+  "summary_ko": "행동과 환경 변화 지식을 함께 증류하는 에이전트 on-policy 증류 WorldOPD"
+ },
+ {
+  "id": "qEHg8aiG2l",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qLzMjP0cNf",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "radiology report generation",
+  "summary_ko": "임상 오류의 하류 영향으로 교정을 가중하는 방사선 리포트 on-policy 자기증류 CEF-OPD"
+ },
+ {
+  "id": "qMK7FrCij9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qUXzlLmWS2",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qYB9vc0xka",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "해마 구조에서 착안해 대화 메모리에서 판별적 증거를 회수하는 SEA-Mem"
+ },
+ {
+  "id": "qZcpegZiC8",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "benchmark-eval",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "지식 트리 루브릭으로 딥리서치 에이전트의 폭·깊이 커버리지를 평가하는 DRBench Pro"
+ },
+ {
+  "id": "qhfSTsw4FV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qm6pYMJYA5",
+  "cats": [
+   "medical_qa",
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "소아 약물 효과·안전성을 평가하는 다회전 의료 LLM 벤치마크 PedMed-Bench"
+ },
+ {
+  "id": "qmCQBslNPg",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "robustness-security",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "문서 영향의 집합 단위 탐지로 RAG 포이즈닝을 방어하는 SIDRAG"
+ },
+ {
+  "id": "qtGqPwi2YZ",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "지역 검색 목표를 전담 프로세스로 처리하는 에이전틱 장시간 비디오 이해 VideoPursuit"
+ },
+ {
+  "id": "qxPLi2aZH7",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "qxev4MLvZW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math reasoning",
+  "summary_ko": "마스킹된 다중 참조 뷰를 결합한 누출 강건 on-policy 자기증류 MASS"
+ },
+ {
+  "id": "r3OXShZBjo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "r3ikMLV1ZD",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "r4Kz9ZLe05",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "graph-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "하이퍼그래프 신경망으로 다중 홉 증거를 검색·연결해 LLM 추론을 돕는 HyperReCo"
+ },
+ {
+  "id": "r7e8j9dHJR",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "r7zfsysr22",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rDapC2jWnc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rKWA7Zj17a",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rW0pCo2qvE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rZc9uOU2OO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "LLM math and code reasoning",
+  "summary_ko": "교사 로짓 없이 청크 단위 의미 유사도로 감독하는 로짓-프리 온폴리시 증류 OmniOPD"
+ },
+ {
+  "id": "rb73jOu1mt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rkwjB4SHlt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "rqN2YVfjKz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sCvpzJ4vzb",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "AR-to-block-diffusion LM conversion",
+  "summary_ko": "블록 내 미래 정보로 AR 교사 분포를 보정하는 블록 확산 LM용 온폴리시 증류 d-OPD"
+ },
+ {
+  "id": "sM7QnwZFfP",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sPy2BrJetw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sU2zvAm0va",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sijfRmQcmw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sl18wlwHr6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "slbhlr9SEs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "soGaCJ5dPt",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "soYGewplLf",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "spFrOKHwhv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "sr7MI7H9gA",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "video LLM temporal grounding",
+  "summary_ko": "IoU 기반 리스트 감독을 더한 시간적 비디오 그라운딩용 온폴리시 증류 Geo-OPD"
+ },
+ {
+  "id": "sygOnqXQVE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "t6qGMRp0Ve",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "t8SANBAGIw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "tFRPefRQBw",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "tRJJkeMtby",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "tT2r5ALG1e",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "tYwj7wgonc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "trtvXobU44",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM post-training (math, code, SWE)",
+  "summary_ko": "과거 자기 롤아웃을 문맥으로 두고 선택 구간만 재학습하는 자기 경험 재활용 ROSS"
+ },
+ {
+  "id": "trytZidnme",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "tvgKaRKDmg",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "u0ebS4XwJF",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "u6gVELv8sv",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uAL5VSL9fC",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uAwsyUczIL",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uIyemdaCxv",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "시간 형태와 시스템 역할 두 검색 기하로 다변량 시계열 예측을 보강하는 검색증강 CoReG"
+ },
+ {
+  "id": "uNPFwmZIYn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uYjLYizjmx",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uciNS2IcSm",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ugQBs0hXdx",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "multimodal-rag",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "실제 영상에서 검색한 예측 표현 메모리로 물리적으로 그럴듯한 비디오를 생성하는 PhyMem"
+ },
+ {
+  "id": "unBGZ9VhrG",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "uzzum63KP4",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vBuP2bGyw9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vFndAgYUwc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vH2vmp8ezT",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "VLM tool use for scientific claim verification",
+  "summary_ko": "구조화 증거 도구와 온폴리시 자기증류 워밍업·GRPO로 과학 주장 검증 VLM ToolSciVer"
+ },
+ {
+  "id": "vMypxbZHbc",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vSSGBObQIY",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vfQKqcFKbe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "MLLM cross-modal (depth/video to RGB)",
+  "summary_ko": "토큰별 전이 가능성과 지평 가중으로 특권 모달리티 교사를 증류하는 MLLM OPD, LAMP"
+ },
+ {
+  "id": "vhGIb7G58i",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM math and science reasoning",
+  "summary_ko": "온폴리시 자기증류의 특권 우도 점수가 토큰 가치로 타당한지 세 가지로 점검한 분석"
+ },
+ {
+  "id": "vhVUssaO4u",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "임상의 루브릭으로 자살·자해 위기 대화에서 LLM 지원 품질을 평가하는 DistressBench"
+ },
+ {
+  "id": "vhq4DTnvbd",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vlSKh8xmjM",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "vuh798aNjV",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "섀플리 기반 증거 집합 효용 학습으로 RAG 문서를 집합 단위 재순위화하는 SHAPRank"
+ },
+ {
+  "id": "w3MqNWQDZV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "w3eqY0WKjo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "w9BVpxnDll",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "w9tVu9p4x3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wJ3eerD0Gz",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wNtoGVhSSn",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wO7Bph04Ga",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wPVsmYYd6L",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wZ1H37pwNV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wZEk6U3vds",
+  "cats": [
+   "medical_qa"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "실사용자 장기 웨어러블·혈액 데이터 기반 LLM 건강 추론 다지선다 벤치마크 WearableQA"
+ },
+ {
+  "id": "wcPaLT8GKW",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wjd6KFBbai",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "wysjE8cE3E",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "환자 간 병변 부담 순서를 정렬해 정도까지 학습하는 CT 비전-언어 사전학습 Spectrum"
+ },
+ {
+  "id": "x0TKaMUu1W",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "x3b3MRHXX3",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM reasoning and tool use",
+  "summary_ko": "다회 반성·재시도로 자기 교사를 구성해 온폴리시 증류하는 반성형 자기증류 ReTeach"
+ },
+ {
+  "id": "x7hhRx7tNO",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "x7iX6FU1dV",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "MLLM visual understanding",
+  "summary_ko": "캡션 특권을 교사의 어시스턴트 턴으로 배치한 MLLM 온폴리시 자기증류 Role-OPD"
+ },
+ {
+  "id": "xLsnnr3UkJ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "xahPQOQYAe",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "xjhDSxr3GE",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "xluHvDanmo",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "xnQRDbtnqm",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "xtqWywawQ6",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "메모리 트리 조직과 경로 기반 검색을 교대 강화학습으로 학습하는 LLM 메모리 Mem-Sonar"
+ },
+ {
+  "id": "xuqptpthV6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "y2MmapOPNS",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "yFJbbGKKEs",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "yK1Eeu3BzU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "yS1rjqg0nQ",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "yW1ozHEaaK",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ygNU3le5s8",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "yjW1FRFDrN",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "VLM reasoning",
+  "summary_ko": "VLM 온폴리시 증류에서 학생이 교사의 완결 행동·실패 양상까지 물려받음을 보인 분석"
+ },
+ {
+  "id": "ylk9tGGim0",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "ywAK3xn6mK",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "method",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "지도·정책 그래디언트 혼합 목적으로 RAG 문서 선택 등 top-k 선택기를 학습하는 방법"
+ },
+ {
+  "id": "yyPDGf8fN9",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "의료 영상 측정에서 증거 기반 커밋 규약으로 신뢰 값만 보고하는 LLM 에이전트 MedGauge"
+ },
+ {
+  "id": "yzUGcu9Zit",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "10년 이상 만성질환 진료 기록으로 LLM 에이전트 메모리 시스템을 평가하는 MEME-Bench"
+ },
+ {
+  "id": "zCNHISpxH5",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "zLrqJ7xbMS",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "zM7UJvW8dP",
+  "cats": [
+   "rag"
+  ],
+  "rag_sub": "other",
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "예측이 메모리를 오염시키는 재귀 루프를 안정화한 불규칙 시계열 검색증강 예측 ECHO"
+ },
+ {
+  "id": "zQnQL2xLJ9",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "both",
+  "opd_setting": "LLM continual reasoning (theory)",
+  "summary_ko": "온폴리시 자기증류가 SFT와 달리 망각 없이 지속 학습함을 그래프 탐색으로 보인 이론"
+ },
+ {
+  "id": "zTMq2gKF01",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": ""
+ },
+ {
+  "id": "zYUHbTHUw6",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "self",
+  "opd_setting": "LLM decoding (math, code, science QA)",
+  "summary_ko": "반사실 문맥의 로그 오즈를 보상으로 빔 탐색하는 학습 없는 테스트 시간 자기증류"
+ },
+ {
+  "id": "zYpZAtKwzp",
+  "cats": [
+   "medical_agent"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "CT·MR·초음파 콘솔 시뮬레이터에서 영상 획득 GUI 에이전트를 평가하는 MedImageOSWorld"
+ },
+ {
+  "id": "zleftuH21d",
+  "cats": [
+   "medical_llm"
+  ],
+  "rag_sub": null,
+  "opd_type": null,
+  "opd_setting": "",
+  "summary_ko": "쌍곡 공간 LoRA로 치료에 따른 검사값·환자 상태 궤적을 예측하는 의료 월드 모델 TheraWorld"
+ },
+ {
+  "id": "zoxktKfA83",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "pruned reasoning LLM recovery",
+  "summary_ko": "OPD 복원을 고려해 가지치기 전 보정 통계를 재가중하는 추론 LLM 가지치기 ReCal"
+ },
+ {
+  "id": "zvV9P60rcU",
+  "cats": [],
+  "rag_sub": null,
+  "opd_type": "on-policy",
+  "opd_setting": "VLM visual grounding reasoning",
+  "summary_ko": "공간 발산으로 토큰 KL을 보정해 시각 중심 추론을 개선하는 온폴리시 증류 MixOPD"
+ }
+]
