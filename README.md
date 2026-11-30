@@ -6,7 +6,7 @@ ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 �
 
 ## 웹 페이지
 
-휴대폰에서도 열린다. 열한 페이지는 서로 독립적이다.
+**[한 화면에서 모두 보기](https://chpark-ml.github.io/ai-paper-trends/)** — 열한 페이지를 메뉴로 오가며 본다. 휴대폰에서도 열리고, 각 페이지는 아래 링크로 따로 열어도 된다.
 
 | 페이지 | 내용 |
 |---|---|
@@ -49,6 +49,7 @@ ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 �
 | [`HIGHLIGHTS.md`](HIGHLIGHTS.md) | 학회 전체 Oral·Spotlight 405편, 분야별 |
 | `interests.html`, `explorer.html`, `medical_qa.html`, `opsd.html`, `med_datasets.html` | 위 웹 페이지의 원본 |
 | `trends.html`, `trends/` | 학회 연구 동향 페이지와 그 데이터 (학회·연도별 JSON) |
+| `index.html` | 열한 페이지를 한 화면에서 오가는 첫 페이지 (`scripts/site_index.py`가 생성) |
 | `data/venues/` | 학회·연도별 정규화 논문 표 (저자별 소속, 정규화된 기관; gzip JSON) |
 | `iclr2027/`, `data/iclr2027/`, `scripts/iclr2027/` | ICLR 2027 페이지, 판독·집계 결과, 생성 코드 |
 | `data/` | 모든 집계와 분류 결과 (JSON·CSV). 파일별 설명은 REPORT.md 끝에 있다 |
@@ -70,6 +71,7 @@ for v in neurips icml iclr acl emnlp; do for y in 2025 2026; do python3 scripts/
 python3 scripts/venues/build.py
 python3 -I scripts/iclr2027/fetch.py && python3 -I scripts/iclr2027/targets.py && python3 -I scripts/iclr2027/trends.py
 python3 -I scripts/iclr2027/branchmap.py && python3 -I scripts/iclr2027/explorer.py && python3 -I scripts/iclr2027/report.py
+python3 -I scripts/site_index.py
 ```
 
 LLM 판독 단계의 결과는 `data/`에 저장돼 있어, 위 명령만으로 페이지와 문서를 다시 만들 수 있다. 의료 QA 벤치마크 본문 검색은 `scripts/medqa_bench/`에 따로 있다.
