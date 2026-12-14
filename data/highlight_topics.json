@@ -12,688 +12,688 @@
    "Reward hacking / deception",
    "Medical QA"
   ],
-  "fast_n": 841,
+  "fast_n": 976,
   "fast_hl": 34,
-  "fast_rate": 4.04,
-  "other_n": 6847,
-  "other_hl": 371,
-  "other_rate": 5.42,
-  "p_value": 0.092
+  "fast_rate": 3.48,
+  "other_n": 7889,
+  "other_hl": 417,
+  "other_rate": 5.29,
+  "p_value": 0.016
  },
- "n_known": 7688,
- "n_highlight": 405,
- "n_oral": 118,
- "base_rate": 5.27,
+ "n_known": 8865,
+ "n_highlight": 451,
+ "n_oral": 128,
+ "base_rate": 5.09,
  "topics": [
   {
    "topic": "LLM agents / agentic",
-   "n": 643,
-   "highlights": 29,
-   "rate": 4.51,
-   "lift": 0.86,
+   "n": 759,
+   "highlights": 33,
+   "rate": 4.35,
+   "lift": 0.85,
    "ci": [
-    3.16,
-    6.4
+    3.11,
+    6.04
    ]
   },
   {
    "topic": "Multi-agent systems",
-   "n": 222,
-   "highlights": 8,
+   "n": 250,
+   "highlights": 9,
    "rate": 3.6,
-   "lift": 0.68,
+   "lift": 0.71,
    "ci": [
-    1.84,
-    6.95
+    1.91,
+    6.7
    ]
   },
   {
    "topic": "Reinforcement learning w/ verifiable rewards (RLVR)",
-   "n": 119,
+   "n": 141,
    "highlights": 4,
-   "rate": 3.36,
-   "lift": 0.64,
+   "rate": 2.84,
+   "lift": 0.56,
    "ci": [
-    1.31,
-    8.32
+    1.11,
+    7.07
    ]
   },
   {
    "topic": "GRPO",
-   "n": 207,
+   "n": 246,
    "highlights": 11,
-   "rate": 5.31,
-   "lift": 1.01,
-   "ci": [
-    2.99,
-    9.26
-   ]
-  },
-  {
-   "topic": "Reasoning models / long CoT",
-   "n": 225,
-   "highlights": 12,
-   "rate": 5.33,
-   "lift": 1.01,
-   "ci": [
-    3.08,
-    9.09
-   ]
-  },
-  {
-   "topic": "Test-time scaling / compute",
-   "n": 91,
-   "highlights": 5,
-   "rate": 5.49,
-   "lift": 1.04,
-   "ci": [
-    2.37,
-    12.22
-   ]
-  },
-  {
-   "topic": "Overthinking / efficient reasoning",
-   "n": 74,
-   "highlights": 6,
-   "rate": 8.11,
-   "lift": 1.54,
-   "ci": [
-    3.77,
-    16.58
-   ]
-  },
-  {
-   "topic": "Diffusion language models",
-   "n": 94,
-   "highlights": 6,
-   "rate": 6.38,
-   "lift": 1.21,
-   "ci": [
-    2.96,
-    13.23
-   ]
-  },
-  {
-   "topic": "Tool use / function calling",
-   "n": 114,
-   "highlights": 3,
-   "rate": 2.63,
-   "lift": 0.5,
-   "ci": [
-    0.9,
-    7.45
-   ]
-  },
-  {
-   "topic": "MCP (Model Context Protocol)",
-   "n": 17,
-   "highlights": 1,
-   "rate": 5.88,
-   "lift": 1.12,
-   "ci": [
-    1.05,
-    26.98
-   ]
-  },
-  {
-   "topic": "Computer-use / GUI / web agents",
-   "n": 46,
-   "highlights": 1,
-   "rate": 2.17,
-   "lift": 0.41,
-   "ci": [
-    0.38,
-    11.34
-   ]
-  },
-  {
-   "topic": "Software engineering agents",
-   "n": 71,
-   "highlights": 2,
-   "rate": 2.82,
-   "lift": 0.53,
-   "ci": [
-    0.78,
-    9.7
-   ]
-  },
-  {
-   "topic": "Deep research / search agents",
-   "n": 47,
-   "highlights": 2,
-   "rate": 4.26,
-   "lift": 0.81,
-   "ci": [
-    1.17,
-    14.25
-   ]
-  },
-  {
-   "topic": "RAG",
-   "n": 96,
-   "highlights": 2,
-   "rate": 2.08,
-   "lift": 0.4,
-   "ci": [
-    0.57,
-    7.28
-   ]
-  },
-  {
-   "topic": "Agent memory",
-   "n": 43,
-   "highlights": 1,
-   "rate": 2.33,
-   "lift": 0.44,
-   "ci": [
-    0.41,
-    12.06
-   ]
-  },
-  {
-   "topic": "Self-evolving / self-improving",
-   "n": 68,
-   "highlights": 3,
-   "rate": 4.41,
-   "lift": 0.84,
-   "ci": [
-    1.51,
-    12.19
-   ]
-  },
-  {
-   "topic": "Reward models / LLM-as-a-judge",
-   "n": 137,
-   "highlights": 5,
-   "rate": 3.65,
-   "lift": 0.69,
-   "ci": [
-    1.57,
-    8.26
-   ]
-  },
-  {
-   "topic": "Process reward models (PRM)",
-   "n": 22,
-   "highlights": 1,
-   "rate": 4.55,
-   "lift": 0.86,
-   "ci": [
-    0.81,
-    21.8
-   ]
-  },
-  {
-   "topic": "Hallucination",
-   "n": 155,
-   "highlights": 5,
-   "rate": 3.23,
-   "lift": 0.61,
-   "ci": [
-    1.39,
-    7.33
-   ]
-  },
-  {
-   "topic": "Uncertainty / calibration (LLM)",
-   "n": 320,
-   "highlights": 12,
-   "rate": 3.75,
-   "lift": 0.71,
-   "ci": [
-    2.16,
-    6.44
-   ]
-  },
-  {
-   "topic": "Jailbreak / red teaming",
-   "n": 66,
-   "highlights": 3,
-   "rate": 4.55,
-   "lift": 0.86,
-   "ci": [
-    1.56,
-    12.53
-   ]
-  },
-  {
-   "topic": "Interpretability / SAE",
-   "n": 177,
-   "highlights": 11,
-   "rate": 6.21,
-   "lift": 1.18,
-   "ci": [
-    3.51,
-    10.78
-   ]
-  },
-  {
-   "topic": "Steering / activation editing",
-   "n": 41,
-   "highlights": 2,
-   "rate": 4.88,
-   "lift": 0.93,
-   "ci": [
-    1.35,
-    16.14
-   ]
-  },
-  {
-   "topic": "Reward hacking / deception",
-   "n": 84,
-   "highlights": 4,
-   "rate": 4.76,
-   "lift": 0.9,
-   "ci": [
-    1.87,
-    11.61
-   ]
-  },
-  {
-   "topic": "Unlearning",
-   "n": 54,
-   "highlights": 3,
-   "rate": 5.56,
-   "lift": 1.05,
-   "ci": [
-    1.91,
-    15.11
-   ]
-  },
-  {
-   "topic": "Watermarking",
-   "n": 30,
-   "highlights": 0,
-   "rate": 0.0,
-   "lift": 0.0,
-   "ci": [
-    -0.0,
-    11.35
-   ]
-  },
-  {
-   "topic": "KV cache / long-context efficiency",
-   "n": 207,
-   "highlights": 7,
-   "rate": 3.38,
-   "lift": 0.64,
-   "ci": [
-    1.65,
-    6.81
-   ]
-  },
-  {
-   "topic": "Speculative decoding",
-   "n": 33,
-   "highlights": 2,
-   "rate": 6.06,
-   "lift": 1.15,
-   "ci": [
-    1.68,
-    19.61
-   ]
-  },
-  {
-   "topic": "Quantization",
-   "n": 173,
-   "highlights": 4,
-   "rate": 2.31,
-   "lift": 0.44,
-   "ci": [
-    0.9,
-    5.79
-   ]
-  },
-  {
-   "topic": "Mixture of Experts",
-   "n": 115,
-   "highlights": 3,
-   "rate": 2.61,
-   "lift": 0.5,
-   "ci": [
-    0.89,
-    7.39
-   ]
-  },
-  {
-   "topic": "State space / linear attention",
-   "n": 100,
-   "highlights": 9,
-   "rate": 9.0,
-   "lift": 1.71,
-   "ci": [
-    4.81,
-    16.23
-   ]
-  },
-  {
-   "topic": "Vision-language-action (VLA) / embodied",
-   "n": 220,
-   "highlights": 14,
-   "rate": 6.36,
-   "lift": 1.21,
-   "ci": [
-    3.83,
-    10.4
-   ]
-  },
-  {
-   "topic": "World models",
-   "n": 140,
-   "highlights": 7,
-   "rate": 5.0,
-   "lift": 0.95,
-   "ci": [
-    2.44,
-    9.96
-   ]
-  },
-  {
-   "topic": "Video generation",
-   "n": 165,
-   "highlights": 9,
-   "rate": 5.45,
-   "lift": 1.04,
-   "ci": [
-    2.9,
-    10.04
-   ]
-  },
-  {
-   "topic": "Flow matching",
-   "n": 190,
-   "highlights": 9,
-   "rate": 4.74,
-   "lift": 0.9,
+   "rate": 4.47,
+   "lift": 0.88,
    "ci": [
     2.51,
-    8.76
-   ]
-  },
-  {
-   "topic": "3D Gaussian splatting",
-   "n": 75,
-   "highlights": 6,
-   "rate": 8.0,
-   "lift": 1.52,
-   "ci": [
-    3.72,
-    16.37
-   ]
-  },
-  {
-   "topic": "Multimodal LLM (MLLM/VLM)",
-   "n": 640,
-   "highlights": 31,
-   "rate": 4.84,
-   "lift": 0.92,
-   "ci": [
-    3.43,
-    6.79
-   ]
-  },
-  {
-   "topic": "Unified multimodal understanding+generation",
-   "n": 52,
-   "highlights": 3,
-   "rate": 5.77,
-   "lift": 1.1,
-   "ci": [
-    1.98,
-    15.64
-   ]
-  },
-  {
-   "topic": "Scientific discovery / AI scientist",
-   "n": 42,
-   "highlights": 2,
-   "rate": 4.76,
-   "lift": 0.9,
-   "ci": [
-    1.32,
-    15.79
-   ]
-  },
-  {
-   "topic": "Formal math / theorem proving",
-   "n": 47,
-   "highlights": 4,
-   "rate": 8.51,
-   "lift": 1.62,
-   "ci": [
-    3.36,
-    19.93
-   ]
-  },
-  {
-   "topic": "Benchmark / evaluation papers",
-   "n": 1327,
-   "highlights": 65,
-   "rate": 4.9,
-   "lift": 0.93,
-   "ci": [
-    3.86,
-    6.2
-   ]
-  },
-  {
-   "topic": "Synthetic data",
-   "n": 141,
-   "highlights": 7,
-   "rate": 4.96,
-   "lift": 0.94,
-   "ci": [
-    2.43,
-    9.89
-   ]
-  },
-  {
-   "topic": "Data selection / curation",
-   "n": 60,
-   "highlights": 6,
-   "rate": 10.0,
-   "lift": 1.9,
-   "ci": [
-    4.66,
-    20.15
-   ]
-  },
-  {
-   "topic": "Federated learning",
-   "n": 89,
-   "highlights": 2,
-   "rate": 2.25,
-   "lift": 0.43,
-   "ci": [
-    0.62,
     7.83
    ]
   },
   {
-   "topic": "Differential privacy",
-   "n": 52,
-   "highlights": 4,
-   "rate": 7.69,
-   "lift": 1.46,
-   "ci": [
-    3.03,
-    18.17
-   ]
-  },
-  {
-   "topic": "Graph neural networks",
-   "n": 136,
-   "highlights": 7,
-   "rate": 5.15,
+   "topic": "Reasoning models / long CoT",
+   "n": 260,
+   "highlights": 13,
+   "rate": 5.0,
    "lift": 0.98,
    "ci": [
-    2.52,
-    10.24
+    2.94,
+    8.37
    ]
   },
   {
-   "topic": "Time series foundation models",
+   "topic": "Test-time scaling / compute",
+   "n": 105,
+   "highlights": 5,
+   "rate": 4.76,
+   "lift": 0.94,
+   "ci": [
+    2.05,
+    10.67
+   ]
+  },
+  {
+   "topic": "Overthinking / efficient reasoning",
+   "n": 99,
+   "highlights": 9,
+   "rate": 9.09,
+   "lift": 1.79,
+   "ci": [
+    4.86,
+    16.38
+   ]
+  },
+  {
+   "topic": "Diffusion language models",
+   "n": 110,
+   "highlights": 7,
+   "rate": 6.36,
+   "lift": 1.25,
+   "ci": [
+    3.12,
+    12.56
+   ]
+  },
+  {
+   "topic": "Tool use / function calling",
+   "n": 135,
+   "highlights": 3,
+   "rate": 2.22,
+   "lift": 0.44,
+   "ci": [
+    0.76,
+    6.33
+   ]
+  },
+  {
+   "topic": "MCP (Model Context Protocol)",
+   "n": 16,
+   "highlights": 1,
+   "rate": 6.25,
+   "lift": 1.23,
+   "ci": [
+    1.11,
+    28.33
+   ]
+  },
+  {
+   "topic": "Computer-use / GUI / web agents",
+   "n": 54,
+   "highlights": 1,
+   "rate": 1.85,
+   "lift": 0.36,
+   "ci": [
+    0.33,
+    9.77
+   ]
+  },
+  {
+   "topic": "Software engineering agents",
+   "n": 79,
+   "highlights": 2,
+   "rate": 2.53,
+   "lift": 0.5,
+   "ci": [
+    0.7,
+    8.77
+   ]
+  },
+  {
+   "topic": "Deep research / search agents",
+   "n": 56,
+   "highlights": 2,
+   "rate": 3.57,
+   "lift": 0.7,
+   "ci": [
+    0.98,
+    12.12
+   ]
+  },
+  {
+   "topic": "RAG",
+   "n": 109,
+   "highlights": 2,
+   "rate": 1.83,
+   "lift": 0.36,
+   "ci": [
+    0.5,
+    6.44
+   ]
+  },
+  {
+   "topic": "Agent memory",
+   "n": 51,
+   "highlights": 1,
+   "rate": 1.96,
+   "lift": 0.39,
+   "ci": [
+    0.35,
+    10.3
+   ]
+  },
+  {
+   "topic": "Self-evolving / self-improving",
+   "n": 83,
+   "highlights": 5,
+   "rate": 6.02,
+   "lift": 1.18,
+   "ci": [
+    2.6,
+    13.34
+   ]
+  },
+  {
+   "topic": "Reward models / LLM-as-a-judge",
+   "n": 163,
+   "highlights": 7,
+   "rate": 4.29,
+   "lift": 0.84,
+   "ci": [
+    2.1,
+    8.6
+   ]
+  },
+  {
+   "topic": "Process reward models (PRM)",
+   "n": 30,
+   "highlights": 1,
+   "rate": 3.33,
+   "lift": 0.66,
+   "ci": [
+    0.59,
+    16.67
+   ]
+  },
+  {
+   "topic": "Hallucination",
+   "n": 183,
+   "highlights": 5,
+   "rate": 2.73,
+   "lift": 0.54,
+   "ci": [
+    1.17,
+    6.24
+   ]
+  },
+  {
+   "topic": "Uncertainty / calibration (LLM)",
+   "n": 369,
+   "highlights": 12,
+   "rate": 3.25,
+   "lift": 0.64,
+   "ci": [
+    1.87,
+    5.6
+   ]
+  },
+  {
+   "topic": "Jailbreak / red teaming",
+   "n": 83,
+   "highlights": 4,
+   "rate": 4.82,
+   "lift": 0.95,
+   "ci": [
+    1.89,
+    11.75
+   ]
+  },
+  {
+   "topic": "Interpretability / SAE",
    "n": 193,
    "highlights": 11,
    "rate": 5.7,
-   "lift": 1.08,
+   "lift": 1.12,
    "ci": [
     3.21,
     9.92
    ]
   },
   {
-   "topic": "Protein / molecule",
-   "n": 212,
-   "highlights": 10,
-   "rate": 4.72,
-   "lift": 0.9,
-   "ci": [
-    2.58,
-    8.46
-   ]
-  },
-  {
-   "topic": "Medical / clinical",
-   "n": 357,
-   "highlights": 12,
-   "rate": 3.36,
-   "lift": 0.64,
-   "ci": [
-    1.93,
-    5.78
-   ]
-  },
-  {
-   "topic": "Medical QA",
-   "n": 23,
-   "highlights": 1,
-   "rate": 4.35,
-   "lift": 0.83,
-   "ci": [
-    0.77,
-    20.99
-   ]
-  },
-  {
-   "topic": "Causal inference",
-   "n": 387,
-   "highlights": 16,
-   "rate": 4.13,
-   "lift": 0.78,
-   "ci": [
-    2.56,
-    6.61
-   ]
-  },
-  {
-   "topic": "Continual learning",
-   "n": 122,
-   "highlights": 5,
-   "rate": 4.1,
-   "lift": 0.78,
-   "ci": [
-    1.76,
-    9.24
-   ]
-  },
-  {
-   "topic": "Model merging",
-   "n": 27,
+   "topic": "Steering / activation editing",
+   "n": 47,
    "highlights": 2,
-   "rate": 7.41,
-   "lift": 1.41,
-   "ci": [
-    2.06,
-    23.37
-   ]
-  },
-  {
-   "topic": "Knowledge distillation",
-   "n": 431,
-   "highlights": 19,
-   "rate": 4.41,
+   "rate": 4.26,
    "lift": 0.84,
    "ci": [
-    2.84,
-    6.78
+    1.17,
+    14.25
    ]
   },
   {
-   "topic": "In-context learning",
-   "n": 63,
-   "highlights": 4,
-   "rate": 6.35,
-   "lift": 1.21,
+   "topic": "Reward hacking / deception",
+   "n": 96,
+   "highlights": 3,
+   "rate": 3.12,
+   "lift": 0.61,
    "ci": [
-    2.5,
-    15.22
+    1.07,
+    8.79
    ]
   },
   {
-   "topic": "Personalization",
-   "n": 83,
+   "topic": "Unlearning",
+   "n": 64,
+   "highlights": 3,
+   "rate": 4.69,
+   "lift": 0.92,
+   "ci": [
+    1.61,
+    12.9
+   ]
+  },
+  {
+   "topic": "Watermarking",
+   "n": 38,
    "highlights": 0,
    "rate": 0.0,
    "lift": 0.0,
    "ci": [
     0.0,
-    4.42
+    9.18
+   ]
+  },
+  {
+   "topic": "KV cache / long-context efficiency",
+   "n": 243,
+   "highlights": 7,
+   "rate": 2.88,
+   "lift": 0.57,
+   "ci": [
+    1.4,
+    5.83
+   ]
+  },
+  {
+   "topic": "Speculative decoding",
+   "n": 42,
+   "highlights": 2,
+   "rate": 4.76,
+   "lift": 0.94,
+   "ci": [
+    1.32,
+    15.79
+   ]
+  },
+  {
+   "topic": "Quantization",
+   "n": 197,
+   "highlights": 5,
+   "rate": 2.54,
+   "lift": 0.5,
+   "ci": [
+    1.09,
+    5.8
+   ]
+  },
+  {
+   "topic": "Mixture of Experts",
+   "n": 142,
+   "highlights": 3,
+   "rate": 2.11,
+   "lift": 0.42,
+   "ci": [
+    0.72,
+    6.03
+   ]
+  },
+  {
+   "topic": "State space / linear attention",
+   "n": 119,
+   "highlights": 10,
+   "rate": 8.4,
+   "lift": 1.65,
+   "ci": [
+    4.63,
+    14.78
+   ]
+  },
+  {
+   "topic": "Vision-language-action (VLA) / embodied",
+   "n": 258,
+   "highlights": 15,
+   "rate": 5.81,
+   "lift": 1.14,
+   "ci": [
+    3.55,
+    9.37
+   ]
+  },
+  {
+   "topic": "World models",
+   "n": 169,
+   "highlights": 7,
+   "rate": 4.14,
+   "lift": 0.81,
+   "ci": [
+    2.02,
+    8.3
+   ]
+  },
+  {
+   "topic": "Video generation",
+   "n": 213,
+   "highlights": 9,
+   "rate": 4.23,
+   "lift": 0.83,
+   "ci": [
+    2.24,
+    7.83
+   ]
+  },
+  {
+   "topic": "Flow matching",
+   "n": 233,
+   "highlights": 10,
+   "rate": 4.29,
+   "lift": 0.84,
+   "ci": [
+    2.35,
+    7.72
+   ]
+  },
+  {
+   "topic": "3D Gaussian splatting",
+   "n": 88,
+   "highlights": 7,
+   "rate": 7.95,
+   "lift": 1.56,
+   "ci": [
+    3.91,
+    15.52
+   ]
+  },
+  {
+   "topic": "Multimodal LLM (MLLM/VLM)",
+   "n": 755,
+   "highlights": 36,
+   "rate": 4.77,
+   "lift": 0.94,
+   "ci": [
+    3.46,
+    6.53
+   ]
+  },
+  {
+   "topic": "Unified multimodal understanding+generation",
+   "n": 56,
+   "highlights": 5,
+   "rate": 8.93,
+   "lift": 1.76,
+   "ci": [
+    3.87,
+    19.26
+   ]
+  },
+  {
+   "topic": "Scientific discovery / AI scientist",
+   "n": 48,
+   "highlights": 2,
+   "rate": 4.17,
+   "lift": 0.82,
+   "ci": [
+    1.15,
+    13.98
+   ]
+  },
+  {
+   "topic": "Formal math / theorem proving",
+   "n": 52,
+   "highlights": 5,
+   "rate": 9.62,
+   "lift": 1.89,
+   "ci": [
+    4.18,
+    20.61
+   ]
+  },
+  {
+   "topic": "Benchmark / evaluation papers",
+   "n": 1540,
+   "highlights": 73,
+   "rate": 4.74,
+   "lift": 0.93,
+   "ci": [
+    3.79,
+    5.92
+   ]
+  },
+  {
+   "topic": "Synthetic data",
+   "n": 164,
+   "highlights": 9,
+   "rate": 5.49,
+   "lift": 1.08,
+   "ci": [
+    2.91,
+    10.1
+   ]
+  },
+  {
+   "topic": "Data selection / curation",
+   "n": 71,
+   "highlights": 7,
+   "rate": 9.86,
+   "lift": 1.94,
+   "ci": [
+    4.86,
+    18.98
+   ]
+  },
+  {
+   "topic": "Federated learning",
+   "n": 106,
+   "highlights": 2,
+   "rate": 1.89,
+   "lift": 0.37,
+   "ci": [
+    0.52,
+    6.62
+   ]
+  },
+  {
+   "topic": "Differential privacy",
+   "n": 67,
+   "highlights": 5,
+   "rate": 7.46,
+   "lift": 1.47,
+   "ci": [
+    3.23,
+    16.31
+   ]
+  },
+  {
+   "topic": "Graph neural networks",
+   "n": 153,
+   "highlights": 7,
+   "rate": 4.58,
+   "lift": 0.9,
+   "ci": [
+    2.23,
+    9.14
+   ]
+  },
+  {
+   "topic": "Time series foundation models",
+   "n": 212,
+   "highlights": 12,
+   "rate": 5.66,
+   "lift": 1.11,
+   "ci": [
+    3.27,
+    9.63
+   ]
+  },
+  {
+   "topic": "Protein / molecule",
+   "n": 242,
+   "highlights": 13,
+   "rate": 5.37,
+   "lift": 1.06,
+   "ci": [
+    3.17,
+    8.97
+   ]
+  },
+  {
+   "topic": "Medical / clinical",
+   "n": 417,
+   "highlights": 16,
+   "rate": 3.84,
+   "lift": 0.75,
+   "ci": [
+    2.38,
+    6.14
+   ]
+  },
+  {
+   "topic": "Medical QA",
+   "n": 29,
+   "highlights": 1,
+   "rate": 3.45,
+   "lift": 0.68,
+   "ci": [
+    0.61,
+    17.18
+   ]
+  },
+  {
+   "topic": "Causal inference",
+   "n": 434,
+   "highlights": 20,
+   "rate": 4.61,
+   "lift": 0.91,
+   "ci": [
+    3.0,
+    7.01
+   ]
+  },
+  {
+   "topic": "Continual learning",
+   "n": 152,
+   "highlights": 7,
+   "rate": 4.61,
+   "lift": 0.91,
+   "ci": [
+    2.25,
+    9.2
+   ]
+  },
+  {
+   "topic": "Model merging",
+   "n": 34,
+   "highlights": 2,
+   "rate": 5.88,
+   "lift": 1.16,
+   "ci": [
+    1.63,
+    19.09
+   ]
+  },
+  {
+   "topic": "Knowledge distillation",
+   "n": 509,
+   "highlights": 24,
+   "rate": 4.72,
+   "lift": 0.93,
+   "ci": [
+    3.19,
+    6.92
+   ]
+  },
+  {
+   "topic": "In-context learning",
+   "n": 66,
+   "highlights": 5,
+   "rate": 7.58,
+   "lift": 1.49,
+   "ci": [
+    3.28,
+    16.54
+   ]
+  },
+  {
+   "topic": "Personalization",
+   "n": 97,
+   "highlights": 1,
+   "rate": 1.03,
+   "lift": 0.2,
+   "ci": [
+    0.18,
+    5.61
    ]
   },
   {
    "topic": "Pluralistic / cultural alignment",
-   "n": 33,
+   "n": 38,
    "highlights": 2,
-   "rate": 6.06,
-   "lift": 1.15,
+   "rate": 5.26,
+   "lift": 1.03,
    "ci": [
-    1.68,
-    19.61
+    1.46,
+    17.29
    ]
   },
   {
    "topic": "Agent safety / guardrails",
-   "n": 38,
-   "highlights": 5,
-   "rate": 13.16,
-   "lift": 2.5,
+   "n": 40,
+   "highlights": 4,
+   "rate": 10.0,
+   "lift": 1.97,
    "ci": [
-    5.75,
-    27.33
+    3.96,
+    23.05
    ]
   }
  ],
  "categories": [
   {
    "cat": "medical_qa",
-   "n": 19,
+   "n": 25,
    "highlights": 0,
    "rate": 0.0
   },
   {
    "cat": "medical_rag",
-   "n": 4,
+   "n": 5,
    "highlights": 0,
    "rate": 0.0
   },
   {
    "cat": "medical_agent",
-   "n": 22,
-   "highlights": 0,
-   "rate": 0.0
+   "n": 26,
+   "highlights": 1,
+   "rate": 3.85
   },
   {
    "cat": "medical_llm",
-   "n": 56,
-   "highlights": 2,
-   "rate": 3.57
+   "n": 69,
+   "highlights": 3,
+   "rate": 4.35
   },
   {
    "cat": "rag",
-   "n": 103,
+   "n": 121,
    "highlights": 2,
-   "rate": 1.94
+   "rate": 1.65
   }
  ]
 }
