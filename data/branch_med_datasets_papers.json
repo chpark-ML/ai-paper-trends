@@ -27,13 +27,13 @@
   "summary_ko": "Capsule Vision 2024 공개 분할의 학습–검증 중복 감사",
   "data_ko": "캡슐내시경 검증 11,581행 중 1,381행 중복 일치",
   "kind": "평가 프레임워크·감사",
-  "title": "Auditing Capsule Vision 2024: Within-Split Train-to-Validation Re-Exposure and a Kvasir-Channel Sensitivity Diagnostic"
+  "title": "ReuScope: Auditing Data Reuse and Evaluation Sensitivity in Capsule Vision 2024"
  },
  "138982": {
   "summary_ko": "의료 분할 인코더 풀의 사례별 상관 실패를 감사",
   "data_ko": "인코더 번들 11개 · 5개 과제(Kvasir·ACDC·BraTS·RIGA)",
   "kind": "평가 프레임워크·감사",
-  "title": "Auditing Correlated Failures in Frozen-Feature Pretrained-Encoder Pools for Medical Segmentation"
+  "title": "Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation"
  },
  "139621": {
   "summary_ko": "TCR 레퍼토리 기반 질병 진단 방법 9종을 통합 비교",
@@ -153,7 +153,7 @@
   "summary_ko": "생명과학 문항을 그래프로 연결해 일관성을 평가하는 벤치마크",
   "data_ko": "의학·생물·화학 객관식 10,000+문항",
   "kind": "벤치마크",
-  "title": "LG-Bench: A Graph-Structured Evaluation Benchmark for Life Science"
+  "title": "LG-Bench: A Graph-Structured Evaluation Benchmark for Life Sciences"
  },
  "138998": {
   "summary_ko": "유방촬영에서 VLM의 그라운딩·공간 추론을 평가",
@@ -171,7 +171,7 @@
   "summary_ko": "전체 검사·WSI를 뷰어로 조작하며 근거를 내는 에이전트 평가",
   "data_ko": "방사선 전체 검사·병리 WSI · 규모 미기재",
   "kind": "벤치마크",
-  "title": "MedFlowBench: Auditing Medical Agents in Full-Study Workflows"
+  "title": "MedOpenClaw and MedFlowBench: Auditing Medical Agents in Full-Study Workflows"
  },
  "139097": {
   "summary_ko": "이질적 임상 근거 간 의료 임베딩 검색 벤치마크",
@@ -219,7 +219,7 @@
   "summary_ko": "귀걸이·반지·시계·목걸이 웨어러블 실생활 PPG 데이터셋",
   "data_ko": "원시 데이터 350+시간 · 4개 부위 PPG · ECG 기준",
   "kind": "데이터셋",
-  "title": "Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-Site Wearables"
+  "title": "Multi-Site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-Site Wearables"
  },
  "139212": {
   "summary_ko": "유전 변이–기능 영향을 잇는 교차검증 QA 데이터셋",
@@ -273,7 +273,7 @@
   "summary_ko": "방사선치료 계획 최적화용 공개 데이터·기준 알고리즘",
   "data_ko": "실제 환자 기반 치료계획 데이터 · 규모 미기재",
   "kind": "벤치마크",
-  "title": "PortPy: A Benchmark for AI and Optimization in Cancer Radiotherapy Planning"
+  "title": "PortPy.AI: A Benchmark for AI and Optimization in Cancer Radiotherapy Planning"
  },
  "139320": {
   "summary_ko": "류마티스 관절염 손 X선 다수준 주석 데이터셋",
@@ -358,5 +358,59 @@
   "data_ko": "5단계 의미 구체성 수준 · 규모 미기재",
   "kind": "벤치마크",
   "title": "When Medical VLMs Stop Understanding: MedTEC-Bench for Probing Semantic Specificity"
+ },
+ "139077": {
+  "summary_ko": "체계적 문헌고찰 결론을 정답으로 건강 분야 과학 결론을 종합하는 에이전트를 clean-room에서 평가",
+  "data_ko": "질문·전문가 결론 9.21K · 체계적 문헌고찰 기반",
+  "kind": "벤치마크",
+  "title": "Can AI Agents Synthesize Scientific Conclusions in Health?"
+ },
+ "139374": {
+  "summary_ko": "임상 EEG·BCI에서 EEG 파운데이션 모델을 범용 시계열 FM과 임상 지표로 비교",
+  "data_ko": "데이터셋 42개 · 약 260k시간",
+  "kind": "벤치마크",
+  "title": "NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces"
+ },
+ "139434": {
+  "summary_ko": "QA·정보 추출·의료 계산·개방형 임상 추론 30개 벤치마크를 묶은 오픈소스 의료 LLM 평가 스위트",
+  "data_ko": "벤치마크 30개 · 모델 61개(설정 71개)",
+  "kind": "벤치마크",
+  "title": "Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks"
+ },
+ "139533": {
+  "summary_ko": "혈당 예측에서 시계열 파운데이션 모델을 zero·few·full-shot으로 지도학습 모델과 비교",
+  "data_ko": "공개 데이터셋 15개 · 1,117명(1형·2형·전당뇨·정상)",
+  "kind": "벤치마크",
+  "title": "GlucoFM-Bench: Benchmarking Time-Series Foundation Models for Blood Glucose Forecasting"
+ },
+ "139551": {
+  "summary_ko": "여러 퇴원 요약지에 걸친 근거 기반 다중 턴 임상 QA 벤치마크",
+  "data_ko": "환자 단위 다중 턴 샘플 967개 · 전문가 검증 QA 16,072쌍 · MIMIC-IV",
+  "kind": "벤치마크",
+  "title": "EHRNote-ChatQA: A Benchmark for Evidence-Grounded Multi-Turn Clinical Question Answering over Longitudinal Discharge Summaries"
+ },
+ "139595": {
+  "summary_ko": "MLLM의 ECG 판독이 단계별 추론인지 표면 단서 의존인지 가리는 다중 턴 평가",
+  "data_ko": "샘플 6,400+ · 핵심 ECG 진단 17종",
+  "kind": "벤치마크",
+  "title": "ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation"
+ },
+ "139625": {
+  "summary_ko": "EHR 파생 변수 산출을 코딩 에이전트가 재현하는지와 임상가 검토 스킬의 효과를 측정",
+  "data_ko": "파생 과제 28개(15개 계열) · MIMIC-IV·eICU",
+  "kind": "벤치마크",
+  "title": "M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents"
+ },
+ "139719": {
+  "summary_ko": "약물 이상반응·상호작용·문헌 근거·연령군 정보를 묶은 약리 안전 추론 QA 벤치마크",
+  "data_ko": "SafeDrug-large·사람 주석 SafeDrug-small · 규모 미기재",
+  "kind": "벤치마크",
+  "title": "SafeDrug: A Benchmark Dataset for Safety-Critical Pharmacological Reasoning in LLMs"
+ },
+ "139818": {
+  "summary_ko": "근골격 MRI 원시 측정의 최대 공개 데이터셋과 가속 재구성 벤치마크",
+  "data_ko": "3,150볼륨 · 89,830슬라이스 · 1.5T·0.55T",
+  "kind": "데이터셋",
+  "title": "MosaicMRI: A Diverse Dataset and Benchmark for Raw Musculoskeletal MRI"
  }
 }

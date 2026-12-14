@@ -1,11 +1,11 @@
 {
- "ed": 852,
- "ed_med": 60,
- "ed_rate": 7.0,
- "main": 6836,
- "main_med": 156,
- "main_rate": 2.3,
- "ed_med_llm_bench": 28,
+ "ed": 970,
+ "ed_med": 69,
+ "ed_rate": 7.1,
+ "main": 7895,
+ "main_med": 195,
+ "main_rate": 2.5,
+ "ed_med_llm_bench": 40,
  "ed_med_ids": [
   "139361",
   "139715",
@@ -66,7 +66,17 @@
   "139604",
   "139742",
   "139306",
-  "139493"
+  "139493",
+  "139077",
+  "139595",
+  "139551",
+  "139533",
+  "139625",
+  "139434",
+  "139818",
+  "139374",
+  "139719"
  ],
- "rule": "medical = area label 'Health & medicine' (data/area_labels.json) or a medical category in data/papers.json; track from data/decisions.json"
+ "rule": "medical = area label 'Health & medicine' (data/area_labels.json) or a medical category in data/papers.json; track from data/decisions.json",
+ "llm_bench_rule": "ed_med_llm_bench = medical E&D papers that are in data/papers.json (judged medical LLM/VLM/agent work) and whose kind in data/branch_med_datasets_papers.json is '벤치마크'. Set 2026-12-14; the earlier value 28 had no recorded rule and this rule gives 34 on that data."
 }
