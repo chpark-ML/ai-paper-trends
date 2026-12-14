@@ -13,6 +13,9 @@ GROUPS = [
     dict(name='5개 학회 동향', note='NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문', pages=[
         dict(path='trends.html', title='학회 연구 동향', desc='키워드별 학회·연도 편수와 그 연구를 낸 기관 순위'),
     ]),
+    dict(name='학회·arXiv 종합', note='다섯 학회 + arXiv 2025–2026 의료 LLM 5,211편', pages=[
+        dict(path='medical_llm_flow.html', title='의료 LLM 연구 흐름', desc='27개 갈래의 비중 변화, 연구 흐름 6가지, 갈래별 대표·최신 연구, 전체 논문 검색'),
+    ]),
     dict(name='NeurIPS 2026 채택 논문', note='채택 논문 9,089편', pages=[
         dict(path='interests.html', title='관심 분야 리포트', desc='학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 논문 목록, 하이라이트, 연구 제안'),
         dict(path='explorer.html', title='논문 탐색기', desc='전체 9,089편을 분야·세부 주제·키워드·발표 형식으로 걸러 보기'),
