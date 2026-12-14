@@ -88,7 +88,7 @@ w('# NeurIPS 2026 관심 분야 상세 리포트\n')
 w('> 요약과 웹 페이지 링크는 [README](README.md)에 있다. 이 문서는 표와 목록을 모두 담은 상세판이다.\n')
 w(f'NeurIPS 2026 채택 논문 **{T["N2026"]:,}편** 중, 아래 다섯 주제 중 하나 이상을 핵심 기여로 다룬 논문 **{len(P)}편**을 모았다. '
   '키워드 트렌드 분석(2025 대비)과 다음 연구 주제 제안, Medical QA 연구 아이디어를 함께 정리했다.\n')
-w('> **웹 페이지 (휴대폰에서도 열림)** — 다섯 페이지는 서로 독립적이다.\n>\n> - [관심 분야 리포트](https://chpark-ml.github.io/ai-paper-trends/interests.html): 학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 216편, on-policy·self-distillation 74편, 의료 QA 벤치마크 실험 논문, 하이라이트, 연구 제안\n> - [NeurIPS 2026 논문 탐색기](https://chpark-ml.github.io/ai-paper-trends/explorer.html): 학회 전체 9,094편을 분야·세부 주제(212개)·키워드·발표 형식·트랙으로 걸러 보기 (관심 분야와 무관한 전체 보기)\n> - [Medical QA 연구 지도](https://chpark-ml.github.io/ai-paper-trends/medical_qa.html): Medical QA 논문 30편을 큰 갈래 5개 → 세부 갈래 11개로 나눈 연구 흐름\n> - [On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/opsd.html): 74편을 큰 갈래 6개 → 세부 갈래 20개로 나눈 연구 흐름\n>\n> NeurIPS 2026 전체의 Oral·Spotlight 논문은 [`HIGHLIGHTS.md`](HIGHLIGHTS.md)에 분야별로 정리했다.\n')
+w('> **웹 페이지 (휴대폰에서도 열림)** — 다섯 페이지는 서로 독립적이다.\n>\n> - [관심 분야 리포트](https://chpark-ml.github.io/ai-paper-trends/interests.html): 학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 216편, on-policy·self-distillation 74편, 의료 QA 벤치마크 실험 논문, 하이라이트, 연구 제안\n> - [NeurIPS 2026 논문 탐색기](https://chpark-ml.github.io/ai-paper-trends/explorer.html): 학회 전체 9,089편을 분야·세부 주제(212개)·키워드·발표 형식·트랙으로 걸러 보기 (관심 분야와 무관한 전체 보기)\n> - [Medical QA 연구 지도](https://chpark-ml.github.io/ai-paper-trends/medical_qa.html): Medical QA 논문 30편을 큰 갈래 5개 → 세부 갈래 11개로 나눈 연구 흐름\n> - [On-policy·Self-distillation 연구 지도](https://chpark-ml.github.io/ai-paper-trends/opsd.html): 74편을 큰 갈래 6개 → 세부 갈래 20개로 나눈 연구 흐름\n>\n> NeurIPS 2026 전체의 Oral·Spotlight 논문은 [`HIGHLIGHTS.md`](HIGHLIGHTS.md)에 분야별로 정리했다.\n')
 w('## 한눈에 보기\n')
 w('| 분류 | 편수 | 기준 |\n|---|---:|---|')
 for k, n, desc in CATS:
@@ -102,10 +102,10 @@ for k, n in SUBS:
 w('')
 w('## 어떻게 모았나 (그리고 한계)\n')
 w(f'1. **원천 데이터**: neurips.cc 공식 다운로드(`/Downloads/2026`)의 포스터 목록 {T["N2026"]:,}편(제목·저자·초록). 비교용 2025년 목록 {T["N2025"]:,}편. 2026 목록은 Main·Evaluations & Datasets·Position·Journal 트랙을 포함한다.')
-w('2. **1차 후보 추출**: 의료 용어 × LLM/에이전트 용어, 또는 retrieval/RAG/search 용어가 제목·초록에 있는 논문 1,103편 (`scripts/candidates.py`).')
-w('3. **분류**: 후보 1,103편 전부의 제목·초록을 LLM(Claude)이 읽고 핵심 기여 기준으로 분류. 지나가듯 언급하거나 RAG를 baseline으로만 쓴 논문은 제외. 이어 제외된 논문 중 신호가 강한 167편을 초록 전문으로 다시 읽는 2차 재검토로 17편을 추가했고, 경계 사례는 직접 읽어 2편을 더하고 1편을 뺐다.')
-w(f'4. **발표 형식(Oral/Spotlight/Poster)과 트랙**은 neurips.cc의 orals-posters JSON에서 붙였다. 이 JSON은 받을 때마다 일부만 담겨 있어(2026-10-01 5,547편, 10-02 5,896편) 두 스냅샷을 합쳤고, 그래도 이 목록 {len(P)}편 중 {len(P) - n_dec}편은 발표 형식을 알 수 없다(`scripts/decisions.py`).\n')
-w('5. **분야 분포**: 2026년 9,094편과 2025년 5,860편 전부에 LLM이 제목만 보고 14개 분야 중 하나를 배정했다(`scripts/area_prompt.md`, 약 1,000편씩 14묶음). 묶음마다 분야 비중이 조금씩 달라서, 그 흩어짐으로 오차를 어림하고 오차의 두 배보다 큰 변화만 증가·감소로 본다(`scripts/areas.py`). 검증으로, 위 의료 논문 100편 중 87편이 의료·헬스케어로 배정됐다.')
+w('2. **1차 후보 추출**: 의료 용어 × LLM/에이전트 용어, 또는 retrieval/RAG/search 용어가 제목·초록에 있는 논문 1,106편 (`scripts/candidates.py`).')
+w('3. **분류**: 후보 1,106편 전부의 제목·초록을 LLM(Claude)이 읽고 핵심 기여 기준으로 분류. 지나가듯 언급하거나 RAG를 baseline으로만 쓴 논문은 제외. 이어 제외된 논문 중 신호가 강한 167편을 초록 전문으로 다시 읽는 2차 재검토로 17편을 추가했고, 경계 사례는 직접 읽어 2편을 더하고 1편을 뺐다. 2026-12-14 재수집에서 새로 후보가 된 61편도 같은 기준으로 읽었고, 관심 분야에 들어간 논문은 없었다.')
+w(f'4. **발표 형식(Oral/Spotlight/Poster)과 트랙**은 neurips.cc의 orals-posters JSON에서 붙였다. 2026년 10월에는 받을 때마다 일부만 담겨 있어(10-01 5,547편, 10-02 5,896편) 두 스냅샷을 합쳤지만, 2026-12-14에 다시 받은 JSON은 포스터 전편을 담고 있어 이것을 쓴다. 이 목록 {len(P)}편 중 {len(P) - n_dec}편은 발표 형식을 알 수 없다(`scripts/decisions.py`).\n')
+w(f'5. **분야 분포**: 2026년 {T["N2026"]:,}편과 2025년 {T["N2025"]:,}편 전부에 LLM이 제목만 보고 14개 분야 중 하나를 배정했다(`scripts/area_prompt.md`, 약 1,000편씩 14묶음). 묶음마다 분야 비중이 조금씩 달라서, 그 흩어짐으로 오차를 어림하고 오차의 두 배보다 큰 변화만 증가·감소로 본다(`scripts/areas.py`). 검증으로, 위 의료 논문 100편 중 87편이 의료·헬스케어로 배정됐다.')
 w('6. **키워드 정규식**: MCP, LLM 불확실성·calibration, LLM 에이전트, activation steering은 다른 뜻까지 잡던 정규식을 좁혔다(예: `calibrat` 단독 → LLM 용어가 함께 있어야 매칭).\n')
 w('**한계**: 분류는 사람 검수가 아닌 LLM 판독이라 경계 사례(예: 단백질 언어모델 + retrieval, 의료가 여러 응용 중 하나인 논문)는 기준에 따라 달라질 수 있다. 순수 검색·임베딩 논문(생성 없음)과 LLM이 없는 의료 영상·EHR 예측 모델은 의도적으로 제외했다. 한 줄 요약은 초록 기반 자동 요약이다.\n')
 
@@ -246,7 +246,7 @@ w(f"발표 형식을 아는 {HT['n_known']:,}편 중 Oral {HT['n_oral']}편, Spo
 w(f'### 이 저장소 주제 안의 하이라이트 ({len(hl_scope)}편)\n')
 w(hl_table(hl_scope) + '\n')
 w(f'### 의료가 핵심 응용인 하이라이트 ({len(hl_med)}편, LLM 여부 무관)\n')
-w('초록을 읽고 골랐다. 의료 키워드가 걸리는 하이라이트는 12편이지만 7편은 의료를 예시로만 언급한다.\n')
+w('초록을 읽고 골랐다. 의료 키워드가 걸리는 하이라이트는 16편이지만 9편은 의료를 예시로만 언급한다.\n')
 w(hl_table(hl_med, True) + '\n')
 w('### 주제별 하이라이트 비율\n')
 for n_ in HIGHLIGHT_NOTES:
@@ -258,7 +258,7 @@ for r in lift_rows:
     w(f"| {r['topic']} | {r['n']} | {r['highlights']} | {r['rate']}% | ×{r['lift']} |")
 w('')
 w('## 재현\n')
-w('```bash\nbash scripts/fetch.sh            # neurips.cc에서 2025·2026 포스터 목록 다운로드 → data/raw/\npython3 scripts/candidates.py    # 1차 키워드 후보 (1,103편)\npython3 scripts/decisions.py     # Oral/Spotlight/Poster·트랙 병합 → data/decisions.json, papers.json 갱신\npython3 scripts/topic_trends.py  # 주제별 비율 → data/topic_trends.json\npython3 scripts/title_terms.py   # 제목 n-gram 증가 → data/title_terms.json\npython3 scripts/highlights.py    # 하이라이트 목록·주제별 비율 → data/highlights.json, data/highlight_topics.json\npython3 scripts/areas.py         # 14개 분야 비중·하이라이트 비율, 의료×LLM 주제 변화 → data/area_stats.json\npython3 scripts/explorer.py      # explorer.html 생성 (전체 9,094편 태그 탐색)\npython3 scripts/branchmap.py     # medical_qa.html, opsd.html 생성 (갈래 지도)\npython3 scripts/build.py         # README.md, HIGHLIGHTS.md, interests.html 생성\n```\n')
+w('```bash\nbash scripts/fetch.sh            # neurips.cc에서 2025·2026 포스터 목록 다운로드 → data/raw/\npython3 scripts/candidates.py    # 1차 키워드 후보 (1,106편)\npython3 scripts/decisions.py     # Oral/Spotlight/Poster·트랙 병합 → data/decisions.json, papers.json 갱신\npython3 scripts/topic_trends.py  # 주제별 비율 → data/topic_trends.json\npython3 scripts/title_terms.py   # 제목 n-gram 증가 → data/title_terms.json\npython3 scripts/highlights.py    # 하이라이트 목록·주제별 비율 → data/highlights.json, data/highlight_topics.json\npython3 scripts/areas.py         # 14개 분야 비중·하이라이트 비율, 의료×LLM 주제 변화 → data/area_stats.json\npython3 scripts/explorer.py      # explorer.html 생성 (전체 9,089편 태그 탐색)\npython3 scripts/branchmap.py     # medical_qa.html, opsd.html 생성 (갈래 지도)\npython3 scripts/build.py         # README.md, HIGHLIGHTS.md, interests.html 생성\n```\n')
 w('LLM 분류 단계는 스크립트로 남기지 않았고, 그 결과가 `data/papers.json`의 `cats`, `rag_sub`, `summary_ko` 필드, `data/highlight_labels.json`(하이라이트의 분야·요약), `data/area_labels.json`(전체 논문의 분야)이다.\n')
 w('## 파일\n')
 w('| 파일 | 내용 |\n|---|---|')
@@ -269,7 +269,7 @@ w('| `data/title_terms.json` | 제목 n-gram 중 증가율 상위 |')
 w('| `HIGHLIGHTS.md` | NeurIPS 2026 전체 Oral·Spotlight 논문, 분야별 |')
 w('| `data/highlights.json` | 하이라이트 논문: 제목, 저자, URL, 형식, 트랙, 분야, 한 줄 요약, 이 저장소 분류(해당 시) |')
 w('| `data/highlight_topics.json` | 주제별·분류별 하이라이트 비율 |')
-w('| `data/decisions.json` | 포스터 id별 발표 형식·트랙·OpenReview URL (7,882편) |')
+w('| `data/decisions.json` | 포스터 id별 발표 형식·트랙·OpenReview URL (9,089편) |')
 w('| `data/dataset_track_stats.json` | Evaluations & Datasets 트랙과 Main 트랙의 의료 논문 수·비율, 해당 논문 id, 판정 규칙 |')
 w('| `data/medqa_benchmark_papers.json` | 의료 QA 벤치마크 본문 검색·판정 결과: 논문별 벤치마크, 모델, 학습 여부, 문제·방법, 검증된 성능 수치, 검색 범위 |')
 w('| `data/opd_papers.json` | on-policy·self-distillation 논문(유형, 설정, 한 줄 요약, 발표 형식), 연구 흐름, 집계 |')
@@ -278,10 +278,10 @@ w('| `data/area_labels.json` | 2025·2026 전체 논문의 분야 코드(14개)�
 w('| `data/area_stats.json` | 분야별 비중·변화·오차·하이라이트 비율, 의료×LLM 주제 변화, 트랙·형식 분포 |')
 w('| `medical_qa.html` / `opsd.html` | 주제별 연구 갈래 지도: 큰 갈래(무엇에서 무엇으로 옮겨가는지, 왜) → 세부 갈래 → 논문 ([Medical QA](https://chpark-ml.github.io/ai-paper-trends/medical_qa.html), [OPSD](https://chpark-ml.github.io/ai-paper-trends/opsd.html)) |')
 w('| `data/branch_medical_qa.json`, `data/branch_opsd.json`, `data/branch_med_datasets.json` | 갈래 지도 데이터: LLM이 초록을 전부 읽고 나눈 갈래·세부 갈래와 논문 배치 |')
-w('| `data/branch_med_datasets_papers.json` | 데이터셋 트랙 의료 논문 60편의 종류·데이터 설명·한 줄 요약 (데이터 설명의 숫자는 초록과 대조함) |')
-w('| `explorer.html` | 전체 9,094편 태그 탐색기: 분야 → 세부 주제, 키워드 주제, 발표 형식, 트랙으로 필터 ([열기](https://chpark-ml.github.io/ai-paper-trends/explorer.html)) |')
+w('| `data/branch_med_datasets_papers.json` | 데이터셋 트랙 의료 논문 69편의 종류·데이터 설명·한 줄 요약 (데이터 설명의 숫자는 초록과 대조함) |')
+w(f'| `explorer.html` | 전체 {T["N2026"]:,}편 태그 탐색기: 분야 → 세부 주제, 키워드 주제, 발표 형식, 트랙으로 필터 ([열기](https://chpark-ml.github.io/ai-paper-trends/explorer.html)) |')
 w('| `data/subtopic_labels.json` | 분야별 세부 주제 212개와 논문별 세부 주제 1–2개 (LLM이 제목·초록 앞부분으로 배정, `scripts/subtopic_prompt.md`) |')
-w('| `interests.html` | 관심 분야 리포트: 학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 216편 목록, on-policy·self-distillation, 의료 QA 벤치마크 실험 논문, 하이라이트 405편, 연구 제안 ([열기](https://chpark-ml.github.io/ai-paper-trends/interests.html)) |')
+w(f'| `interests.html` | 관심 분야 리포트: 학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 216편 목록, on-policy·self-distillation, 의료 QA 벤치마크 실험 논문, 하이라이트 {HT["n_highlight"]}편, 연구 제안 ([열기](https://chpark-ml.github.io/ai-paper-trends/interests.html)) |')
 open('REPORT.md', 'w').write('\n'.join(md) + '\n')
 
 # ---------------------------------------------------------------- README.md (short)
@@ -290,6 +290,7 @@ OPN = len(json.load(open('data/opd_papers.json'))['papers'])
 ar = {a['code']: a for a in AS['areas']}
 mth = {t['theme']: t for t in AS['med_themes']}
 DS = json.load(open('data/dataset_track_stats.json'))
+TR = {t['topic']: t for t in T['rows']}
 rm = []
 r = rm.append
 r('# AI 학회 논문 동향 — NeurIPS·ICML·ICLR·ACL·EMNLP\n')
@@ -304,7 +305,7 @@ r(f'| [관심 분야 리포트]({BASE}/interests.html) | 학회 전체 → 분�
 r(f'| [논문 탐색기]({BASE}/explorer.html) | 전체 {T["N2026"]:,}편을 분야·세부 주제(212개)·키워드·발표 형식으로 걸러 보기 |')
 r(f'| [Medical QA 연구 지도]({BASE}/medical_qa.html) | Medical QA 논문을 갈래로 나눈 연구 흐름 |')
 r(f'| [On-policy·Self-distillation 연구 지도]({BASE}/opsd.html) | OPD·OPSD 논문을 갈래로 나눈 연구 흐름 |')
-r(f'| [데이터셋 트랙 의료 논문]({BASE}/med_datasets.html) | Evaluations & Datasets 트랙의 의료 논문 60편을 데이터·평가 종류별 갈래로 정리 |')
+r(f'| [데이터셋 트랙 의료 논문]({BASE}/med_datasets.html) | Evaluations & Datasets 트랙의 의료 논문 {DS["ed_med"]}편을 데이터·평가 종류별 갈래로 정리 |')
 r(f'| [ICLR 2027 고득점 제출 리포트]({BASE}/iclr2027/report.html) | 분야·키워드 트렌드·관심 분야·최고 점수 논문 |')
 r(f'| [ICLR 2027 고득점 제출 탐색기]({BASE}/iclr2027/explorer.html) | 고득점 제출 논문을 분야·세부 주제·키워드·점수로 걸러 보기 |')
 r(f'| [ICLR 2027 고득점 제출 · 의료 LLM 연구 지도]({BASE}/iclr2027/medical_llm.html) | 의료 LLM 논문을 갈래로 나눈 연구 흐름 |')
@@ -325,14 +326,14 @@ r(f"- **LLM 에이전트만 크게 커졌다.** 14개 분야 중 'LLM 에이전�
 r(f"- **의료는 작고 하이라이트가 적다.** 의료·헬스케어 분야는 {ar['K']['share2026']}%이고, Oral·Spotlight 비율이 {ar['K']['hl_rate']}%({ar['K']['highlights']}/{ar['K']['known']}편)로 14개 분야 중 가장 낮다(학회 기준선 {AS['base_rate']}%).")
 r(f"- **의료는 데이터셋 트랙에 몰린다.** Evaluations & Datasets 트랙 {DS['ed']}편 중 {DS['ed_med']}편({DS['ed_rate']}%)이 의료로, Main 트랙({DS['main_rate']}%)의 약 {DS['ed_rate'] / DS['main_rate']:.0f}배다. 그중 {DS['ed_med_llm_bench']}편이 의료 LLM 벤치마크다.")
 r(f"- **의료 LLM 연구의 질문이 '근거'로 옮겨갔다.** 의료×LLM 논문 중 근거·귀속·환각을 다루는 비율이 {mth['근거·귀속·환각']['share2025']}% → {mth['근거·귀속·환각']['share2026']}%, 검색(RAG)은 {mth['검색 (RAG)']['share2025']}% → {mth['검색 (RAG)']['share2026']}%.")
-r("- **RAG는 agentic search로 흡수되는 중이다.** 'RAG'라는 말을 쓰는 논문 비중은 그대로(×0.96)인데 deep research·search agent는 ×3.5.")
+r(f"- **RAG는 agentic search로 흡수되는 중이다.** 'RAG'라는 말을 쓰는 논문 비중은 그대로(×{TR['RAG']['growth']})인데 deep research·search agent는 ×{TR['Deep research / search agents']['growth']}.")
 if MB:
     r(f"- **MedQA 류 벤치마크 실험 논문 {len([p for p in MB['papers'] if p['used_in_experiments']])}편 중 대부분은 일반 LLM 논문이다.** 의료 QA 자체를 목표로 한 것은 {len(mb_main)}편이다.")
 r('')
 r('## 파일\n')
 r('| 파일 | 내용 |\n|---|---|')
 r('| [`REPORT.md`](REPORT.md) | 상세판: 분야·트렌드 표, 관심 분야별 연구 흐름, 216편·의료 QA 벤치마크 논문 목록과 성능 표, 연구 제안 |')
-r('| [`HIGHLIGHTS.md`](HIGHLIGHTS.md) | 학회 전체 Oral·Spotlight 405편, 분야별 |')
+r(f'| [`HIGHLIGHTS.md`](HIGHLIGHTS.md) | 학회 전체 Oral·Spotlight {HT["n_highlight"]}편, 분야별 |')
 r('| `interests.html`, `explorer.html`, `medical_qa.html`, `opsd.html`, `med_datasets.html` | 위 웹 페이지의 원본 |')
 r('| `trends.html`, `trends/` | 학회 연구 동향 페이지와 그 데이터 (학회·연도별 JSON) |')
 r('| `index.html` | 열한 페이지를 한 화면에서 오가는 첫 페이지 (`scripts/site_index.py`가 생성) |')
@@ -610,8 +611,8 @@ sec_method = lvl('방법', 'method', '어떻게 모았나', '이 페이지의 �
 <li>neurips.cc 공식 다운로드의 2026 포스터 목록 {T["N2026"]:,}편(제목·저자·초록)과 비교용 2025년 {T["N2025"]:,}편을 원천으로 썼다.</li>
 <li>분야: 모든 논문에 LLM이 제목만 보고 14개 분야 중 하나를 배정했다. 묶음 사이 편차로 오차를 어림해, 오차의 두 배보다 큰 변화만 증가·감소로 표시했다.</li>
 <li>트렌드 주제: 정규식 {len(rising)}개(<code>scripts/topic_trends.py</code>). MCP·LLM 불확실성·LLM 에이전트·activation steering은 다른 뜻까지 잡지 않도록 좁혔다.</li>
-<li>관심 분야 216편: 의료 용어 × LLM 용어, 또는 검색 용어로 후보 1,103편을 뽑고, 후보 전부를 LLM이 읽어 핵심 기여 기준으로 분류했다. 제외된 논문 중 신호가 강한 167편은 초록 전문으로 재검토해 17편을 추가했고, 경계 사례 직접 확인으로 2편을 더하고 1편을 뺐다.</li>
-<li>발표 형식: neurips.cc의 orals-posters JSON 두 스냅샷(받을 때마다 다른 일부만 담김)을 합쳤다. 전체 {T["N2026"]:,}편 중 {HT["n_known"]:,}편의 형식을 알고, 216편 중 {len(P) - n_dec}편은 모른다.</li>
+<li>관심 분야 216편: 의료 용어 × LLM 용어, 또는 검색 용어로 후보 1,106편을 뽑고, 후보 전부를 LLM이 읽어 핵심 기여 기준으로 분류했다. 제외된 논문 중 신호가 강한 167편은 초록 전문으로 재검토해 17편을 추가했고, 경계 사례 직접 확인으로 2편을 더하고 1편을 뺐다.</li>
+<li>발표 형식: neurips.cc의 orals-posters JSON에서 붙였다(2026-12-14에 받은 판이 포스터 전편을 담는다). 전체 {T["N2026"]:,}편 중 {HT["n_known"]:,}편의 형식을 알고, 216편 중 {len(P) - n_dec}편은 모른다.</li>
 <li>한계: 사람 검수가 아닌 LLM 판독이고, 순수 검색·임베딩 논문과 LLM이 없는 의료 영상·EHR 모델은 216편에서 제외했다.</li>
 </ol>""")
 NBI = json.load(open('data/interests_notable.json'))

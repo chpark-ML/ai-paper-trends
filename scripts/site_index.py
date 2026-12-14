@@ -13,12 +13,12 @@ GROUPS = [
     dict(name='5개 학회 동향', note='NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문', pages=[
         dict(path='trends.html', title='학회 연구 동향', desc='키워드별 학회·연도 편수와 그 연구를 낸 기관 순위'),
     ]),
-    dict(name='NeurIPS 2026 채택 논문', note='채택 논문 9,094편', pages=[
+    dict(name='NeurIPS 2026 채택 논문', note='채택 논문 9,089편', pages=[
         dict(path='interests.html', title='관심 분야 리포트', desc='학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 논문 목록, 하이라이트, 연구 제안'),
-        dict(path='explorer.html', title='논문 탐색기', desc='전체 9,094편을 분야·세부 주제·키워드·발표 형식으로 걸러 보기'),
+        dict(path='explorer.html', title='논문 탐색기', desc='전체 9,089편을 분야·세부 주제·키워드·발표 형식으로 걸러 보기'),
         dict(path='medical_qa.html', title='Medical QA 연구 지도', desc='Medical QA 논문을 갈래로 나눈 연구 흐름'),
         dict(path='opsd.html', title='On-policy·Self-distillation 연구 지도', desc='OPD·OPSD 논문을 갈래로 나눈 연구 흐름'),
-        dict(path='med_datasets.html', title='데이터셋 트랙 의료 논문', desc='Evaluations & Datasets 트랙의 의료 논문 60편을 데이터·평가 종류별 갈래로 정리'),
+        dict(path='med_datasets.html', title='데이터셋 트랙 의료 논문', desc='Evaluations & Datasets 트랙의 의료 논문 69편을 데이터·평가 종류별 갈래로 정리'),
     ]),
     dict(name='ICLR 2027 고득점 제출', note='결정 발표 전 · 리뷰어 전원 3점 이상 5,215편', pages=[
         dict(path='iclr2027/report.html', title='리포트', desc='분야·키워드 트렌드·관심 분야·최고 점수 논문'),
