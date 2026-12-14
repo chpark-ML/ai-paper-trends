@@ -59,8 +59,8 @@ PAGES = {
                  legend=[('type', '증류 유형'), ('set', '적용 분야')]),
     'med_datasets': dict(out='med_datasets.html', title='NeurIPS 2026 데이터셋 트랙 의료 논문', paper=meddata_paper,
                          kicker='NEURIPS 2026 · EVALUATIONS & DATASETS TRACK · MEDICAL',
-                         h1='데이터셋 트랙의 의료 논문 60편',
-                         scope='NeurIPS 2026 Evaluations & Datasets 트랙 852편 중 의료·헬스케어를 다룬 논문 60편(7.0%)이다. Main 트랙에서 의료 논문 비율은 2.3%로, 의료는 새 데이터와 평가를 내놓는 쪽에 상대적으로 몰려 있다. 의료 여부는 논문별 분야 라벨(의료·헬스케어)과 제목·초록 판독으로 정했고, 트랙 정보가 없는 논문 1,212편은 빠졌다.',
+                         h1='데이터셋 트랙의 의료 논문 69편',
+                         scope='NeurIPS 2026 Evaluations & Datasets 트랙 970편 중 의료·헬스케어를 다룬 논문 69편(7.1%)이다. Main 트랙에서 의료 논문 비율은 2.5%로, 의료는 새 데이터와 평가를 내놓는 쪽에 상대적으로 몰려 있다. 의료 여부는 논문별 분야 라벨(의료·헬스케어)과 제목·초록 판독으로 정했다.',
                          legend=[('kind', '논문 종류'), ('data', '데이터 (초록에 적힌 모달리티·규모)')]),
 }
 

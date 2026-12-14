@@ -7,50 +7,50 @@ or data/papers.json — build.py does not recompute them, so update both togethe
 """
 
 TREND_NOTES = [
-    "**LLM 에이전트가 가장 크게 커진 분야다.** 14개 분야 중 'LLM 에이전트·도구·검색'만 비중이 2.99% → 6.83%로 두 배 넘게 커졌다. 키워드로 보면 LLM 용어와 agent/agentic이 함께 나오는 논문이 4.64% → 8.46%(×1.82). 그 안에서도 tool use·function calling(×3.8), deep research·search agent(×3.5), SWE·coding agent(×3.1), MCP(1편 → 17편)가 가장 빠르게 늘었다.",
-    "**RL 후처리는 'RLVR + on-policy'로 수렴 중.** RLVR/verifiable reward ×2.9, GRPO ×1.7. 제목 기준으로는 `RLVR` 1편 → 20편, `on-policy distillation` 0편 → 18편, `credit assignment` 5편 → 22편.",
-    "**'근거(evidence)와 감사(audit)'가 새 키워드.** 제목에 `evidence`가 들어간 논문이 5편 → 90편, `audit/auditing` 4편 → 55편, `diagnosing/diagnostic` 6편 → 52편. 정답률보다 *왜 맞았는지·어디서 틀렸는지*를 보는 논문이 늘었다.",
-    "**신뢰성 축이 두 배.** LLM 불확실성·calibration ×2.3(107 → 386편), reward hacking·deception·sycophancy ×2.1, activation steering ×3.0(10 → 47편).",
-    "**생성 모델은 flow matching(×1.9)·diffusion LM(×3.0)·world model(×1.7)로 이동.**",
-    "**RAG는 정체, agentic search로 흡수 중.** 'RAG' 키워드 비율은 1.31% → 1.26%(×0.96)로 평탄하지만 deep research/search agent는 ×3.5. 이 저장소의 RAG 122편 중 31편이 agentic search 유형이다.",
-    "**의료는 완만한 성장, Medical QA는 급증.** 의료·헬스케어 분야 비중 2.22% → 2.79%, 의료 용어와 LLM 용어가 함께 나오는 논문 76편 → 170편(비중 ×1.44), Medical QA 키워드 매칭은 6편 → 26편(×2.8).",
-    "**하락 키워드.** in-context learning ×0.59, synthetic data ×0.64, (단어로서의) reasoning model/long CoT ×0.66, 3D Gaussian splatting ×0.68, differential privacy ×0.69, GNN ×0.72, federated learning ×0.73.",
+    "**LLM 에이전트가 가장 크게 커진 분야다.** 14개 분야 중 'LLM 에이전트·도구·검색'만 비중이 2.99% → 6.84%로 두 배 넘게 커졌다. 키워드로 보면 LLM 용어와 agent/agentic이 함께 나오는 논문이 4.64% → 8.59%(×1.85). 그 안에서도 tool use·function calling(×3.8), deep research·search agent(×3.7), SWE·coding agent(×3.3), MCP(1편 → 16편)가 가장 빠르게 늘었다.",
+    "**RL 후처리는 'RLVR + on-policy'로 수렴 중.** RLVR/verifiable reward ×3.0, GRPO ×1.8. 제목 기준으로는 `RLVR` 1편 → 21편, `on-policy distillation` 0편 → 18편, `credit assignment` 5편 → 21편.",
+    "**'근거(evidence)와 감사(audit)'가 새 키워드.** 제목에 `evidence`가 들어간 논문이 5편 → 92편, `audit/auditing` 4편 → 49편, `diagnosing/diagnostic` 6편 → 47편. 정답률보다 *왜 맞았는지·어디서 틀렸는지*를 보는 논문이 늘었다.",
+    "**신뢰성 축이 두 배.** LLM 불확실성·calibration ×2.3(107 → 378편), reward hacking·deception·sycophancy ×2.1, activation steering ×3.0(10 → 47편).",
+    "**생성 모델은 flow matching(×1.9)·diffusion LM(×3.1)·world model(×1.7)로 이동.**",
+    "**RAG는 정체, agentic search로 흡수 중.** 'RAG' 키워드 비율은 1.31% → 1.24%(×0.95)로 평탄하지만 deep research/search agent는 ×3.7. 이 저장소의 RAG 122편 중 31편이 agentic search 유형이다.",
+    "**의료는 완만한 성장, Medical QA는 급증.** 의료·헬스케어 분야 비중 2.22% → 2.79%, 의료 용어와 LLM 용어가 함께 나오는 논문 76편 → 166편(비중 ×1.41), Medical QA 키워드 매칭은 6편 → 29편(×3.1).",
+    "**하락 키워드.** in-context learning ×0.55, synthetic data ×0.64, (단어로서의) reasoning model/long CoT ×0.65, 3D Gaussian splatting ×0.68, GNN ×0.70, differential privacy ×0.71, federated learning ×0.75.",
 ]
 
 NEXT_TOPICS = [
     {
         "title": "Agentic search의 과정 보상·credit assignment",
-        "why": "RAG 122편 중 31편이 agentic search이고, 그중 다수가 outcome reward의 한계를 다룬다. 제목의 `credit assignment`는 5편 → 22편. 아직 '어떤 검색 단계가 답에 기여했는가'를 정의하는 방식이 논문마다 제각각이라 표준이 없다.",
+        "why": "RAG 122편 중 31편이 agentic search이고, 그중 다수가 outcome reward의 한계를 다룬다. 제목의 `credit assignment`는 5편 → 21편. 아직 '어떤 검색 단계가 답에 기여했는가'를 정의하는 방식이 논문마다 제각각이라 표준이 없다.",
         "idea": "검색 trajectory의 각 query/문서에 기여도를 주는 보상(정보 이득, counterfactual 제거, 근거 포함 여부)을 비교·통합하는 연구. 효율(검색 횟수·토큰) 제약을 같이 거는 버전이 차별점.",
         "papers": ["RICE-PO", "PiCA", "Beyond Outcome Rewards: Process-Aware", "Beyond Outcome Rewards: Step-Level", "CARD: Internalizing", "Search More, Think Less"],
     },
     {
         "title": "근거 귀속(attribution)과 감사 가능한 생성",
-        "why": "제목 `evidence` 5 → 90편, `audit/auditing` 4 → 55편. 생성 결과를 근거 단위로 검증하는 연구가 RAG·VLM·의료에서 동시에 나오고 있다.",
+        "why": "제목 `evidence` 5 → 92편, `audit/auditing` 4 → 49편. 생성 결과를 근거 단위로 검증하는 연구가 RAG·VLM·의료에서 동시에 나오고 있다.",
         "idea": "claim 단위로 '이 문장은 이 근거에서 왔다'를 모델 내부 신호(attention head)와 외부 검증기로 이중 확인하고, 불일치 시 abstain하는 파이프라인.",
         "papers": ["Reading Attribution from Attention", "TRIDENT", "Deceptive Grounding", "MedVIGIL", "Cite What You Explore"],
     },
     {
         "title": "On-policy distillation / self-distillation으로 에이전트 압축",
-        "why": "제목 `on-policy distillation` 0 → 18편, `self-distillation` 6 → 26편. 큰 에이전트의 다단계 행동을 작은 모델로 옮기는 수요(온프렘·비용)가 크다.",
+        "why": "제목 `on-policy distillation` 0 → 18편, `self-distillation` 6 → 25편. 큰 에이전트의 다단계 행동을 작은 모델로 옮기는 수요(온프렘·비용)가 크다.",
         "idea": "툴 호출·검색을 포함한 agentic trajectory를 on-policy로 증류하되, 교사와 학생의 행동 분포 차이(어디서 검색을 멈추는가)를 명시적으로 맞추는 방법.",
         "papers": ["SD-Search", "Beyond Outcome Rewards: Step-Level", "Med-Agentic", "MedPsy"],
     },
     {
         "title": "에이전트 메모리와 self-evolving skill",
-        "why": "제목 `agent memory` 0 → 18편, `skill(s)` 9 → 56편, `self-evolving` 4 → 27편. 'RAG로 충분한가, 별도 메모리가 필요한가'를 정면으로 다루는 논문이 등장했다.",
+        "why": "제목 `agent memory` 0 → 18편, `skill(s)` 9 → 56편, `self-evolving` 4 → 29편. 'RAG로 충분한가, 별도 메모리가 필요한가'를 정면으로 다루는 논문이 등장했다.",
         "idea": "경험을 skill/메모리로 축적할 때 오래된·충돌하는 기억을 어떻게 폐기·갱신하는지(망각 정책)에 대한 연구. 의료처럼 지식이 바뀌는 도메인에서 특히 비어 있다.",
-        "papers": ["RAG in a Trenchcoat", "MedMemoryBench", "Experience Makes Skillful", "LongMINT"],
+        "papers": ["RAG in a Trenchcoat", "MedMemoryBench", "Experience Makes Skillful", "MINTEval"],
     },
     {
         "title": "에이전트의 불확실성·선택적 응답",
-        "why": "LLM 불확실성·calibration 키워드가 ×2.3(107 → 386편)으로 상위 성장. 단일 응답 calibration은 많지만 다단계 에이전트의 calibration(언제 멈추고 사람에게 넘길지)은 적다.",
+        "why": "LLM 불확실성·calibration 키워드가 ×2.3(107 → 378편)으로 상위 성장. 단일 응답 calibration은 많지만 다단계 에이전트의 calibration(언제 멈추고 사람에게 넘길지)은 적다.",
         "idea": "다회 tool use 에이전트에서 단계별 위험을 누적해 conformal 방식으로 '넘김(defer)' 시점을 보장하는 방법.",
         "papers": ["Calibrating Agentic LLMs", "Selective Answering for Medical VQA", "Learning When to Collaborate", "MoBayes"],
     },
     {
         "title": "현실 환경 기반 장기(long-horizon) 벤치마크",
-        "why": "제목 `long-horizon` 7 → 77편. 객관식 벤치마크 대신 EHR·워크플로 환경에서 수십 단계 작업을 평가하는 벤치마크가 빠르게 늘었다.",
+        "why": "제목 `long-horizon` 7 → 79편. 객관식 벤치마크 대신 EHR·워크플로 환경에서 수십 단계 작업을 평가하는 벤치마크가 빠르게 늘었다.",
         "idea": "벤치마크 자체보다, 이런 환경에서 실패 원인을 자동 분류(diagnosing)하고 그 분류를 학습 신호로 되돌리는 연구가 다음 단계로 보인다.",
         "papers": ["$\\chi$-Bench", "PhysicianBench", "MedFlowBench", "REAL-MED"],
     },
@@ -101,7 +101,7 @@ MEDQA_IDEAS = [
     },
     {
         "title": "한국어·다국어 의료 면허 벤치마크",
-        "gap": "일본 다직종 의료면허 VLM 벤치마크(JMed48k)가 채택됐다. 전체 9,094편 중 Korean을 언급한 논문은 3편이고, 그중 의료는 1편.",
+        "gap": "일본 다직종 의료면허 VLM 벤치마크(JMed48k)가 채택됐다. 전체 9,089편 중 Korean을 언급한 논문은 3편이고, 그중 의료는 1편.",
         "idea": "한국 의사·간호·약사 국가시험의 이미지 포함 문항으로 VLM 벤치마크를 만들고, 언어 간 일관성(같은 문항을 한/영으로 물었을 때)을 평가. 문항 저작권 확인이 선결 과제.",
         "papers": ["JMed48k", "Medmarks"],
     },
@@ -133,18 +133,20 @@ MEDQA_IDEAS = [
 
 # Highlights (Oral + Spotlight). Numbers come from data/highlight_topics.json.
 HIGHLIGHT_NOTES = [
-    "**빠르게 크는 주제의 하이라이트 비율은 약간 낮은 경향이 있지만 확정할 수준은 아니다.** 비중이 2배 이상 된 10개 주제를 묶으면 4.04%(841편 중 34편), 나머지는 5.42%(차이 검정 p ≈ 0.09). 주제별로는 tool use 2.63%, agent memory 2.33%, RAG 2.08%, RLVR 3.36%로 기준선 5.27%보다 낮지만, 표본이 작아 95% 구간이 대부분 기준선을 포함한다.",
-    "**기준선보다 높은 쪽은 데이터 선별(10.0%), state space·linear attention(9.0%), 정형 수학·정리 증명(8.51%), 효율적 추론·overthinking(8.11%).** 다만 해당 하이라이트가 4–9편이라 우연 변동이 크다.",
-    "**분야 단위로 보면 차이가 뚜렷하다.** 각 분야 논문 중 하이라이트 비율이 과학·생물 8.87%(95% 구간 6.8–11.5%), 학습 이론·최적화 7.99%(6.1–10.5%)로 기준선보다 높고, 의료·헬스케어는 1.94%(206편 중 4편, 0.8–4.9%)로 14개 분야 중 가장 낮다(`data/area_stats.json`).",
-    "**의료 키워드(medical/clinical 등)가 나오는 논문의 하이라이트 비율은 3.36%(357편 중 12편)로 기준선보다 낮다.** 이 저장소의 의료 QA·RAG·에이전트 분류에서는 하이라이트가 0편이고, 의료 LLM/VLM에서 2편이 나왔다.",
+    "**빠르게 크는 주제의 하이라이트 비율은 낮다.** 비중이 2배 이상 된 10개 주제를 묶으면 3.48%(976편 중 34편), 나머지는 5.29%(차이 검정 p ≈ 0.02). 주제별로는 tool use 2.22%, agent memory 1.96%, RAG 1.83%, RLVR 2.84%로 기준선 5.09%보다 낮지만, 표본이 작아 주제 하나하나의 95% 구간은 기준선을 포함한다.",
+    "**기준선보다 높은 쪽은 에이전트 안전·가드레일(10.0%), 데이터 선별(9.86%), 정형 수학·정리 증명(9.62%), 효율적 추론·overthinking(9.09%).** 다만 해당 하이라이트가 4–9편이라 우연 변동이 크다.",
+    "**분야 단위로 보면 차이가 뚜렷하다.** 각 분야 논문 중 하이라이트 비율이 과학·생물 8.4%(95% 구간 6.5–10.8%), 학습 이론·최적화 7.98%(6.2–10.3%)로 기준선보다 높고, 의료·헬스케어는 2.39%(251편 중 6편, 1.1–5.1%)로 14개 분야 중 가장 낮다(`data/area_stats.json`).",
+    "**의료 키워드(medical/clinical 등)가 나오는 논문의 하이라이트 비율은 3.84%(417편 중 16편)로 기준선보다 낮다.** 이 저장소의 의료 QA·RAG 분류에서는 하이라이트가 0편이고, 의료 LLM/VLM에서 3편이 나왔다(그중 CoMMa는 의료 에이전트이기도 하다).",
 ]
 
 # Highlights whose core application is medicine, picked by reading the abstracts
-# (the keyword match finds 12, but 7 only mention healthcare as an example).
+# (the keyword match finds 16, but 9 only mention healthcare as an example).
 MED_HIGHLIGHTS = [
     "Incentivizing Medical Vision Capabilities",
     "CRAFT: Causal Responsibility",
     "STREAM: Stochastic Riemannian Flow Matching",
     "Entropy Minimization without Model Collapse",
     "What do EEG Foundation Models Capture",
+    "CoMMa: Contribution-Aware Medical Multi-Agents",
+    "Beyond Sparse Captions: Aligning Slide-Level Text",
 ]

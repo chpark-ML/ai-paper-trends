@@ -1,4 +1,4 @@
-"""Data for the top-down part of interests.html (all 9,094 papers -> areas -> topics -> medical / RAG subset).
+"""Data for the top-down part of interests.html (all NeurIPS 2026 papers -> areas -> topics -> medical / RAG subset).
 build.py calls atlas_data(). Inputs: data/area_stats.json (scripts/areas.py), data/topic_trends.json, data/highlight_topics.json,
 data/papers.json, data/highlights.json, data/area_labels.json."""
 import json, re, collections
@@ -52,7 +52,8 @@ def atlas_data():
 
 
     MEDH = ['Incentivizing Medical Vision Capabilities', 'CRAFT: Causal Responsibility', 'STREAM: Stochastic Riemannian Flow Matching',
-            'Entropy Minimization without Model Collapse', 'What do EEG Foundation Models Capture']
+            'Entropy Minimization without Model Collapse', 'What do EEG Foundation Models Capture',
+            'CoMMa: Contribution-Aware Medical Multi-Agents', 'Beyond Sparse Captions: Aligning Slide-Level Text']
     data = dict(n6=AS['n2026'], n5=AS['n2025'], known=AS['known'], base=AS['base_rate'], n_hl=HT['n_highlight'], n_oral=HT['n_oral'],
                 tracks=AS['tracks'], formats=AS['formats'], areas=areas, topics=topics, mcp=mcp,
                 med_pool=[AS['med_llm_pool']['n2025'], AS['med_llm_pool']['n2026']],

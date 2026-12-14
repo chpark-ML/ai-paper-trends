@@ -140,7 +140,7 @@ def build(trends, interest, top, trees, rows, notes, ideas, extra=None):
         items = ''.join(f'<article class="paper"><a href="{e(openreview_url(r["id"]))}" target="_blank" rel="noopener">{e(clean(r["title"]))}</a><p>{e(tsum[r["id"]])}</p><div class="tags"><span class="tag sc">점수 {e(score(r))}</span></div></article>'
                         for r in sorted(rs, key=lambda r: -sum(ratings(r)) / len(ratings(r))))
         det.append(f'<details{" open" if n < 2 else ""}><summary>{e(AREA_KO[area])} ({len(rs)}편)</summary><div class="plist">{items}</div></details>')
-    sec.append(('top', f'최고 점수 논문 {len(tops)}편', f'<p class="note">리뷰어 전원이 3점 이상을 주고 평균이 3.5 이상인 논문이다. 대상의 {len(tops) / N["target"] * 100:.1f}%로, NeurIPS 2026에서 Oral·Spotlight가 차지한 비율(5.27%)과 비슷한 크기다. 분야별로 묶고 평균 점수 순으로 놓았다.</p>{"".join(det)}'))
+    sec.append(('top', f'최고 점수 논문 {len(tops)}편', f'<p class="note">리뷰어 전원이 3점 이상을 주고 평균이 3.5 이상인 논문이다. 대상의 {len(tops) / N["target"] * 100:.1f}%로, NeurIPS 2026에서 Oral·Spotlight가 차지한 비율(5.09%)과 비슷한 크기다. 분야별로 묶고 평균 점수 순으로 놓았다.</p>{"".join(det)}'))
     # 7. notes and ideas
     sec.append(('notes', '관찰과 다음 연구 주제', '<h3>관찰</h3><ul class="notes">' + ''.join(f'<li>{fill(n, F)}</li>' for n in notes) + '</ul><h3>다음 연구 주제 제안</h3><div class="ideas">'
                 + ''.join(f'<div><b>{e(fill(i["title"], F))}</b><p>{fill(i["why"], F)}</p></div>' for i in ideas) + '</div>'))
