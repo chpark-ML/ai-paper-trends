@@ -1,4 +1,4 @@
-from venues.parse import parse_anthology, parse_cc
+from venues.parse import KEEP_TRACKS, parse_anthology, parse_cc
 
 
 def P(id, title, authors='', host='neurips.cc'):
@@ -77,6 +77,14 @@ def test_cc_track_variants_seen_in_2025_2026_data():
                                                   'neurips', 2025)}
     assert rows == {'neurips2025-1': 'Evaluations & Datasets', 'neurips2025-2': 'Journal', 'neurips2025-3': 'Journal',
                     'neurips2025-4': 'Journal', 'neurips2025-5': 'Journal', 'neurips2025-6': 'Journal'}
+
+
+def test_cc_non_paper_programs_get_dropped_tracks():   # sourceurl values seen in the 2026-12 NeurIPS orals-posters JSON
+    rows = {r['id']: r['track'] for r in parse_cc([P('1', 'A'), P('2', 'B')],
+                                                  [O('1', None, 'mlrc-2026'), O('2', None, 'neurips2026-bridging-the-future')],
+                                                  'neurips', 2026)}
+    assert rows == {'neurips2026-1': 'MLRC', 'neurips2026-2': 'Bridging'}
+    assert not KEEP_TRACKS & set(rows.values())
 
 
 def test_cc_unescapes_double_escaped_entities():

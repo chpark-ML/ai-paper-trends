@@ -56,6 +56,8 @@ def _track(src):
         return 'Blog'
     if 'bridging-the-future' in low:
         return 'Bridging'
+    if 'mlrc' in low:  # ML Reproducibility Challenge posters
+        return 'MLRC'
     return None
 
 
