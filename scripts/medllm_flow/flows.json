@@ -1,0 +1,433 @@
+[
+ {
+  "id": "f1",
+  "title": "검색 붙이기에서 근거 검증·딥리서치로",
+  "thesis": "RAG를 붙이는 논문의 비중은 학회와 arXiv 모두에서 줄고, 가져온 근거가 답을 실제로 뒷받침하는지 따지는 근거·인용 검증 연구가 늘었다. 검색을 스스로 계획하는 에이전트형 검색·딥리서치는 비중이 1–2%에 머무는 작은 갈래다.",
+  "metrics": [
+   4,
+   7,
+   6
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "검색을 붙인다",
+    "text": "의료 문헌·지식그래프를 검색해 답에 붙이는 RAG가 가장 흔한 처방이었다.",
+    "papers": [
+     [
+      "MedRAG: Enhancing"
+     ],
+     [
+      "Medical Graph RAG"
+     ],
+     [
+      "MedReason: Eliciting"
+     ]
+    ]
+   },
+   {
+    "when": "2025 하반기–2026 상반기",
+    "label": "근거를 맞게 썼는지 본다",
+    "text": "인용이 실제 근거인지, 근거를 엉뚱한 대상에 붙이지 않았는지를 측정하기 시작했다.",
+    "papers": [
+     [
+      "MedCite"
+     ],
+     [
+      "Step-by-Step Fact Verification"
+     ],
+     [
+      "Deceptive Grounding"
+     ]
+    ]
+   },
+   {
+    "when": "2025 하반기–",
+    "label": "검색을 스스로 계획한다",
+    "text": "여러 번 검색하고 읽고 다시 묻는 에이전트를 RL로 학습하고, 의료 딥리서치 벤치마크로 잰다.",
+    "papers": [
+     [
+      "MedResearcher-R1"
+     ],
+     [
+      "MedBrowseComp"
+     ],
+     [
+      "End-to-End Agentic RAG System Training"
+     ],
+     [
+      "QuarkMedSearch"
+     ]
+    ]
+   },
+   {
+    "when": "지금 · 2026.10–",
+    "label": "근거 품질과 검색 판단",
+    "text": "PMID가 실재해도 근거가 아닐 수 있음을 따지고, 언제 검색할지의 판단 자체가 어려운 문항에서 무너지는 문제를 다룬다.",
+    "papers": [
+     [
+      "When a Real PMID"
+     ],
+     [
+      "MedResearch: A Screening"
+     ],
+     [
+      "Confidence-Based Adaptive Retrieval"
+     ],
+     [
+      "EvidenceAgentBench"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f2",
+  "title": "시험 점수에서 실제 진료 환경 평가로",
+  "thesis": "객관식 시험형 벤치마크의 비중은 줄고, 루브릭·임상의 평가와 여러 단계를 거치는 상호작용 환경의 비중이 늘었다.",
+  "metrics": [
+   17,
+   19,
+   18
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "시험 점수의 한계",
+    "text": "객관식 점수가 의학 지식이 아니라 문항 패턴을 잴 수 있다는 지적이 나왔다.",
+    "papers": [
+     [
+      "Pattern Recognition or Medical Knowledge"
+     ],
+     [
+      "The pitfalls of multiple-choice"
+     ]
+    ]
+   },
+   {
+    "when": "2025–2026 상반기",
+    "label": "루브릭·실사용 평가",
+    "text": "의사가 만든 루브릭, 전문가 평가, 일반인 대상 무작위 연구로 실제 답변 품질을 잰다.",
+    "papers": [
+     [
+      "HealthBench: Evaluating"
+     ],
+     [
+      "Reliability of LLMs as medical assistants"
+     ],
+     [
+      "CounselBench"
+     ]
+    ]
+   },
+   {
+    "when": "2025 하반기–",
+    "label": "상호작용·워크플로 환경",
+    "text": "검사를 고르고 EHR을 조회하며 여러 단계를 거치는 환경에서 에이전트를 평가한다.",
+    "papers": [
+     [
+      "Sequential diagnosis with language models"
+     ],
+     [
+      "MedAgentBench"
+     ],
+     [
+      "FHIR-AgentBench"
+     ],
+     [
+      "\\chi-Bench"
+     ]
+    ]
+   },
+   {
+    "when": "지금 · 2026.10–",
+    "label": "검사·원격진료까지 시뮬레이션",
+    "text": "초음파 검사, 원격 진료, 개인 건강 에이전트처럼 더 구체적인 진료 장면을 환경으로 만든다.",
+    "papers": [
+     [
+      "SonoArena"
+     ],
+     [
+      "OmniClinic"
+     ],
+     [
+      "TeleMedBench"
+     ],
+     [
+      "RubricsTree",
+      "ICLR",
+      2027
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f3",
+  "title": "R1식 강화학습에서 보상 설계·신용 할당으로",
+  "thesis": "학회 논문 중 RL로 추론을 학습하는 비중이 1년 새 세 배가 됐다(arXiv에서는 완만하게 늘었다). 최근 논문의 질문은 ‘RL을 쓸까’에서 ‘무엇을 보상하고 어느 단계에 공을 돌릴까’로 옮겨 가 있다.",
+  "metrics": [
+   1,
+   2,
+   3
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "R1식 RL 도입",
+    "text": "검증 가능한 정답 보상으로 의료 VLM·병리·임상 모델의 추론을 학습했다.",
+    "papers": [
+     [
+      "MedVLM-R1"
+     ],
+     [
+      "Patho-R1"
+     ],
+     [
+      "QoQ-Med"
+     ]
+    ]
+   },
+   {
+    "when": "2025 하반기–2026",
+    "label": "검증기·루브릭 보상",
+    "text": "정답이 하나가 아닌 임상 답변을 검증기와 루브릭 점수로 보상한다.",
+    "papers": [
+     [
+      "Baichuan-M2"
+     ],
+     [
+      "Health-SCORE"
+     ],
+     [
+      "Process Reward Agents"
+     ]
+    ]
+   },
+   {
+    "when": "2026",
+    "label": "데이터를 스스로 만든다",
+    "text": "증례 보고서와 자기대결로 학습 데이터를 늘리고, 여러 전문가 모델을 하나로 증류한다.",
+    "papers": [
+     [
+      "CasePlay"
+     ],
+     [
+      "KMed-31B"
+     ]
+    ]
+   },
+   {
+    "when": "지금 · ICLR 2027 심사 중",
+    "label": "보상 해킹과 단계별 신용",
+    "text": "루브릭 보상의 해킹을 막고, 긴 진단·EHR 궤적에서 어느 단계가 결과에 기여했는지 따진다.",
+    "papers": [
+     [
+      "Scoring Higher, Answering Worse"
+     ],
+     [
+      "The Road Not Ordered"
+     ],
+     [
+      "Where Credit Lands"
+     ],
+     [
+      "CEF-OPD"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f4",
+  "title": "역할 나누기에서 도구를 쓰고 묻는 임상 에이전트로",
+  "thesis": "여러 LLM이 역할을 나누는 멀티에이전트는 arXiv에서 여전히 늘지만 학회에서는 제자리다. 도구·EHR을 다루는 에이전트는 학회에서 크게 늘었고, 최근에는 묻고 검사하며 정보를 모으도록 에이전트를 학습시키는 논문이 나온다.",
+  "metrics": [
+   8,
+   9,
+   10
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "역할을 나눈 멀티에이전트",
+    "text": "전문의·검사·조정자 역할을 맡은 LLM들이 토론해 진단을 낸다.",
+    "papers": [
+     [
+      "MAM: Modular"
+     ],
+     [
+      "PathFinder: A Multi-Modal"
+     ]
+    ]
+   },
+   {
+    "when": "2025 하반기–2026",
+    "label": "도구를 쓰는 에이전트",
+    "text": "검색·계산·영상 도구를 호출하고 추론 과정을 추적할 수 있게 남긴다.",
+    "papers": [
+     [
+      "An agentic system for rare disease"
+     ],
+     [
+      "RadAgent: A tool-using"
+     ],
+     [
+      "MedCTA"
+     ]
+    ]
+   },
+   {
+    "when": "2026",
+    "label": "묻고 검사하는 에이전트",
+    "text": "처음부터 모든 정보를 받지 않고, 문진·검사를 골라 정보를 모으도록 학습한다.",
+    "papers": [
+     [
+      "DoctorAgent-RL"
+     ],
+     [
+      "MedExAgent"
+     ],
+     [
+      "Baichuan-M3"
+     ]
+    ]
+   },
+   {
+    "when": "지금 · 2026.10–",
+    "label": "환자 시뮬레이터와 신뢰할 보고",
+    "text": "통제 가능한 가상 환자로 학습·평가하고, 확신할 수 있는 값만 보고하게 한다.",
+    "papers": [
+     [
+      "PatientLM"
+     ],
+     [
+      "DoctorGym"
+     ],
+     [
+      "MedGauge"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f5",
+  "title": "2D 범용 VLM에서 3D 영상·판독 과정으로",
+  "thesis": "범용 의료 VLM의 비중은 그대로지만 3D CT·MRI 비중은 학회에서 두 배 가까이 늘었다. 판독문 생성은 arXiv에서 늘고 학회에서는 줄었다. 최근에는 영상의학과 의사의 판독 순서를 따라 하는 에이전트가 나온다.",
+  "metrics": [
+   12,
+   13,
+   11
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "범용 의료 VLM",
+    "text": "영상 이해·생성을 한 모델로 묶은 범용 의료 VLM이 공개됐다.",
+    "papers": [
+     [
+      "HealthGPT"
+     ],
+     [
+      "Lingshu"
+     ],
+     [
+      "Hulu-Med"
+     ]
+    ]
+   },
+   {
+    "when": "2025–2026",
+    "label": "3D 영상과 판독문",
+    "text": "CT 볼륨을 직접 다루고 해부학 단위로 텍스트와 정렬한다.",
+    "papers": [
+     [
+      "Med3DVLM"
+     ],
+     [
+      "Large-scale and Fine-grained Vision-language Pre-training"
+     ],
+     [
+      "NOVA: A Benchmark",
+      "NeurIPS",
+      2025
+     ]
+    ]
+   },
+   {
+    "when": "지금 · 2026.10–",
+    "label": "판독 과정을 따라 하는 에이전트",
+    "text": "질문 순서·스킬·탐색 경로를 감독해 판독 과정 자체를 학습한다.",
+    "papers": [
+     [
+      "RadThinking"
+     ],
+     [
+      "3DMedEvo"
+     ],
+     [
+      "Learning Along the Way"
+     ],
+     [
+      "CLASP"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f6",
+  "title": "환각 측정에서 보정·기권으로",
+  "thesis": "편향·공정성 연구의 비중은 학회와 arXiv 모두에서 줄었고, 모델이 모를 때 그것을 알고 답을 미루게 만드는 불확실성·보정·기권 연구가 늘었다.",
+  "metrics": [
+   20,
+   21,
+   22
+  ],
+  "stages": [
+   {
+    "when": "2025",
+    "label": "불확실성을 잰다",
+    "text": "의료 LLM의 불확실성을 정량화하는 방법과 그 어려움을 정리했다.",
+    "papers": [
+     [
+      "The challenge of uncertainty quantification"
+     ],
+     [
+      "Uncertainty-aware large language models for explainable"
+     ]
+    ]
+   },
+   {
+    "when": "2026",
+    "label": "에이전트를 보정하고 기권시킨다",
+    "text": "임상 예측 에이전트의 확신도를 보정하고, 근거가 부족하면 답을 보류한다.",
+    "papers": [
+     [
+      "Calibrating Agentic LLMs"
+     ],
+     [
+      "KnowGuard"
+     ]
+    ]
+   },
+   {
+    "when": "지금 · 2026.10–",
+    "label": "인증된 기권과 평가의 함정",
+    "text": "여러 모델의 합의가 형성되는 과정으로 기권을 인증하고, 환각 탐지 지표가 지름길을 높게 평가하는 문제를 짚는다.",
+    "papers": [
+     [
+      "Unanimously Wrong"
+     ],
+     [
+      "When Aggregate AUROC"
+     ],
+     [
+      "Mitigating Hallucinations in Medical Question Answering on ESC"
+     ]
+    ]
+   }
+  ]
+ }
+]

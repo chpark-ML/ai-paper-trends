@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>의료 LLM 연구 흐름 2025–2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Read top-down: the shift in one sentence, every branch ranked by how its share moved, six storylines that explain the moves
+   with papers from each stage, then a card per branch and the searchable list. Teal = rising, amber = falling, everywhere. */
+:root {
+  --bg: #f4f6f7; --surface: #ffffff; --line: #d6dde1; --ink: #12191d; --ink-2: #47545b; --ink-3: #7a868c;
+  --accent: #0b6b74; --accent-soft: #e1f0f1; --chip: #edf1f3; --shift: #8a4b00; --shift-soft: #fbf0e0; --hl: #12191d;
+  --f-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, "IBM Plex Sans KR", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #101518; --surface: #171e22; --line: #2c363c; --ink: #edf2f4; --ink-2: #b4c0c6; --ink-3: #85929a; --accent: #5cc4cd; --accent-soft: #14353a; --chip: #212a30; --shift: #f0b46a; --shift-soft: #33260f; --hl: #edf2f4; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 15.5px/1.7 var(--f-body); padding: 0 16px; word-break: keep-all; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 36px 72px; display: flex; flex-direction: column; gap: 56px; }
+h1, h2, h3 { margin: 0; line-height: 1.3; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4.4vw, 38px); letter-spacing: -0.015em; max-width: 36ch; }
+h2 { font-size: clamp(20px, 3vw, 25px); }
+h3 { font-size: 17px; }
+p { margin: 0; max-width: 76ch; }
+.kicker { font: 500 12px var(--f-mono); letter-spacing: .07em; color: var(--accent); }
+section, header.top { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 12px; }
+.lead { font-size: 17px; color: var(--ink-2); }
+.muted { color: var(--ink-3); font-size: 13px; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.stats div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; min-width: 128px; }
+.stats b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; }
+.stats span { font-size: 12.5px; color: var(--ink-2); }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a { font-size: 13.5px; text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: var(--surface); color: var(--ink-2); }
+.toc a:hover { border-color: var(--accent); color: var(--ink); }
+.up { color: var(--accent); } .down { color: var(--shift); }
+
+/* movers */
+.mv { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 6px 18px 10px; }
+.mvh, .mvr { display: grid; grid-template-columns: minmax(150px, 1.25fr) 150px minmax(160px, 1.3fr) minmax(110px, .8fr); gap: 14px; align-items: center; }
+.mvh { font-size: 12px; color: var(--ink-3); padding: 10px 0 6px; border-bottom: 1px solid var(--line); }
+.mvr { padding: 7px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.mvr:last-child { border-bottom: 0; }
+.mvr:hover { background: var(--chip); }
+.mvn b { display: block; font-size: 14.5px; font-weight: 600; }
+.mvn span { font-size: 12px; color: var(--ink-3); }
+.sp { display: flex; align-items: center; gap: 8px; font: 12px var(--f-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sp svg { flex: none; overflow: visible; }
+.dv { position: relative; height: 22px; }
+.dv::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px solid var(--line); }
+.dv i { position: absolute; top: 5px; height: 12px; border-radius: 2px; }
+.dv i.p { left: 50%; background: var(--accent); }
+.dv i.n { right: 50%; background: var(--shift); }
+.dv em { position: absolute; top: 1px; font: 600 12.5px var(--f-mono); font-style: normal; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vn { font: 12.5px var(--f-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.vn b { font-weight: 600; }
+.vl { display: none; font-style: normal; color: var(--ink-3); }
+
+/* flows */
+.flow { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 12px; }
+.fh { display: flex; gap: 14px; align-items: flex-start; }
+.fnum { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--surface); font: 600 15px/34px var(--f-mono); text-align: center; }
+.fh p { color: var(--ink-2); font-size: 14.5px; margin-top: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12.5px; border-radius: 6px; padding: 3px 10px; background: var(--chip); color: var(--ink-2); text-decoration: none; }
+.chip b { font-family: var(--f-mono); font-weight: 600; }
+.chip.up { background: var(--accent-soft); } .chip.up b { color: var(--accent); }
+.chip.down { background: var(--shift-soft); } .chip.down b { color: var(--shift); }
+.stages { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 12px; }
+.stage { position: relative; display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 3px solid var(--line); }
+.stage:last-child { border-top-color: var(--accent); }
+.stage:not(:last-child)::after { content: ""; position: absolute; right: -10px; top: -8px; border: 6px solid transparent; border-left: 8px solid var(--line); }
+.when { font: 500 11.5px var(--f-mono); color: var(--ink-3); letter-spacing: .02em; }
+.stage:last-child .when { color: var(--accent); }
+.stage h4 { margin: 0; font-size: 15px; }
+.stage > p { font-size: 13.5px; color: var(--ink-2); }
+.pl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+.pl li { display: flex; flex-direction: column; gap: 1px; font-size: 13px; line-height: 1.5; }
+.pl a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.pl a:hover { text-decoration: underline; }
+.pm { font: 11.5px var(--f-mono); color: var(--accent); }
+.ps { color: var(--ink-2); }
+
+/* branch map */
+.group { display: flex; flex-direction: column; gap: 10px; }
+.group > h3 { font-size: 15px; color: var(--ink-2); padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+.bcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; scroll-margin-top: 12px; min-width: 0; }
+.bcard:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.bch { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.bch h4 { margin: 0; font-size: 15.5px; }
+.bnums { font: 12px var(--f-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.lab { font: 600 11.5px var(--f-body); color: var(--ink-3); letter-spacing: .03em; }
+.go { align-self: flex-start; font: 500 13px var(--f-body); color: var(--accent); background: var(--accent-soft); border: 0; border-radius: 6px; padding: 5px 12px; cursor: pointer; margin-top: auto; }
+.go:hover { text-decoration: underline; }
+
+/* list */
+.ctl { display: grid; grid-template-columns: minmax(200px, 2fr) repeat(5, minmax(0, 1fr)); gap: 8px; }
+.ctl input, .ctl select { font: 14px var(--f-body); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); min-width: 0; }
+.st { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 13.5px; color: var(--ink-2); }
+#act { color: var(--shift); }
+button.lnk { font: 13px var(--f-body); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; color: var(--ink-2); cursor: pointer; }
+#out { display: flex; flex-direction: column; gap: 8px; }
+#out details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; }
+#out summary { cursor: pointer; list-style: none; display: flex; flex-direction: column; gap: 5px; }
+#out summary::-webkit-details-marker { display: none; }
+.tt { font-weight: 600; font-size: 14.5px; line-height: 1.45; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tags span { font-size: 11.5px; padding: 1px 7px; border-radius: 4px; background: var(--chip); color: var(--ink-2); }
+.tags .ve { background: var(--hl); color: var(--bg); font-weight: 600; }
+.tags .ve.ax { background: var(--accent); color: var(--surface); }
+.tags .hlt { border: 1px solid var(--accent); background: transparent; color: var(--accent); }
+.tags .br { background: var(--accent-soft); color: var(--accent); }
+.tags .pk { background: var(--shift-soft); color: var(--shift); font-weight: 600; }
+.sm { font-size: 13.5px; color: var(--ink-2); }
+.ab { font-size: 13px; color: var(--ink-2); margin: 8px 0; max-width: none; }
+#more { align-self: center; font: 500 14px var(--f-body); padding: 8px 20px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+footer { color: var(--ink-3); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+footer ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; max-width: 100ch; }
+@media (max-width: 860px) {
+  .stages { grid-auto-flow: row; }
+  .stage { border-top: 0; border-left: 3px solid var(--line); padding: 0 0 4px 14px; }
+  .stage:last-child { border-left-color: var(--accent); }
+  .stage:not(:last-child)::after { display: none; }
+  .mvh { display: none; }
+  .mvr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 4px; }
+  .dv, .vn { grid-column: 1 / -1; }
+  .vl { display: inline; }
+  .ctl { grid-template-columns: 1fr 1fr; }
+  .ctl input { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">의료 LLM · NeurIPS·ICML·ICLR·ACL·EMNLP + arXiv · 2025.01–2026.12</div>
+  <h1>의료 LLM 연구는 ‘정답 맞히기’에서 ‘근거를 검증하고 도구를 쓰는 에이전트’로 옮겨 가고 있다</h1>
+  <p class="lead">{{LEAD}}</p>
+  <div class="stats"><div><b>{{N}}</b><span>논문 (학회 {{NC}} + arXiv {{NA}})</span></div><div><b>27</b><span>세부 갈래 · 8개 묶음</span></div><div><b>6</b><span>연구 흐름</span></div><div><b>{{NLATEST}}</b><span>최근 3개월 새 논문</span></div></div>
+  <nav class="toc" aria-label="목차"><a href="#movers">뜨는 갈래·식는 갈래</a><a href="#flows">연구 흐름 6가지</a><a href="#map">갈래별 대표·최신 연구</a><a href="#list">전체 목록 검색</a><a href="#method">방법과 한계</a></nav>
+</header>
+
+<section id="movers">
+  <div class="kicker">한눈에</div>
+  <h2>{{MV_H2}}</h2>
+  <p>각 갈래가 그 기간 의료 LLM 논문 중 몇 %를 차지하는지 반기별로 쟀다. 한 논문이 여러 갈래에 들 수 있다. 막대는 arXiv 2025년 대비 2026년 비중 변화(%p)이고, 오른쪽은 다섯 학회의 2025년 → 2026년 비중이다. 갈래 이름을 누르면 그 갈래의 대표·최신 연구로 이동한다.</p>
+  <div class="mv" role="table" aria-label="갈래별 비중 변화">
+    <div class="mvh" role="row"><span>갈래</span><span>arXiv 반기별 비중</span><span>arXiv 2025 → 2026 변화</span><span>학회 2025 → 2026</span></div>
+    {{MOVERS}}
+  </div>
+  <p class="muted">arXiv 반기 분모: 2025 상반기 {{D1}}편, 하반기 {{D2}}편, 2026 상반기 {{D3}}편, 하반기 {{D4}}편(12월 14일까지). 학회 분모: 2025년 {{DC25}}편, 2026년 {{DC26}}편.</p>
+</section>
+
+<section id="flows">
+  <div class="kicker">연구 흐름</div>
+  <h2>비중이 움직인 이유를 여섯 갈래의 흐름으로 읽었다</h2>
+  <p>위 숫자의 변화를 연구 질문이 어떻게 옮겨 갔는지로 풀었다. 각 흐름은 단계마다 그 시기를 대표하는 논문을 붙였고, 마지막 단계는 2026년 10월 이후 arXiv와 ICLR 2027 심사 중 논문이다. 흐름의 구분과 해석은 편집한 것이고, 칩의 숫자만 측정값이다.</p>
+  {{FLOWS}}
+</section>
+
+<section id="map">
+  <div class="kicker">갈래 지도</div>
+  <h2>27개 갈래의 대표 연구와 최신 연구</h2>
+  <p>대표 연구는 제목에 그 갈래 표현이 나오는 논문 중 Oral·Spotlight와 인용이 많은 arXiv 논문을 골랐다. 최신 연구는 2026년 10월 이후 arXiv와 ICLR 2027 심사 중 논문이다. 버튼을 누르면 아래 목록이 그 갈래로 걸러진다.</p>
+  {{MAP}}
+</section>
+
+<section id="list">
+  <div class="kicker">전체 목록</div>
+  <h2>논문 {{N}}편 찾기</h2>
+  <p>제목·요약·초록을 검색하고 출처·연도·갈래·키워드로 거른다. 논문을 누르면 초록과 원문 링크가 열린다.</p>
+  <div class="ctl">
+    <input id="q" type="search" placeholder="검색: deep research, radiology report, EHR agent" aria-label="검색">
+    <select id="fv" aria-label="출처"><option value="">모든 출처</option><option value="conf">학회 전체</option><option>NeurIPS</option><option>ICML</option><option>ICLR</option><option>ACL</option><option>EMNLP</option><option>arXiv</option></select>
+    <select id="fy" aria-label="연도"><option value="">모든 연도</option><option value="recent">최근 3개월</option><option>2027</option><option>2026</option><option>2025</option></select>
+    <select id="fb" aria-label="갈래"><option value="">모든 갈래</option>{{BOPTS}}</select>
+    <select id="fk" aria-label="키워드"><option value="">모든 키워드</option><option value="any">RAG·검색 키워드 아무거나</option><option>RAG</option><option>검색 에이전트·딥리서치</option><option>지식그래프</option><option>문헌·가이드라인 근거</option><option value="survey">서베이</option><option value="pick">추천 50편</option></select>
+    <select id="so" aria-label="정렬"><option value="new">최신순</option><option value="cite">인용순</option><option value="venue">출처순</option></select>
+  </div>
+  <div class="st"><span id="cnt">논문 목록을 불러오는 중…</span><span id="act"></span><button class="lnk" id="reset" hidden>필터 초기화</button></div>
+  <div id="out"></div>
+  <button id="more" hidden>더 보기</button>
+</section>
+
+<footer id="method">
+  <b>방법과 한계</b>
+  <ul>
+    <li>학회 논문은 NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 채택 논문과 ICLR 2027 심사 중 고득점 제출 38편이다. arXiv 논문은 OpenAlex·Semantic Scholar에서 2025.01–2026.12 첫 제출분을 모아 학회 논문과 제목이 같은 것을 뺐다.</li>
+    <li>의료 LLM 여부는 LLM이 초록(arXiv 986편)이나 제목·초록 앞부분(arXiv {{NTITLE}}편)을 읽고 판정했다. 학회 논문은 모두 초록을 읽었다.</li>
+    <li>27개 갈래는 제목·초록에 정해진 표현이 나오면 붙는 키워드 규칙이다. 한 논문이 여러 갈래에 들 수 있고, 언급만 해도 잡힌다. 표본을 읽어 보면 갈래와 느슨하게만 관련된 논문이 일부 섞여 있다(특히 루브릭·실사용 평가, 환각·불확실성). 어느 갈래에도 들지 않는 논문이 {{NOB}}편 있다. 비중 변화는 방향을 보는 용도로 읽어야 한다.</li>
+    <li>OpenAlex 일일 한도에 걸려 2026년 하반기 arXiv 후보 약 965편을 받지 못했다. 편수는 덜 잡혔지만, 비중은 빠진 논문이 특정 갈래에 몰리지 않았다면 크게 달라지지 않는다(검증하지 않았다).</li>
+    <li>연구 흐름 6가지와 각 단계의 논문은 편집한 선택이다. 대표 연구는 Oral·Spotlight와 인용 수로 고른 것이라 최근 논문일수록 인용이 적어 불리하다.</li>
+    <li>같은 연구가 학회와 arXiv에 제목을 바꿔 실린 경우 두 번 들어간 것이 있을 수 있다(예: NOVA, RubricsTree).</li>
+  </ul>
+</footer>
+</div>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const BN = {{BNAMES}};
+const ids = ['q', 'fv', 'fy', 'fb', 'fk', 'so'], fl = ['fv', 'fy', 'fb', 'fk'];
+const VO = ['NeurIPS', 'ICML', 'ICLR', 'ACL', 'EMNLP', 'arXiv'];
+let R = [], shown = 60;
+const meta = r => r.v === 'arXiv' ? [r.mo, r.ci ? `인용 ${r.ci}` : '', r.d ? `게재: ${r.d}` : ''].filter(Boolean) : [r.d === 'Oral' || r.d === 'Spotlight' ? r.d : r.y === 2027 ? '심사 중' : '채택', r.tr && r.tr !== 'Main' ? r.tr : ''].filter(Boolean);
+const card = r => `<details><summary><div class="tt">${esc(r.t)}</div><div class="tags"><span class="${r.v === 'arXiv' ? 've ax' : 've'}">${esc(r.v)} ${r.y}</span>`
+  + meta(r).map(x => `<span${x === 'Oral' || x === 'Spotlight' ? ' class="hlt"' : ''}>${esc(x)}</span>`).join('') + (r.p ? `<span class="pk">추천 · ${esc(r.p)}</span>` : '')
+  + r.g.slice(0, 4).map(i => `<span class="br">${esc(BN[i])}</span>`).join('') + r.k.map(k => `<span>${esc(k)}</span>`).join('') + `</div>`
+  + (r.s ? `<p class="sm">${esc(r.s)}</p>` : '') + `</summary><p class="ab">${esc(r.a) || '초록 없음'}</p><a href="${esc(r.u)}" target="_blank" rel="noopener">원문 페이지 열기</a></details>`;
+const draw = () => {
+  const q = $('#q').value.trim().toLowerCase(), v = $('#fv').value, y = $('#fy').value, b = $('#fb').value, k = $('#fk').value, so = $('#so').value;
+  let L = R.filter(r => (!v || r.v === v || (v === 'conf' && r.v !== 'arXiv')) && (!y || (y === 'recent' ? r.rc : String(r.y) === y)) && (!b || r.g.includes(+b))
+    && (!k || (k === 'any' ? r.k.length > 0 : k === 'survey' ? r.sv : k === 'pick' ? !!r.p : r.k.includes(k))) && (!q || (r.t + ' ' + r.s + ' ' + r.a).toLowerCase().includes(q)));
+  const by = {new: (a, b) => b.o - a.o, cite: (a, b) => (b.ci || 0) - (a.ci || 0) || b.o - a.o, venue: (a, b) => VO.indexOf(a.v) - VO.indexOf(b.v) || b.o - a.o}[so];
+  L = L.slice().sort((a, b) => by(a, b) || a.t.localeCompare(b.t));
+  $('#cnt').textContent = `${L.length}편` + (L.length > shown ? ` 중 ${shown}편 표시` : '');
+  const act = fl.filter(k => $('#' + k).value).map(k => { const el = $('#' + k); const o = [...el.options].find(o => o.value === el.value); return o ? o.textContent : el.value; });
+  $('#act').textContent = act.length ? '필터: ' + act.join(' · ') : '';
+  $('#reset').hidden = !act.length && !q;
+  $('#out').innerHTML = L.slice(0, shown).map(card).join('');
+  $('#more').hidden = L.length <= shown;
+};
+ids.forEach(k => $('#' + k).addEventListener(k === 'q' ? 'input' : 'change', () => { shown = 60; draw(); }));
+$('#more').addEventListener('click', () => { shown += 120; draw(); });
+$('#reset').addEventListener('click', () => { ['q', ...fl].forEach(k => { $('#' + k).value = ''; }); shown = 60; draw(); });
+document.querySelectorAll('.go').forEach(el => el.addEventListener('click', () => { ['q', ...fl].forEach(k => { $('#' + k).value = ''; }); $('#fb').value = el.dataset.b; $('#so').value = 'new'; shown = 60; draw(); $('#list').scrollIntoView(); }));
+fetch('{{DATA}}').then(async res => {
+  if (!res.ok) throw new Error(res.status);
+  const rd = res.body.getReader(); let got = 0; const parts = [];
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; $('#cnt').textContent = `논문 목록을 불러오는 중… ${(got / 1048576).toFixed(1)} MB`; }
+  R = JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+  R.forEach(r => { r.k = r.k || []; r.g = r.g || []; r.s = r.s || ''; r.a = r.a || ''; r.d = r.d || ''; r.tr = r.tr || ''; });
+  draw();
+}).catch(() => { $('#cnt').textContent = '논문 목록을 불러오지 못했다. 페이지를 새로 고쳐 보라.'; });
+}
+</script>
+</body>
+</html>

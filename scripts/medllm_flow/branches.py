@@ -1,0 +1,32 @@
+"""Fine-grained research branches for medical LLM papers: (group, branch, regex over title+abstract). Multi-label."""
+import re
+I = re.I
+B = [
+ ('모델·학습', '의료 파운데이션·범용 모델', re.compile(r'technical report|(medical|clinical|healthcare|biomedical) foundation (language |vision-language |multimodal )?models?|generalist (medical )?(model|foundation|AI)|general-purpose medical|open[- ](source|weight) medical (LLM|MLLM|VLM|language model|model)s?|medical (LLM|MLLM|large language model)s? (family|suite|series)|continual pre-?train\w*|domain[- ]adaptive pre-?train\w*', I)),
+ ('모델·학습', 'RL·추론 학습 (R1 계열)', re.compile(r'reinforcement learning|\bRL\b|GRPO|\bPPO\b|\bDPO\b|RLVR|verifiable rewards?|policy optimi[sz]ation|preference optimi[sz]ation|test[- ]time scal\w*|slow[- ]thinking|long CoT|reasoning traces?|(train|incentiv)\w* (medical |clinical )?reasoning', I)),
+ ('모델·학습', '보상모델·검증기·루브릭 보상', re.compile(r'process reward|reward models?|\bPRM\b|verifier|rubric[- ]based reward|rubric reward|LLM[- ]as[- ]a[- ]judge reward|step[- ]level (reward|verification)', I)),
+ ('모델·학습', '데이터 합성·증류', re.compile(r'synthetic (data|dialogue|cases?|patients?)|data synthesis|distill\w*|self[- ]evol\w*|self[- ]play|data curation|instruction[- ]tuning data', I)),
+ ('지식·검색', 'RAG·하이브리드 검색', re.compile(r'(?i:retrieval[- ]augmented)|\bRAG\b|\w+RAG\b|(?i:hybrid retrieval|dense retriev\w*|rerank\w*)')),
+ ('지식·검색', '지식그래프·GraphRAG', re.compile(r'(?i:knowledge[- ]graphs?|graph[- ]?RAG|graph[- ]based retrieval|graph retrieval|ontolog\w*)|\bKGs?\b')),
+ ('지식·검색', '에이전트형 검색·딥리서치', re.compile(r'search[- ]agents?|deep[- ]research|agentic (search|retrieval|RAG)|search-?R1|web[- ]search|search engines?|search tools?|(iterative|multi-hop|multi-turn|adaptive|active) (retrieval|search)|retrieval agents?|research agents?|browsing', I)),
+ ('지식·검색', '근거·인용·사실성 검증', re.compile(r'(literature|guidelines?|PubMed|sources?)[- ](search\w*|retriev\w*|grounded|grounding|attribution)|evidence[- ]retriev\w*|citations?|cited sources|fact[- ]?check\w*|fact verification|claim verification|faithful\w*|attribution', I)),
+ ('에이전트·워크플로', '멀티에이전트 협업·진단', re.compile(r'multi[- ]agent|agents? (collaborat|debate|discussion)|MDT|multidisciplinary team|role[- ]play\w* (doctors?|specialists?)', I)),
+ ('에이전트·워크플로', '도구 사용·에이전트 시스템', re.compile(r'tool[- ](use|using|calling|augmented|learning)|function calling|FHIR|EHR agents?|agents? (for|in|on) (the )?(EHR|electronic health)|(simulated|interactive|virtual|agentic) (clinical |hospital |EHR )?environments?|sandbox|computer[- ]use|MCP\b|workflow automation|agentic (system|framework|workflow)', I)),
+ ('에이전트·워크플로', '가상 환자·문진·임상 대화', re.compile(r'simulated patients?|patient simulat\w*|virtual patients?|standardi[sz]ed patients?|history[- ]taking|clinical inquiry|consultation|doctor[- ]patient (dialogue|conversation)|multi[- ]turn (diagnos|consult|dialogue|clinical)|ask(ing)? (follow[- ]up |clarifying )?questions|OSCE', I)),
+ ('멀티모달', '영상 판독문 생성', re.compile(r'report generation|radiology reports?|generat\w* (radiology |medical |pathology )?reports?|findings generation|report writing', I)),
+ ('멀티모달', '의료 VLM·VQA 범용', re.compile(r'vision[- ]language|\bVLMs?\b|\bMLLMs?\b|multimodal large|\bLVLMs?\b|VQA|visual question|medical image[- ]text|CLIP', I)),
+ ('멀티모달', '3D·CT·MRI 영상', re.compile(r'\b3D\b|\bCT\b|computed tomography|MRI|volumetric|magnetic resonance', I)),
+ ('멀티모달', '병리·WSI', re.compile(r'patholog\w*|whole[- ]slide|\bWSIs?\b|histopatholog\w*', I)),
+ ('멀티모달', '수술·내시경·의료 비디오', re.compile(r'surgical (videos?|scenes?|phases?|instruments?|workflows?|skills?|procedures?|VQA|data)|surgery videos?|surgeons?|endoscop\w*|laparoscop\w*|colonoscop\w*|(medical|clinical|surgical|ultrasound|echocardiograph\w*) videos?|video', I)),
+ ('멀티모달', '생체신호·시계열-언어', re.compile(r'\bECG\b|\bEEG\b|electrocardiogra\w*|wearable|time[- ]series|biosignal|physiological signal|sensor', I)),
+ ('평가', '시험형 QA 벤치마크', re.compile(r'MedQA|USMLE|MedMCQA|PubMedQA|MMLU|licensing exam\w*|board exam\w*|multiple[- ]choice|exam questions', I)),
+ ('평가', '상호작용·워크플로 평가 환경', re.compile(r'interactive (benchmark|evaluation|environment)|(agent|agentic) benchmark|benchmark\w* (LLM |language )?agents?|sequential (decision|diagnos)|dynamic (evaluation|benchmark)|long[- ]horizon (benchmark|tasks?|evaluation|environment)s?|(clinical|hospital) workflow benchmark|environment for (evaluat|benchmark)', I)),
+ ('평가', '루브릭·임상의·실사용 평가', re.compile(r'HealthBench|rubric\w*|clinician[- ](rated|evaluat\w*|review\w*|graded)|physician[- ](rated|evaluat\w*|review\w*)|real[- ]world (evaluation|deployment|clinical)|prospective (study|evaluation|pilot|deployment|validation)|user study|field (study|evaluation)|expert evaluation', I)),
+ ('안전·신뢰', '환각·불확실성·보정·기권', re.compile(r'hallucinat\w*|(confidence|probabilit\w*|model|uncertainty) calibration|calibrated (confidence|probabilit\w*|uncertaint\w*|LLMs?|models?)|miscalibrat\w*|expected calibration error|uncertaint\w*|abstain\w*|abstention|selective (answering|prediction)|overconfiden\w*|confidence estimation', I)),
+ ('안전·신뢰', '편향·공정성', re.compile(r'\bbias(es|ed)?\b|fairness|demographic|disparit\w*|equit\w*|stereotyp\w*', I)),
+ ('안전·신뢰', '공격·탈옥·프라이버시', re.compile(r'jailbreak\w*|adversarial|attack\w*|poison\w*|prompt injection|red[- ]team\w*|privacy|memoriz\w*|de-?identif\w*|backdoor', I)),
+ ('응용', '임상 기록·EHR 텍스트', re.compile(r'clinical notes?|discharge summar\w*|EHRs?\b|electronic health records?|ICD\b|clinical coding|medical coding|information extraction|summari[sz]\w* (of )?(clinical|medical|patient)', I)),
+ ('응용', '정신건강·상담', re.compile(r'mental[- ]health|counsel\w*|psychotherap\w*|therapists?|depress\w*|suicid\w*|psychiatr\w*|emotional support|\bCBT\b|anxiety|psycholog\w*', I)),
+ ('응용', '환자 소통·교육', re.compile(r'patient[- ](facing|education|communication|questions|portal|messages?)|health literacy|lay (users|people|audience)|plain language|medical education|medical students?|lay summar\w*', I)),
+ ('응용', '효율·소형·온디바이스', re.compile(r'lightweight|small (language |vision-language )?models?|\bSLMs?\b|on[- ]device|edge (device|deployment|computing)|on[- ]premises?|local(ly)? deploy\w*|quantiz\w*|model compression|pruning|token (pruning|reduction|compression|selection)|inference (cost|latency|efficiency)|energy (consumption|efficien\w*)|resource[- ]constrained|consumer hardware', I)),
+]
