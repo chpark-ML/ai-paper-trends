@@ -790,7 +790,7 @@
   },
   {
    "id": "150523",
-   "title": "Decentralized Aggregation of LLM Predictions via Wagering Mechanisms",
+   "title": "Decentralized Aggregation of LLM Predictions via Advantage-Aligned Wagering",
    "url": "https://neurips.cc/virtual/2026/poster/150523",
    "arxiv_id": "2607.04389",
    "decision": "Poster",
@@ -1823,7 +1823,7 @@
   },
   {
    "id": "155414",
-   "title": "M^\\star: Every Task Deserves Its Own Memory Harness",
+   "title": "M$^\\star$: Every Task Deserves Its Own Memory Harness",
    "url": "https://neurips.cc/virtual/2026/poster/155414",
    "arxiv_id": "2604.11811",
    "decision": "Poster",
@@ -3260,7 +3260,7 @@
   },
   {
    "id": "152113",
-   "title": "Uncertainty Quantification for Multimodal Large Language Models with Incoherence-adjusted Semantic Volume",
+   "title": "UMPIRE: Uncertainty Quantification for Multimodal Large Language Models with Incoherence-adjusted Semantic Volume",
    "url": "https://neurips.cc/virtual/2026/poster/152113",
    "arxiv_id": "2602.24195",
    "decision": "Poster",
@@ -3396,7 +3396,7 @@
   },
   {
    "id": "139361",
-   "title": "\\chi-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?",
+   "title": "$\\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?",
    "url": "https://neurips.cc/virtual/2026/poster/139361",
    "arxiv_id": "2605.16679v3",
    "decision": "Poster",
@@ -3461,7 +3461,7 @@
   },
   {
    "id": "139077",
-   "title": "Can AI Agents Synthesize Scientific Conclusions?",
+   "title": "Can AI Agents Synthesize Scientific Conclusions in Health?",
    "url": "https://neurips.cc/virtual/2026/poster/139077",
    "arxiv_id": "2606.11337v1",
    "decision": null,
@@ -3755,7 +3755,7 @@
   },
   {
    "id": "139506",
-   "title": "MedFlowBench: Auditing Medical Agents in Full-Study Workflows",
+   "title": "MedOpenClaw and MedFlowBench: Auditing Medical Agents in Full-Study Workflows",
    "url": "https://neurips.cc/virtual/2026/poster/139506",
    "arxiv_id": "2603.24649v2",
    "decision": "Poster",
@@ -3802,7 +3802,7 @@
   },
   {
    "id": "149637",
-   "title": "MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters",
+   "title": "PsyHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters",
    "url": "https://neurips.cc/virtual/2026/poster/149637",
    "arxiv_id": "2607.08257v1",
    "decision": "Poster",

@@ -285,15 +285,6 @@
    "n_authors": 7
   },
   {
-   "id": "156136",
-   "tier": "one",
-   "lead": [
-    "Seoul National Univ."
-   ],
-   "senior": [],
-   "n_authors": 12
-  },
-  {
    "id": "150673",
    "tier": "both",
    "lead": [
@@ -324,10 +315,12 @@
   },
   {
    "id": "152838",
-   "tier": "one",
-   "lead": [],
-   "senior": [
+   "tier": "both",
+   "lead": [
     "Tsinghua"
+   ],
+   "senior": [
+    "Seoul National Univ."
    ],
    "n_authors": 11
   },
@@ -399,6 +392,7 @@
    "id": "151913",
    "tier": "both",
    "lead": [
+    "Google / DeepMind",
     "UCL"
    ],
    "senior": [
@@ -451,8 +445,10 @@
   },
   {
    "id": "152357",
-   "tier": "one",
-   "lead": [],
+   "tier": "both",
+   "lead": [
+    "Salesforce"
+   ],
    "senior": [
     "Salesforce"
    ],
@@ -462,19 +458,10 @@
    "id": "153722",
    "tier": "one",
    "lead": [
-    "Tsinghua"
+    "TU Munich"
    ],
    "senior": [],
    "n_authors": 7
-  },
-  {
-   "id": "150382",
-   "tier": "one",
-   "lead": [],
-   "senior": [
-    "MIT"
-   ],
-   "n_authors": 5
   },
   {
    "id": "154435",
@@ -620,8 +607,10 @@
   },
   {
    "id": "155356",
-   "tier": "one",
-   "lead": [],
+   "tier": "both",
+   "lead": [
+    "Stanford"
+   ],
    "senior": [
     "Google / DeepMind"
    ],
@@ -651,8 +640,10 @@
   },
   {
    "id": "154414",
-   "tier": "one",
-   "lead": [],
+   "tier": "both",
+   "lead": [
+    "Peking Univ."
+   ],
    "senior": [
     "Peking Univ."
    ],
@@ -665,7 +656,6 @@
     "Univ. of Michigan"
    ],
    "senior": [
-    "Google / DeepMind",
     "Univ. of Michigan"
    ],
    "n_authors": 6
@@ -691,6 +681,15 @@
     "Carnegie Mellon"
    ],
    "n_authors": 5
+  },
+  {
+   "id": "155518",
+   "tier": "one",
+   "lead": [
+    "NUS"
+   ],
+   "senior": [],
+   "n_authors": 9
   }
  ]
 }

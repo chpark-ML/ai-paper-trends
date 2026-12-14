@@ -167,8 +167,8 @@
      },
      {
       "id": "139149",
-      "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
-      "short": "MiroEval",
+      "title": "ApodexEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+      "short": "ApodexEval",
       "url": "https://neurips.cc/virtual/2026/poster/139149"
      },
      {
@@ -250,7 +250,7 @@
  "agent": {
   "title": "LLM 에이전트",
   "scope": "학회 전체, 분야 \"LLM 에이전트·도구·검색\"",
-  "n": 621,
+  "n": 622,
   "summary_ko": "LLM agent 연구는 단발 tool call을 넘어 장기·실환경 workflow로 확장되며, 평가·RL 보상·memory·skill·안전을 trajectory 수준에서 다루는 쪽으로 이동",
   "flows": [
    {
@@ -271,7 +271,7 @@
      },
      {
       "id": "139342",
-      "title": "SWE-Marathon: Can AI Agents Autonomously Complete Ultra-Long-Horizon Software Work?",
+      "title": "SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?",
       "short": "SWE-Marathon",
       "url": "https://neurips.cc/virtual/2026/poster/139342"
      },
@@ -319,8 +319,8 @@
     "refs": [
      {
       "id": "139826",
-      "title": "The Illusion of Multi-Agent Advantage",
-      "short": "The Illusion of Multi-Agent Advantage",
+      "title": "The Illusion of Automatically Orchestrated Multi-Agent Advantage",
+      "short": "The Illusion of Automatically Orchestrated Multi-Agent Advantage",
       "url": "https://neurips.cc/virtual/2026/poster/139826"
      },
      {
@@ -427,8 +427,8 @@
      },
      {
       "id": "153670",
-      "title": "Hyperagents",
-      "short": "Hyperagents",
+      "title": "HyperAgents",
+      "short": "HyperAgents",
       "url": "https://neurips.cc/virtual/2026/poster/153670"
      }
     ]
@@ -487,7 +487,7 @@
      },
      {
       "id": "155698",
-      "title": "Firefly: Illuminating Verified Real-world Tool Call Data Generation",
+      "title": "Firefly: Illuminating Large-Scale Verified Tool-Call Data Generation from Real APIs",
       "short": "Firefly",
       "url": "https://neurips.cc/virtual/2026/poster/155698"
      }
@@ -498,7 +498,7 @@
  "llm": {
   "title": "LLM",
   "scope": "학회 전체, 분야 \"LLM 추론·학습·RL 후처리\"",
-  "n": 754,
+  "n": 752,
   "summary_ko": "LLM 연구는 RLVR/GRPO 기반 reasoning post-training을 축으로, 학습 신호의 밀도·효율·안정성과 추론 compute 최적화를 개선하는 방향으로 수렴 중",
   "flows": [
    {
@@ -687,8 +687,8 @@
     "refs": [
      {
       "id": "151430",
-      "title": "How New Strategies Emerge in RL Post-Training: A Controlled Study",
-      "short": "How New Strategies Emerge in RL Post-Training",
+      "title": "How New Reasoning Strategies Emerge in RL Post-Training: A Controlled Study",
+      "short": "How New Reasoning Strategies Emerge in RL Post-Training",
       "url": "https://neurips.cc/virtual/2026/poster/151430"
      },
      {
@@ -881,8 +881,8 @@
      },
      {
       "id": "139077",
-      "title": "Can AI Agents Synthesize Scientific Conclusions?",
-      "short": "Can AI Agents Synthesize Scientific Conclusions?",
+      "title": "Can AI Agents Synthesize Scientific Conclusions in Health?",
+      "short": "Can AI Agents Synthesize Scientific Conclusions in Health?",
       "url": "https://neurips.cc/virtual/2026/poster/139077"
      },
      {
@@ -905,7 +905,7 @@
      },
      {
       "id": "139764",
-      "title": "LG-Bench: A Graph-Structured Evaluation Benchmark for Life Science",
+      "title": "LG-Bench: A Graph-Structured Evaluation Benchmark for Life Sciences",
       "short": "LG-Bench",
       "url": "https://neurips.cc/virtual/2026/poster/139764"
      },
@@ -1153,7 +1153,7 @@
      },
      {
       "id": "154857",
-      "title": "SMI: Semantic Medical ID for Hierarchy-Aware Concept Representation",
+      "title": "SMI: Ontology-Grounded Semantic IDs for Hierarchy-Aware Medical Concept Representation",
       "short": "SMI",
       "url": "https://neurips.cc/virtual/2026/poster/154857"
      }
@@ -1281,8 +1281,8 @@
      },
      {
       "id": "139506",
-      "title": "MedFlowBench: Auditing Medical Agents in Full-Study Workflows",
-      "short": "MedFlowBench",
+      "title": "MedOpenClaw and MedFlowBench: Auditing Medical Agents in Full-Study Workflows",
+      "short": "MedOpenClaw and MedFlowBench",
       "url": "https://neurips.cc/virtual/2026/poster/139506"
      }
     ]
