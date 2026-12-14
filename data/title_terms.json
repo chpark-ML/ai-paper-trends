@@ -2,45 +2,39 @@
  "rising": [
   {
    "term": "rlvr",
-   "n2026": 18,
+   "n2026": 19,
    "n2025": 0,
-   "ratio": 11.6
+   "ratio": 12.25
   },
   {
    "term": "on-policy distillation",
    "n2026": 18,
    "n2025": 0,
-   "ratio": 11.6
+   "ratio": 11.61
   },
   {
    "term": "anchoring",
    "n2026": 18,
    "n2025": 0,
-   "ratio": 11.6
+   "ratio": 11.61
   },
   {
    "term": "agent memory",
    "n2026": 18,
    "n2025": 0,
-   "ratio": 11.6
+   "ratio": 11.61
   },
   {
    "term": "coding agents",
-   "n2026": 15,
+   "n2026": 16,
    "n2025": 0,
-   "ratio": 9.67
-  },
-  {
-   "term": "audit",
-   "n2026": 15,
-   "n2025": 0,
-   "ratio": 9.67
+   "ratio": 10.32
   },
   {
    "term": "evidence",
-   "n2026": 69,
+   "n2026": 70,
    "n2025": 4,
-   "ratio": 8.89
+   "ratio": 9.03
   },
   {
    "term": "skill",
@@ -50,21 +44,15 @@
   },
   {
    "term": "auditing",
-   "n2026": 32,
+   "n2026": 30,
    "n2025": 2,
-   "ratio": 6.87
+   "ratio": 6.45
   },
   {
    "term": "long-horizon",
-   "n2026": 76,
+   "n2026": 78,
    "n2025": 7,
-   "ratio": 6.12
-  },
-  {
-   "term": "diagnosing",
-   "n2026": 27,
-   "n2025": 2,
-   "ratio": 5.8
+   "ratio": 6.29
   },
   {
    "term": "asynchronous",
@@ -74,9 +62,9 @@
   },
   {
    "term": "muon",
-   "n2026": 17,
+   "n2026": 16,
    "n2025": 1,
-   "ratio": 5.48
+   "ratio": 5.16
   },
   {
    "term": "longitudinal",
@@ -85,46 +73,52 @@
    "ratio": 5.16
   },
   {
-   "term": "evaluation framework",
-   "n2026": 16,
-   "n2025": 1,
+   "term": "diagnosing",
+   "n2026": 24,
+   "n2025": 2,
    "ratio": 5.16
   },
   {
    "term": "decoupled",
    "n2026": 31,
    "n2025": 3,
-   "ratio": 4.99
-  },
-  {
-   "term": "they",
-   "n2026": 15,
-   "n2025": 1,
-   "ratio": 4.83
+   "ratio": 5.0
   },
   {
    "term": "scoring",
-   "n2026": 22,
+   "n2026": 23,
    "n2025": 2,
-   "ratio": 4.73
+   "ratio": 4.94
   },
   {
    "term": "ai agents",
-   "n2026": 29,
+   "n2026": 28,
    "n2025": 3,
-   "ratio": 4.67
+   "ratio": 4.51
   },
   {
    "term": "on-policy",
-   "n2026": 36,
+   "n2026": 34,
    "n2025": 4,
-   "ratio": 4.64
+   "ratio": 4.38
   },
   {
    "term": "behavioral",
-   "n2026": 31,
+   "n2026": 34,
    "n2025": 4,
-   "ratio": 4.0
+   "ratio": 4.38
+  },
+  {
+   "term": "sensitivity",
+   "n2026": 20,
+   "n2025": 2,
+   "ratio": 4.3
+  },
+  {
+   "term": "traces",
+   "n2026": 19,
+   "n2025": 2,
+   "ratio": 4.08
   },
   {
    "term": "workflows",
@@ -133,27 +127,21 @@
    "ratio": 3.87
   },
   {
-   "term": "traces",
-   "n2026": 18,
-   "n2025": 2,
-   "ratio": 3.87
+   "term": "self-evolving",
+   "n2026": 29,
+   "n2025": 4,
+   "ratio": 3.74
   },
   {
-   "term": "sensitivity",
-   "n2026": 18,
+   "term": "latents",
+   "n2026": 17,
    "n2025": 2,
-   "ratio": 3.87
+   "ratio": 3.65
   },
   {
-   "term": "prism",
-   "n2026": 18,
+   "term": "boundary",
+   "n2026": 17,
    "n2025": 2,
-   "ratio": 3.87
-  },
-  {
-   "term": "mechanistic",
-   "n2026": 34,
-   "n2025": 5,
    "ratio": 3.65
   },
   {
@@ -166,16 +154,22 @@
    "term": "support",
    "n2026": 22,
    "n2025": 3,
-   "ratio": 3.54
+   "ratio": 3.55
   },
   {
-   "term": "self-evolving",
-   "n2026": 27,
-   "n2025": 4,
-   "ratio": 3.48
+   "term": "mechanistic",
+   "n2026": 33,
+   "n2025": 5,
+   "ratio": 3.55
   },
   {
    "term": "spherical",
+   "n2026": 16,
+   "n2025": 2,
+   "ratio": 3.44
+  },
+  {
+   "term": "prism",
    "n2026": 16,
    "n2025": 2,
    "ratio": 3.44
@@ -187,22 +181,16 @@
    "ratio": 3.44
   },
   {
-   "term": "closing",
-   "n2026": 16,
-   "n2025": 2,
-   "ratio": 3.44
-  },
-  {
-   "term": "boundary",
-   "n2026": 16,
-   "n2025": 2,
-   "ratio": 3.44
-  },
-  {
    "term": "activation steering",
    "n2026": 16,
    "n2025": 2,
    "ratio": 3.44
+  },
+  {
+   "term": "coding",
+   "n2026": 37,
+   "n2025": 6,
+   "ratio": 3.41
   },
   {
    "term": "systematic",
@@ -211,21 +199,15 @@
    "ratio": 3.38
   },
   {
-   "term": "vla",
-   "n2026": 25,
-   "n2025": 4,
-   "ratio": 3.22
+   "term": "amortized",
+   "n2026": 21,
+   "n2025": 3,
+   "ratio": 3.38
   },
   {
-   "term": "diagnostic",
-   "n2026": 25,
-   "n2025": 4,
-   "ratio": 3.22
-  },
-  {
-   "term": "coverage",
-   "n2026": 25,
-   "n2025": 4,
+   "term": "surrogates",
+   "n2026": 15,
+   "n2025": 2,
    "ratio": 3.22
   },
   {
@@ -235,16 +217,22 @@
    "ratio": 3.22
   },
   {
-   "term": "latents",
+   "term": "closing",
    "n2026": 15,
    "n2025": 2,
    "ratio": 3.22
   },
   {
-   "term": "coding",
-   "n2026": 34,
-   "n2025": 6,
-   "ratio": 3.13
+   "term": "actions",
+   "n2026": 15,
+   "n2025": 2,
+   "ratio": 3.22
+  },
+  {
+   "term": "vla",
+   "n2026": 25,
+   "n2025": 4,
+   "ratio": 3.22
   },
   {
    "term": "agentic",
@@ -253,22 +241,22 @@
    "ratio": 3.13
   },
   {
-   "term": "amortized",
-   "n2026": 19,
-   "n2025": 3,
-   "ratio": 3.06
+   "term": "coverage",
+   "n2026": 24,
+   "n2025": 4,
+   "ratio": 3.09
   },
   {
    "term": "verifiable",
-   "n2026": 41,
+   "n2026": 42,
    "n2025": 8,
-   "ratio": 2.94
+   "ratio": 3.01
   },
   {
-   "term": "geometry",
-   "n2026": 133,
-   "n2025": 29,
-   "ratio": 2.86
+   "term": "diagnostic",
+   "n2026": 23,
+   "n2025": 4,
+   "ratio": 2.97
   },
   {
    "term": "should",
@@ -277,7 +265,13 @@
    "ratio": 2.85
   },
   {
-   "term": "intrinsic",
+   "term": "geometry",
+   "n2026": 132,
+   "n2025": 29,
+   "ratio": 2.84
+  },
+  {
+   "term": "before",
    "n2026": 26,
    "n2025": 5,
    "ratio": 2.79
@@ -295,175 +289,163 @@
    "ratio": 2.74
   },
   {
-   "term": "self-distillation",
-   "n2026": 25,
-   "n2025": 5,
-   "ratio": 2.68
-  },
-  {
-   "term": "before",
-   "n2026": 25,
-   "n2025": 5,
-   "ratio": 2.68
+   "term": "errors",
+   "n2026": 17,
+   "n2025": 3,
+   "ratio": 2.74
   },
   {
    "term": "policy optimization",
-   "n2026": 82,
+   "n2026": 84,
    "n2025": 19,
-   "ratio": 2.64
+   "ratio": 2.71
+  },
+  {
+   "term": "intrinsic",
+   "n2026": 25,
+   "n2025": 5,
+   "ratio": 2.69
   },
   {
    "term": "agents",
-   "n2026": 319,
+   "n2026": 328,
    "n2025": 78,
-   "ratio": 2.6
+   "ratio": 2.68
   },
   {
    "term": "geometry-aware",
+   "n2026": 29,
+   "n2025": 6,
+   "ratio": 2.67
+  },
+  {
+   "term": "robot",
+   "n2026": 33,
+   "n2025": 7,
+   "ratio": 2.66
+  },
+  {
+   "term": "self-distillation",
+   "n2026": 24,
+   "n2025": 5,
+   "ratio": 2.58
+  },
+  {
+   "term": "evolving",
    "n2026": 28,
    "n2025": 6,
    "ratio": 2.58
   },
   {
-   "term": "vision-language-action models",
-   "n2026": 32,
-   "n2025": 7,
-   "ratio": 2.58
-  },
-  {
-   "term": "robot",
-   "n2026": 32,
-   "n2025": 7,
-   "ratio": 2.58
-  },
-  {
-   "term": "errors",
+   "term": "coupling",
    "n2026": 16,
    "n2025": 3,
    "ratio": 2.58
   },
   {
-   "term": "multi-agent systems",
-   "n2026": 27,
-   "n2025": 6,
-   "ratio": 2.49
-  },
-  {
-   "term": "maps",
-   "n2026": 27,
-   "n2025": 6,
-   "ratio": 2.49
-  },
-  {
-   "term": "evolving",
-   "n2026": 27,
-   "n2025": 6,
-   "ratio": 2.49
-  },
-  {
-   "term": "states",
-   "n2026": 23,
-   "n2025": 5,
-   "ratio": 2.47
-  },
-  {
-   "term": "masked diffusion",
-   "n2026": 23,
-   "n2025": 5,
-   "ratio": 2.47
-  },
-  {
-   "term": "science",
-   "n2026": 15,
-   "n2025": 3,
-   "ratio": 2.42
-  },
-  {
-   "term": "forward",
-   "n2026": 15,
-   "n2025": 3,
-   "ratio": 2.42
-  },
-  {
-   "term": "coupling",
-   "n2026": 15,
-   "n2025": 3,
-   "ratio": 2.42
-  },
-  {
-   "term": "closed-loop",
-   "n2026": 15,
-   "n2025": 3,
-   "ratio": 2.42
-  },
-  {
-   "term": "forgetting",
-   "n2026": 26,
-   "n2025": 6,
-   "ratio": 2.39
-  },
-  {
-   "term": "credit",
-   "n2026": 26,
-   "n2025": 6,
-   "ratio": 2.39
+   "term": "post-training",
+   "n2026": 59,
+   "n2025": 14,
+   "ratio": 2.54
   },
   {
    "term": "llm agents",
-   "n2026": 74,
+   "n2026": 78,
    "n2025": 19,
-   "ratio": 2.38
+   "ratio": 2.51
+  },
+  {
+   "term": "diffusion language models",
+   "n2026": 39,
+   "n2025": 9,
+   "ratio": 2.51
+  },
+  {
+   "term": "vision-language-action models",
+   "n2026": 31,
+   "n2025": 7,
+   "ratio": 2.5
   },
   {
    "term": "predictive",
-   "n2026": 44,
+   "n2026": 46,
    "n2025": 11,
-   "ratio": 2.36
+   "ratio": 2.47
   },
   {
-   "term": "post-training",
-   "n2026": 55,
-   "n2025": 14,
-   "ratio": 2.36
+   "term": "world modeling",
+   "n2026": 19,
+   "n2025": 4,
+   "ratio": 2.45
   },
   {
-   "term": "credit assignment",
+   "term": "multi-agent systems",
+   "n2026": 26,
+   "n2025": 6,
+   "ratio": 2.39
+  },
+  {
+   "term": "flow matching",
+   "n2026": 126,
+   "n2025": 33,
+   "ratio": 2.39
+  },
+  {
+   "term": "trajectories",
+   "n2026": 37,
+   "n2025": 9,
+   "ratio": 2.39
+  },
+  {
+   "term": "states",
    "n2026": 22,
    "n2025": 5,
    "ratio": 2.36
   },
   {
-   "term": "flow matching",
-   "n2026": 124,
-   "n2025": 33,
-   "ratio": 2.35
+   "term": "masked diffusion",
+   "n2026": 22,
+   "n2025": 5,
+   "ratio": 2.36
   },
   {
-   "term": "world modeling",
-   "n2026": 18,
-   "n2025": 4,
-   "ratio": 2.32
+   "term": "frontier",
+   "n2026": 22,
+   "n2025": 5,
+   "ratio": 2.36
   },
   {
-   "term": "where",
-   "n2026": 36,
-   "n2025": 9,
-   "ratio": 2.32
+   "term": "agent",
+   "n2026": 129,
+   "n2025": 35,
+   "ratio": 2.31
   },
   {
-   "term": "trajectories",
-   "n2026": 36,
-   "n2025": 9,
-   "ratio": 2.32
-  },
-  {
-   "term": "diffusion language models",
-   "n2026": 36,
-   "n2025": 9,
-   "ratio": 2.32
+   "term": "signal",
+   "n2026": 25,
+   "n2025": 6,
+   "ratio": 2.3
   },
   {
    "term": "propagation",
+   "n2026": 25,
+   "n2025": 6,
+   "ratio": 2.3
+  },
+  {
+   "term": "maps",
+   "n2026": 25,
+   "n2025": 6,
+   "ratio": 2.3
+  },
+  {
+   "term": "forgetting",
+   "n2026": 25,
+   "n2025": 6,
+   "ratio": 2.3
+  },
+  {
+   "term": "drift",
    "n2026": 25,
    "n2025": 6,
    "ratio": 2.3
@@ -475,76 +457,94 @@
    "ratio": 2.3
   },
   {
-   "term": "agent",
-   "n2026": 128,
-   "n2025": 35,
-   "ratio": 2.29
+   "term": "where",
+   "n2026": 35,
+   "n2025": 9,
+   "ratio": 2.26
+  },
+  {
+   "term": "credit assignment",
+   "n2026": 21,
+   "n2025": 5,
+   "ratio": 2.26
+  },
+  {
+   "term": "evaluation",
+   "n2026": 202,
+   "n2025": 57,
+   "ratio": 2.25
+  },
+  {
+   "term": "steering",
+   "n2026": 73,
+   "n2025": 20,
+   "ratio": 2.24
   }
  ],
  "top": [
   {
    "term": "language models",
-   "n2026": 333
+   "n2026": 342
   },
   {
    "term": "reinforcement learning",
-   "n2026": 308
+   "n2026": 313
   },
   {
    "term": "large language",
-   "n2026": 198
+   "n2026": 197
   },
   {
    "term": "large language models",
-   "n2026": 170
+   "n2026": 168
   },
   {
    "term": "flow matching",
-   "n2026": 124
+   "n2026": 126
   },
   {
    "term": "diffusion models",
-   "n2026": 108
+   "n2026": 107
   },
   {
    "term": "time series",
-   "n2026": 99
+   "n2026": 100
   },
   {
    "term": "foundation models",
-   "n2026": 95
+   "n2026": 94
   },
   {
    "term": "neural networks",
    "n2026": 87
   },
   {
-   "term": "language model",
+   "term": "policy optimization",
    "n2026": 84
   },
   {
-   "term": "policy optimization",
-   "n2026": 82
+   "term": "language model",
+   "n2026": 83
   },
   {
    "term": "llm agents",
-   "n2026": 74
+   "n2026": 78
   },
   {
    "term": "video generation",
-   "n2026": 67
+   "n2026": 70
   },
   {
    "term": "world models",
-   "n2026": 63
+   "n2026": 64
   },
   {
    "term": "representation learning",
-   "n2026": 61
+   "n2026": 62
   },
   {
    "term": "vision-language models",
-   "n2026": 60
+   "n2026": 59
   },
   {
    "term": "anomaly detection",
@@ -556,51 +556,51 @@
   },
   {
    "term": "diffusion language",
-   "n2026": 43
+   "n2026": 46
   },
   {
    "term": "foundation model",
-   "n2026": 43
-  },
-  {
-   "term": "image generation",
-   "n2026": 43
+   "n2026": 42
   },
   {
    "term": "optimal transport",
-   "n2026": 41
+   "n2026": 42
+  },
+  {
+   "term": "image generation",
+   "n2026": 42
   },
   {
    "term": "neural network",
+   "n2026": 40
+  },
+  {
+   "term": "diffusion language models",
+   "n2026": 39
+  },
+  {
+   "term": "time series forecasting",
    "n2026": 38
+  },
+  {
+   "term": "series forecasting",
+   "n2026": 38
+  },
+  {
+   "term": "continual learning",
+   "n2026": 37
   },
   {
    "term": "autonomous driving",
    "n2026": 37
   },
   {
-   "term": "series forecasting",
-   "n2026": 37
-  },
-  {
-   "term": "time series forecasting",
-   "n2026": 37
-  },
-  {
-   "term": "diffusion language models",
-   "n2026": 36
-  },
-  {
    "term": "federated learning",
-   "n2026": 36
-  },
-  {
-   "term": "continual learning",
-   "n2026": 36
+   "n2026": 35
   },
   {
    "term": "vision-language-action models",
-   "n2026": 32
+   "n2026": 31
   },
   {
    "term": "kv cache",
@@ -608,10 +608,6 @@
   },
   {
    "term": "test-time scaling",
-   "n2026": 30
-  },
-  {
-   "term": "video diffusion",
    "n2026": 30
   }
  ]
