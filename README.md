@@ -6,11 +6,12 @@ ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 �
 
 ## 웹 페이지
 
-**[한 화면에서 모두 보기](https://chpark-ml.github.io/ai-paper-trends/)** — 열한 페이지를 메뉴로 오가며 본다. 휴대폰에서도 열리고, 각 페이지는 아래 링크로 따로 열어도 된다.
+**[한 화면에서 모두 보기](https://chpark-ml.github.io/ai-paper-trends/)** — 열두 페이지를 메뉴로 오가며 본다. 휴대폰에서도 열리고, 각 페이지는 아래 링크로 따로 열어도 된다.
 
 | 페이지 | 내용 |
 |---|---|
 | [학회 연구 동향](https://chpark-ml.github.io/ai-paper-trends/trends.html) | 다섯 학회 2025–2026 main 논문에서 키워드별 학회·연도 편수와 기관 순위 |
+| [의료 LLM 연구 흐름](https://chpark-ml.github.io/ai-paper-trends/medical_llm_flow.html) | 다섯 학회와 arXiv 2025–2026의 의료 LLM 5,211편: 27개 갈래의 비중 변화, 연구 흐름 6가지, 갈래별 대표·최신 연구, 전체 논문 검색 |
 | [관심 분야 리포트](https://chpark-ml.github.io/ai-paper-trends/interests.html) | 학회 전체 → 분야 → 트렌드 → 의료·RAG 순서의 분석, 관심 분야 논문 목록, 하이라이트, 연구 제안 |
 | [논문 탐색기](https://chpark-ml.github.io/ai-paper-trends/explorer.html) | 전체 9,089편을 분야·세부 주제(212개)·키워드·발표 형식으로 걸러 보기 |
 | [Medical QA 연구 지도](https://chpark-ml.github.io/ai-paper-trends/medical_qa.html) | Medical QA 논문을 갈래로 나눈 연구 흐름 |
