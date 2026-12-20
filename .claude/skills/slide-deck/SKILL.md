@@ -76,7 +76,7 @@ description: 논문 리뷰용 영어 Beamer 발표 슬라이드(`slides/slide.te
 - **레거시**: 기존 `\blue`/`\hl`은 이제 bold `posblue`(positive)로 렌더된다. 새 강조는 `\good`/`\warn`을 쓴다.
 - 색 두 개는 `references/preamble.tex` 한 곳(`posblue`/`negmag`)에서 조정 → 모든 신규 deck에 반영.
 
-**기존 deck 일괄 적용(retrofit).** 프레임별 강조 키워드를 `{find, polarity}`로 식별(프레임이 많으면 프레임당 1 에이전트로 병렬 제안) → `edits.json`(`[{key, edits:[{find, polarity}]}]`)으로 모아 번들 스크립트로 **안전 적용**(프레임 내 유일 매칭 + wrap-only로 내용 보존):
+**기존 deck 일괄 적용(retrofit).** 프레임별 강조 키워드를 `{find, polarity}`로 식별(프레임이 많으면 프레임별로 검토) → `edits.json`(`[{key, edits:[{find, polarity}]}]`)으로 모아 번들 스크립트로 **안전 적용**(프레임 내 유일 매칭 + wrap-only로 내용 보존):
 
 ```bash
 python3 .claude/skills/slide-deck/scripts/apply_emphasis.py reviews/<slug>/slides/slide.tex edits.json
