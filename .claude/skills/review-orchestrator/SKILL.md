@@ -14,7 +14,7 @@ description: 논문 PDF 한 편을 받아 한국어 요약·한국어 전문 번
 | 2 | 전문 번역 (EN/KR 병렬) | 한국어 | `reviews/<slug>/translation.md` | `paper-translation` |
 | 3 | 발표 슬라이드 (Beamer) | 영어 | `reviews/<slug>/slides/slide.tex` | `slide-deck` |
 
-세 산출물은 **같은 PDF에서 독립적으로** 만들 수 있으므로 병렬화한다. 단일 산출물만 요청되면 해당 스킬만 호출한다.
+세 산출물은 **같은 PDF에서 독립적으로** 만든다. 단일 산출물만 요청되면 해당 스킬만 호출한다.
 
 > **라우팅 예외**: 학회 참관 사진 기반 다수 논문 정리("참관 리포트", "학회 정리")는 이 파이프라인 대상이 아니다 — `conference-report` 스킬을 사용한다.
 
@@ -50,23 +50,9 @@ python3 -c "import fitz; d=fitz.open('reviews/assets/<file>.pdf'); open('reviews
 - 서지정보는 `reviews/<slug>/meta.yaml`에 기록 (제목, 저자, 게재처, 연도, arXiv ID, 코드 링크).
 - **신규 논문 슬라이드 스캐폴드**: 슬라이드를 만들 거면 빌드 위임 대상 Makefile을 미리 만든다 — `mkdir -p reviews/<slug>/slides/figures && cp .claude/skills/slide-deck/references/Makefile reviews/<slug>/slides/Makefile`. (없으면 `make slide-build`가 깨진다.)
 
-## Phase 2: 산출물 생성 (병렬)
+## Phase 2: 산출물 생성
 
-전체 파이프라인이면 세 작업을 **병렬 서브에이전트**로 분배. 각 에이전트에 전달:
-- 추출 텍스트 경로 (`reviews/<slug>/_workspace/paper.txt`)
-- 담당 스킬 경로 (`.claude/skills/<skill>/SKILL.md`를 먼저 읽고 그 절차를 따르라)
-- 출력 경로
-- `model: "opus"`
-
-```
-Agent({ description: "<산출물> 생성", subagent_type: "general-purpose", model: "opus",
-  prompt: `먼저 .claude/skills/<skill>/SKILL.md 를 읽고 그 절차를 따르라.
-  입력: reviews/<slug>/_workspace/paper.txt (필요하면 원본 reviews/assets/<file>.pdf 도 참조)
-  출력: reviews/<slug>/<산출물 경로>
-  <스킬별 구체 지시>` })
-```
-
-단일 산출물만 요청되면 직접 해당 스킬을 로드해 인라인으로 작업해도 된다.
+요청한 산출물마다 위 표의 `.claude/skills/<skill>/SKILL.md`를 읽고 같은 추출 텍스트와 원본 PDF를 사용한다. 출력 경로는 표를 따른다. 위임이 허용되고 지원되면 독립 작업을 병렬로 실행할 수 있다. 그 외에는 같은 절차를 직접 수행한다.
 
 ## Phase 3: 빌드·검증 게이트 (슬라이드)
 

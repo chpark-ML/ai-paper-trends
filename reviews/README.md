@@ -15,14 +15,14 @@ TCF-EHR은 ICML 2026 포스터 제목을 사용했다. 실험 수치는 [메타�
 
 ## 새 논문 리뷰
 
-저장소 루트에서 Claude Code를 열고 [리뷰 명령](../.claude/commands/review.md)을 실행한다. PDF는 `reviews/assets/`에 넣고 논문별로 짧은 이름을 정한다. 기존 리뷰를 갱신할 때는 같은 이름을 쓴다.
+저장소 루트에서 Codex와 Claude Code 모두 [review-orchestrator](../.claude/skills/review-orchestrator/SKILL.md)에 PDF 경로와 원하는 결과물을 지정한다. Claude Code에서는 [리뷰 명령](../.claude/commands/review.md)도 쓸 수 있다. PDF는 `reviews/assets/`에 넣고 논문별로 짧은 이름을 정한다. 기존 리뷰를 갱신할 때는 같은 이름을 쓴다.
 
 ```text
 /review reviews/assets/2603.03292v3.pdf ma-rag
 /review reviews/assets/2603.03292v3.pdf ma-rag --only summary
 ```
 
-결과는 `reviews/<slug>/` 아래에 저장한다. 추출 텍스트가 있는 `_workspace/`와 빌드 결과가 있는 `slides/build/`는 Git에서 제외한다. [작업 가이드](CLAUDE.md)와 [Claude Code 스킬](../.claude/skills/)에 각 단계의 절차가 있다.
+결과는 `reviews/<slug>/` 아래에 저장한다. 추출 텍스트가 있는 `_workspace/`와 빌드 결과가 있는 `slides/build/`는 Git에서 제외한다. [작업 가이드](INTENT.md)와 [Claude Code 스킬](../.claude/skills/)에 각 단계의 절차가 있다.
 
 ## 슬라이드 빌드
 

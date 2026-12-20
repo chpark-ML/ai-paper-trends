@@ -4,6 +4,8 @@ NeurIPS·ICML·ICLR·ACL·EMNLP 2025–2026 main 논문에서 키워드를 고�
 그리고 NeurIPS 2026 채택 논문 9,089편을 분야·주제로 나누고, 의료 QA·의료 RAG·의료 에이전트·의료 LLM·RAG·on-policy/self-distillation 논문을 골라 정리했다.
 ICLR 2027은 결정 발표 전, 리뷰어 전원이 3점 이상을 준 심사 중 제출 논문을 같은 방식으로 정리했다.
 
+[Codex와 Claude Code 공통 작업 지침](INTENT.md)
+
 ## 논문 리뷰와 학회 참관 기록
 
 [논문 리뷰 안내](reviews/README.md)에서 원문 PDF, 한영 대조 번역, 영어 발표 자료와 재생성 방법을 확인할 수 있다.
