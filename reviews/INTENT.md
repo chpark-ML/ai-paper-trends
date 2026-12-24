@@ -5,10 +5,10 @@ ai-paper-trends의 reviews/ 작업 가이드. 경로와 명령은 저장소 루�
 **언어.** 사용자 프롬프트 언어에 맞춘다. 한/영 혼용 가능. 코드·경로·명령어·전문용어는 영문 원문 유지.
 
 ## 1. Think Before Coding
-- 가정은 명시한다. 불확실하면 묻는다.
+- 가정은 명시한다. 불확실하면 합리적인 가정을 골라 한 줄로 밝히고 진행한다.
 - 해석이 여러 개면 silently 고르지 말고 제시한다.
 - 더 단순한 방법이 있으면 말한다.
-- **Auto/yolo 모드 예외**: 자율 실행이 허가되면 합리적 가정을 1줄로 밝히고 진행. 파괴적 작업·모순 지시에서만 멈춰 묻는다.
+- **자율 실행이 기본**: 요청한 작업을 끝까지 진행한다. 파괴적 작업·모순 지시에서만 멈춰 묻는다.
 
 ## 2. Simplicity First
 요청을 푸는 최소 코드만. 투기적 추상화·미요청 설정 금지.
@@ -26,7 +26,7 @@ ai-paper-trends의 reviews/ 작업 가이드. 경로와 명령은 저장소 루�
 ## 5. Surface Harness Gaps
 작업 중 `.claude/skills/**/SKILL.md`, `.claude/hooks/*.sh`, `.claude/settings.json`, `reviews/INTENT.md`, `reviews/README.md`가 불완전·stale·모순이면 **조용히 우회하지 말고 제안**한다.
 - 같은 응답에 1줄로 surface: `*harness gap*: <file>:<line> — <진단>`.
-- file:line + before/after 구체 제시. 승인 후 편집.
+- file:line + before/after 구체 제시. 편집은 승인을 기다리지 않고 별도 PR로 올린다.
 - **반복 패턴(≥2회)** 에만 제안. 단발 case는 제외.
 
 ---
