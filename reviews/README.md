@@ -22,7 +22,7 @@ TCF-EHR은 ICML 2026 포스터 제목을 사용했다. 실험 수치는 [메타�
 /review reviews/assets/2603.03292v3.pdf ma-rag --only summary
 ```
 
-결과는 `reviews/<slug>/` 아래에 저장한다. 추출 텍스트가 있는 `_workspace/`와 빌드 결과가 있는 `slides/build/`는 Git에서 제외한다. [작업 가이드](INTENT.md)와 [Claude Code 스킬](../.claude/skills/)에 각 단계의 절차가 있다.
+결과는 `reviews/<slug>/` 아래에 저장한다. 추출 텍스트가 있는 `_workspace/`와 빌드 결과가 있는 `slides/build/`는 Git에서 제외한다. [작업 가이드](AGENTS.md)와 [Claude Code 스킬](../.claude/skills/)에 각 단계의 절차가 있다.
 
 ## 슬라이드 빌드
 
